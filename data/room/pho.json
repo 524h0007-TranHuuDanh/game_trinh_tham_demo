@@ -1243,7 +1243,8 @@
    "stand": [
     -4.85,
     13.55
-   ]
+   ],
+   "elsewhere": "gio_ngoai"
   },
   "banh_bo": {
    "model": "nguoi_banhbo_1",
@@ -1328,6 +1329,8 @@
    "verb": "Vô ngồi",
    "action": "talk",
    "talk": "gio_ngoai",
+   "cast": "ns_tu",
+   "face": 0,
    "at": [
     3.9,
     12.600000000000001,
@@ -1343,7 +1346,36 @@
     11.850000000000001
    ],
    "after": "ran_2",
-   "until": "gap_thao"
+   "until": "gap_thao",
+   "gone": "di_gio"
+  },
+  "mam_gio": {
+   "model": "mam_gio_1",
+   "name": "Mâm cơm giỗ",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "",
+   "says": [
+    "Bảy cái chén. Có một cái úp.",
+    "Nhang mới cháy được một phần ba."
+   ],
+   "at": [
+    3.75,
+    13.700000000000001,
+    0.4
+   ],
+   "size": [
+    0.8,
+    1,
+    0.5
+   ],
+   "stand": [
+    2.8,
+    13.700000000000001
+   ],
+   "after": "ran_2",
+   "until": "gap_thao",
+   "gone": "di_gio"
   },
   "xe_an": {
    "model": "xe_an_1",

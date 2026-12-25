@@ -40,9 +40,9 @@ module.exports = (talk, line) => {
   // Đi giỗ hay không đi giỗ đều mất một thứ.
   talk('gio_ngoai', 'di_gio',
     'Mâm cơm nhỏ, bảy cái chén. Đức ngồi gần cửa nhất.',
-    'Bà Tư: Thằng ốm tong teo tới rồi! Ngồi đây, phần con nè.',
+    { who: 'Bà Tư', text: 'Thằng ốm tong teo tới rồi! Ngồi đây, phần con nè.', feel: 'CUOI_TUOI' },
     'Một ông cậu: Đứa này con ai?',
-    'Bà Tư: Con tui luôn chớ ai.',
+    { who: 'Bà Tư', text: 'Con tui luôn chớ ai.', feel: 'CUOI_TUOI' },
     timed(10, [['“Con mời cả nhà ăn cơm.” ⇒ Dì Tư, tháng Sáu bảy năm trước, dì có thấy con Linh ra chợ không?'], ['“Lát con rửa chén nghen dì.” ⇒ Dì Tư, hồi đó Linh có nói gì với dì không?']],
       cam('Khải: Dì Tư, hồi đó Linh có nói gì với dì không?', { hit: 0.1 })),
     cam('Cả mâm ngưng đũa.', { push: 0.25, hit: 0.15 }),

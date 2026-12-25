@@ -244,6 +244,21 @@ final class RoomTests {
         expect(!w.engine.hero(0).actor().performer().isDoing("NGOI_BET_DAT"), "sáng ra Khải vẫn còn ngồi bệt");
     }
 
+    /** Bữa giỗ thì bà Tư ngồi mâm trước tiệm, sạp hột vịt phải trống; ăn xong dọn mâm thì bà về sạp. */
+    static void nobodyStandsInTwoPlaces() throws Exception {
+        Watch w = new Watch();
+        w.run("life.auto off");
+        w.run("map.open pho");
+        w.engine.update();
+        var room = w.engine.room();
+        expect(room.present("tu") && !room.present("gio_ngoai"), "ngày thường bà Tư ở sạp");
+        w.run("story.mark ran_2");
+        expect(!room.present("tu") && room.present("gio_ngoai") && room.present("mam_gio"), "bữa giỗ bà Tư ở mâm, không ở sạp");
+        expect(room.hidden().contains("nguoi_tu_1") && !room.hidden().contains("mam_gio_1"), "hình giấy ở sạp phải ẩn, mâm phải hiện");
+        w.run("story.mark di_gio");
+        expect(room.present("tu") && !room.present("gio_ngoai") && !room.present("mam_gio"), "giỗ xong thì dọn mâm, bà về sạp");
+    }
+
     /** Người thật đẩy Khải ra cho khỏi lún vào nhau: ai đứng ở chân cầu thang là Khải kẹt trên đó, không xuống bếp được. */
     static void nobodyBlocksTheStairs() throws Exception {
         Watch w = new Watch("data/models", "data/paint");

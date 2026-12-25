@@ -138,7 +138,10 @@ public final class Room {
     }
 
     /** "gone": mốc làm món này mất hẳn (tiệm dẹp, người ta dọn đi), kể cả người lẽ ra còn đứng đó. */
-    private boolean gone(JsonView o) { return o.has("gone") && household != null && household.seen(o.text("gone", "")); }
+    /** Hết chuyện ("gone") hay đang có mặt ở chỗ khác ("elsewhere": mã người đó ở chỗ kia) thì không đứng đây. */
+    private boolean gone(JsonView o) {
+        return o.has("gone") && household != null && household.seen(o.text("gone", "")) || o.has("elsewhere") && offers(o.text("elsewhere", ""));
+    }
 
     /** Người đứng yên khai trong phòng, không phải người đi đường (họ tự né mình). */
     public boolean fixed(String key) { return objects().containsKey(key); }

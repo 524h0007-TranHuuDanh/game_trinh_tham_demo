@@ -119,6 +119,7 @@ public final class EngineTests {
         check("người ngoài phố ai cũng dựng được", RoomTests::everyoneCanBeSeated);
         check("bấm nói chuyện thì ai cũng mở lời", RoomTests::everyoneAnswersWhenSpokenTo);
         check("dáng của bối cảnh trước không dính qua bối cảnh sau", RoomTests::posesStayInTheirScene);
+        check("một người không đứng hai nơi", RoomTests::nobodyStandsInTwoPlaces);
         check("từ trên phòng đi xuống bếp được, không ai chặn cầu thang", RoomTests::nobodyBlocksTheStairs);
         check("cử chỉ dựng một lần, ai cũng làm được", RoomTests::gesturesAreShared);
         check("JSON nhiều dòng trong kịch bản và nguyên văn trong lệnh", EngineTests::scriptsKeepJson);

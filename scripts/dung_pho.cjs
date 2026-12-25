@@ -190,6 +190,12 @@ life.parked('xe_an', '#1f5a46');
 
 // ───────── sắp đặt cả phường ─────────
 const P = [];
+// mâm giỗ ông ngoại An: bàn xếp thấp, bảy cái chén, lư hương, mấy cái ghế đẩu
+model('mam_gio'); box(-0.36, 0.36, -0.5, 0.5, 0.4, 0.44, '#8a5a3a', { all: true, top: '#a9744c' }); for (const x of [-0.3, 0.3]) for (const y of [-0.43, 0.43]) tube([[x, y, 0], [x, y, 0.4]], 0.02, '#5a3a28', { ppu: 24 });
+for (let k = 0; k < 7; k++) { const a = k * Math.PI * 2 / 7 + 0.2; round(Math.cos(a) * 0.27, Math.sin(a) * 0.4, 0.44, 0.05, 0.05, '#f0ece2', { taper: 1.3, inner: '#f8f4ea' }); }
+for (const [x, y, c] of [[-0.06, -0.17, '#c98a3a'], [0.09, 0.02, '#6a8a44'], [-0.08, 0.17, '#a8483a']]) { round(x, y, 0.44, 0.09, 0.025, '#e4e8ea', { taper: 1.15 }); for (let k = 0; k < 6; k++) ball(x + Math.cos(k * 1.05) * 0.045, y + Math.sin(k * 1.05) * 0.045, 0.475, 0.022, c, { ppu: 24 }); }
+round(0.2, 0.34, 0.44, 0.035, 0.06, '#b8863a', {}); for (const d of [-0.012, 0, 0.012]) { tube([[0.2 + d, 0.34 + d, 0.49], [0.2 + d * 2, 0.34 + d * 2, 0.66]], 0.003, '#a83a30', { ppu: 24 }); }
+for (const [x, y] of [[-0.62, -0.25], [-0.62, 0.3], [0.05, -0.78], [0.05, 0.8]]) { soft(x - 0.14, x + 0.14, y - 0.14, y + 0.14, 0.24, 0.29, 0.05, '#3f6e8a', {}); for (const p of [-1, 1]) for (const q of [-1, 1]) tube([[x + p * 0.12, y + q * 0.12, 0], [x + p * 0.1, y + q * 0.1, 0.25]], 0.014, '#2c4e64', { ppu: 16 }); }
 const at = (m, x, y, yaw = 0) => P.push([m, x, y, yaw]);
 const alleys = [], clutter = []; // đồ lề đường: đặt sau cùng, chừa cửa và người
 const rowOf = (x, list, from) => { let y = from; for (const [m, w, gap = 0.4] of list) { at(m, x, y + w / 2); if (gap > 2 && x < 10) alleys.push(y + w + gap / 2); y += w + gap; } return y; };
@@ -264,7 +270,11 @@ talk('an_ke', 'An đang rửa tay', 3.9, find('sua_xe')[2] + 1.5, 'an', { after:
 objects.goc_bang = { name: 'Gốc bàng ngoài cổng trường', verb: 'Đứng lại', action: 'travel', map: 'pho', cutscene: 'chia_tay', after: 'nhau', until: 'chia_tay', at: [-5.4, 79.2, 1], size: [0.6, 0.8, 2], stand: [-4.5, 79], arrive: [-4.5, 79] };
 
 const [, , shop] = find('sua_xe');
-talk('gio_ngoai', 'Mâm giỗ ông ngoại An', 3.9, shop - 2.2, 'tu', { verb: 'Vô ngồi', after: 'ran_2', until: 'gap_thao' });
+talk('gio_ngoai', 'Mâm giỗ ông ngoại An', 3.9, shop - 2.2, 'tu', { verb: 'Vô ngồi', after: 'ran_2', until: 'gap_thao', real: 'ns_tu' });
+objects.gio_ngoai.gone = 'di_gio'; // ăn xong thì dọn mâm
+objects.tu.elsewhere = 'gio_ngoai'; // bữa giỗ bà Tư bỏ sạp về nấu, không đứng hai nơi
+at('mam_gio', 3.75, shop - 1.1);
+objects.mam_gio = { model: 'mam_gio_1', name: 'Mâm cơm giỗ', verb: 'Nhìn', action: 'say', who: '', says: ['Bảy cái chén. Có một cái úp.', 'Nhang mới cháy được một phần ba.'], at: [3.75, shop - 1.1, 0.4], size: [0.8, 1, 0.5], stand: [2.8, shop - 1.1], after: 'ran_2', until: 'gap_thao', gone: 'di_gio' };
 at('xe_an', 3.8, shop - 3.6);
 objects.xe_an = { model: 'xe_an_1', name: 'Chiếc xe An cưng', verb: 'Nhìn', action: 'say', who: 'An', says: ['Đừng đụng, mới đánh bóng.', 'Tiền công đầu đời của tao đó.', 'Bữa nào chở ba đứa đi biển.'], at: [3.8, shop - 3.6, 0.6], size: [0.6, 1.6, 1.1], stand: [3.0, shop - 3.6], until: 'gap_loan' };
 objects.cho_xe = { name: 'Chỗ trước tiệm', verb: 'Nhìn', action: 'say', who: 'Khải', says: ['Còn vết nhớt. Hồi trước chỗ này có cái gì ta?'], at: [3.8, shop - 3.6, 0.1], size: [0.6, 1.6, 0.4], stand: [3.0, shop - 3.6], after: 'gap_loan' };
