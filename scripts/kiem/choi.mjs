@@ -70,6 +70,7 @@ for (let round = 1; round <= 90; round++) {
       await run('map.open ' + map);
       if (o.stand) await run(`hero.at at=${o.stand[0]},${o.stand[1]},0`);
       const r = await run('room.use ' + id + ' all'); if (!r.ok) { note(map + '/' + id, r.message); continue; }
+      if (o.action === 'talk') { let mo = false; for (let i = 0; i < 100 && !(mo = await talking()); i++) await sl(300); if (!mo && !(o.until && marks().has(o.until))) note(map + '/' + id, 'bấm mà không mở lời'); } // Khải còn đi tới nơi
       await sl(500); await settle(); const pn = room.panels?.[id]; if (pn?.mark && (!pn.after || marks().has(pn.after))) { await run('story.mark ' + pn.mark); say('bảng ' + pn.mark); }  say(map + '/' + id + ' | ' + [...marks()].slice(-1));
     }
   }

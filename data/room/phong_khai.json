@@ -1574,8 +1574,8 @@
    "name": "An",
    "verb": "Nhìn",
    "at": [
-    0.72,
-    -8.75,
+    0.55,
+    -8.45,
     1
    ],
    "size": [
@@ -1584,8 +1584,8 @@
     1.6
    ],
    "stand": [
-    1.2,
-    -9.2
+    0.95,
+    -8.95
    ],
    "action": "say",
    "who": "An",
@@ -1597,7 +1597,7 @@
    "until": "xong_duc",
    "model": "an_bep",
    "cast": "an",
-   "face": 60,
+   "face": 40,
    "act": "KHOANH_TAY"
   },
   "sot_rac": {

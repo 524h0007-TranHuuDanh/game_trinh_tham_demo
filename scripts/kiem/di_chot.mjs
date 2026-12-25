@@ -11,7 +11,7 @@ for (const id of talks) {
   let got = false, last = '';
   for (let attempt = 0; attempt < 8 && !got; attempt++) {
     await run('cut.stop'); await run('talk.end'); await run('save.reset');
-    for (const m of ['nhau', 'anh_tho', 'dieu_tra', 'gap_vy', 'xong_vy', 'xong_me', 'doan_ai_viet', 'dung_tro']) await run('story.mark ' + m);
+    for (const m of ['nhau', 'anh_tho', 'dieu_tra', 'gap_vy', 'xong_vy', 'xong_nga', 'xong_me', 'doan_ai_viet', 'dung_tro']) await run('story.mark ' + m);
     for (const k of keys) { const [d, n] = k.split(':'); await run('case.read ' + d); for (let i = n ?? 0; i < 6; i++) { const r = await run(`case.circle ${d}:${i}`); if (r.ok || n !== undefined) break; } }
     let r = await run('talk.start ' + id); if (!r.ok) { last = r.message; break; }
     let asked = 0, offer = attempt;
@@ -22,7 +22,7 @@ for (const id of talks) {
       else r = await run('talk.next');
       last = r.message;
     }
-    got = (await marks()).has(goal);
+    got = goal ? (await marks()).has(goal) : last !== '' && !/Không có đoạn/.test(last); // đoạn dẫn vào phim thì không có mốc riêng
   }
   console.log(got ? 'được ' : 'KHÔNG', id, goal, got ? '' : '| cuối: ' + String(last).slice(0, 120));
 }

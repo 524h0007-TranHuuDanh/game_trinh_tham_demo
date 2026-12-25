@@ -211,11 +211,11 @@ final class RoomTests {
     /** Đứng trước mặt ai bắt chuyện được thì bấm là phải mở lời, kể cả người đang dở tay (quạt lò, rửa chén). */
     static void everyoneAnswersWhenSpokenTo() throws Exception {
         StringBuilder silent = new StringBuilder();
-        for (String map : List.of("pho", "phong_khai", "quan_mua", "tiem_minh", "phong_quan", "giang_duong")) {
+        for (String map : List.of("pho", "phong_khai", "quan_mua", "tiem_minh", "phong_quan", "giang_duong", "nha_linh", "tro_linh")) {
             var objects = dev.paperstage.storage.JsonView.of(dev.paperstage.storage.Json.parse(Files.readString(Path.of("data/room/" + map + ".json")))).child("objects").map();
             for (var entry : objects.entrySet()) {
                 var one = dev.paperstage.storage.JsonView.of(entry.getValue());
-                if (!one.has("cast") || !one.has("act") || !one.has("talk")) continue;
+                if (!one.text("action", "").equals("talk")) continue;
                 Watch w = new Watch();
                 w.run("life.auto off");
                 if (one.has("after")) w.run("story.mark " + one.text("after", ""));
@@ -230,6 +230,28 @@ final class RoomTests {
             }
         }
         expect(silent.isEmpty(), "bấm nói chuyện mà không mở lời:" + silent);
+    }
+
+    /** Người thật đẩy Khải ra cho khỏi lún vào nhau: ai đứng ở chân cầu thang là Khải kẹt trên đó, không xuống bếp được. */
+    static void nobodyBlocksTheStairs() throws Exception {
+        Watch w = new Watch("data/models", "data/paint");
+        w.run("life.auto off");
+        w.run("story.mark doan_ai_viet");
+        w.run("map.open phong_khai");
+        w.engine.update();
+        Vec3 upstairs = w.engine.hero(0).body().position();
+        double[] an = w.engine.room().spot("an_bep");
+        w.engine.hero(0).teleport(new Vec3(an[0] - 0.8, an[1], 0.1)); // xuống đứng gần cho An, Đức thật dựng xong đã
+        gathered(w, "an_bep");
+        gathered(w, "duc_bep");
+        w.engine.hero(0).teleport(upstairs);
+        w.engine.update();
+        w.run("room.use duc_bep");
+        for (int i = 0; i < 4000 && !w.engine.talk().active(); i++) {
+            w.engine.update();
+            if (w.engine.hero(0).body().position().y() < -9 && !w.engine.crowd().seated("an_bep")) Thread.sleep(10); // máy chạy nhanh hơn thật: chờ An đứng vào chỗ
+        }
+        expect(w.engine.talk().active(), "Khải kẹt ở " + w.engine.hero(0).body().position() + ", không xuống bếp được");
     }
 
     /** Ai được gọi ra phố, vô nhà cũng phải dựng được, làm được việc của mình; hồ sơ hỏng thì người đó đứng mãi bằng hình giấy mà không ai hay. */

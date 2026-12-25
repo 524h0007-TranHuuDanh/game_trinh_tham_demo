@@ -382,4 +382,4 @@ for (const pts of [[[0.5, 2.3, 0.68], [0.5, 2.2, 0.2], [0.75, 2.05, 0.01], [1.1,
 
 finish('phong_khai', 'phòng của Khải');
 // map.new ở trên xoá luôn tầng dưới, nên dựng xong phòng là đặt lại cả nhà
-require('fs').appendFileSync(require('path').join(__dirname, 'phong_khai.paper'), 'run scripts/nha_khai.paper\nmap.place nguoi_duc at=1.98,-8.42,0 yaw=-90 id=duc_bep\nmap.place nguoi_an at=0.72,-8.75,0 yaw=-60 id=an_bep\nsave\n');
+require('fs').appendFileSync(require('path').join(__dirname, 'phong_khai.paper'), 'run scripts/nha_khai.paper\nmap.place nguoi_duc at=1.98,-8.42,0 yaw=-90 id=duc_bep\nmap.place nguoi_an at=0.55,-8.45,0 yaw=-60 id=an_bep\nsave\n');
