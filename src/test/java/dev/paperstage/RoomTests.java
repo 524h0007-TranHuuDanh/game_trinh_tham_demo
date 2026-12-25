@@ -232,6 +232,18 @@ final class RoomTests {
         expect(silent.isEmpty(), "bấm nói chuyện mà không mở lời:" + silent);
     }
 
+    /** Đêm ngồi bệt dưới chiếu, sáng ra phải đứng: dáng của bối cảnh trước không được dính qua bối cảnh sau. */
+    static void posesStayInTheirScene() throws Exception {
+        Watch w = new Watch();
+        w.run("life.auto off");
+        w.run("story.stage canh_tro_dem dem_nam");
+        for (int i = 0; i < 5; i++) w.engine.update();
+        expect(w.engine.hero(0).actor().performer().isDoing("NGOI_BET_DAT"), "đêm ở phòng trọ thì Khải ngồi bệt");
+        w.run("story.stage canh_tro_sang an_di");
+        for (int i = 0; i < 5; i++) w.engine.update();
+        expect(!w.engine.hero(0).actor().performer().isDoing("NGOI_BET_DAT"), "sáng ra Khải vẫn còn ngồi bệt");
+    }
+
     /** Người thật đẩy Khải ra cho khỏi lún vào nhau: ai đứng ở chân cầu thang là Khải kẹt trên đó, không xuống bếp được. */
     static void nobodyBlocksTheStairs() throws Exception {
         Watch w = new Watch("data/models", "data/paint");

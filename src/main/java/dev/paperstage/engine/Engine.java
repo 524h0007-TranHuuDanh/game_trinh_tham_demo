@@ -273,6 +273,7 @@ public final class Engine {
             double[] p = at.numbers("at");
             hero.teleport(new Vec3(p[0], p[1], 0));
             hero.actor().turnTo(at.number("face", 0), camera.yaw());
+            hero.actor().performer().stopAll(); // dáng của bối cảnh trước không theo qua đây
             if (!at.text("act", "").isEmpty()) hero.actor().performer().perform(at.text("act", ""));
         }
         talk(to[1]);
