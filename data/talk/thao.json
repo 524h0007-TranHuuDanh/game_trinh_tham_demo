@@ -3,7 +3,7 @@
  "lines": [
   {
    "who": "",
-   "text": "Thảo đang cho con uống nước ở ghế chờ. Thấy người xăm trổ thì định đứng dậy, nghe tên Linh thì ngồi im."
+   "text": "Thảo đứng giữ túi, mắt canh đứa nhỏ đang ăn bánh ở ghế chờ phía trong. Thấy người xăm trổ thì định bỏ đi, nghe tên Linh thì đứng im."
   },
   {
    "who": "Thảo",
@@ -253,7 +253,7 @@
   },
   {
    "who": "",
-   "text": "Đứa nhỏ nhìn Khải, đưa cho nó nửa cái bánh. Khải bẻ làm đôi, trả lại một nửa."
+   "text": "Đứa nhỏ chạy ra nhìn Khải, đưa cho nó nửa cái bánh. Khải bẻ làm đôi, trả lại một nửa."
   },
   {
    "not": "an_di",

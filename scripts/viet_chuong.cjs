@@ -190,13 +190,13 @@ talk('goi_thao', 'hen_thao',
   'Thảo: Thứ Bảy, bến xe miền Tây. Đừng gọi số này nữa.');
 
 talk('thao', 'gap_thao',
-  'Thảo đang cho con uống nước ở ghế chờ. Thấy người xăm trổ thì định đứng dậy, nghe tên Linh thì ngồi im.',
+  'Thảo đứng giữ túi, mắt canh đứa nhỏ đang ăn bánh ở ghế chờ phía trong. Thấy người xăm trổ thì định bỏ đi, nghe tên Linh thì đứng im.',
   'Thảo: Một tối dọn quán, đèn tắt hết, nó nói: “Thảo, nếu tui có chuyện gì, bà đừng tin là tui tự làm. Tui còn mẹ.”',
   [['“Sao chị không nói với ai?”', 'Thảo: Tui hai mươi tuổi. Lỡ có người làm thật, thì người đó biết nó làm ở đâu, chắc biết luôn tui.'], ['“Chị về quê đúng bữa đó.”', 'Thảo: Chín giờ sáng. Vé tui còn giữ. Tui giữ để tự nhắc là tui bỏ nó lại.']],
   hoi.thao,
   'Chị lấy trong giỏ ra một tấm ảnh, bốn góc còn băng keo, với cái vé xe.',
   'Thảo: Đem đi giùm. Tui để trong nhà không ngủ được.',
-  'Đứa nhỏ nhìn Khải, đưa cho nó nửa cái bánh. Khải bẻ làm đôi, trả lại một nửa.',
+  'Đứa nhỏ chạy ra nhìn Khải, đưa cho nó nửa cái bánh. Khải bẻ làm đôi, trả lại một nửa.',
   '!an_di An đứng hút hết hai điếu liền, không nói gì.');
 
 talk('quan', 'mo_tu',

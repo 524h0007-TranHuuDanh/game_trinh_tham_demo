@@ -117,6 +117,7 @@ public final class EngineTests {
         check("dắt đường suốt phố, xe cộ nhường người", RoomTests::longWayThroughTraffic);
         check("người trên phố lại gần thì thành người thật", RoomTests::paperPeopleTurnRealUpClose);
         check("người ngoài phố ai cũng dựng được", RoomTests::everyoneCanBeSeated);
+        check("bấm nói chuyện thì ai cũng mở lời", RoomTests::everyoneAnswersWhenSpokenTo);
         check("cử chỉ dựng một lần, ai cũng làm được", RoomTests::gesturesAreShared);
         check("JSON nhiều dòng trong kịch bản và nguyên văn trong lệnh", EngineTests::scriptsKeepJson);
         System.out.println(failures == 0 ? "TẤT CẢ ĐẠT" : failures + " KIỂM THỬ LỖI");

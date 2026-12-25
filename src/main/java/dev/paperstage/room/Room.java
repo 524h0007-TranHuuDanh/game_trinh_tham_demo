@@ -763,7 +763,7 @@ public final class Room {
             empty(hero);
             return o.text("verb", "Ngắm") + " " + name;
         }
-        if (!o.has("act")) {
+        if (!o.has("act") || o.has("cast")) { // người đứng đó thì act là việc của họ (quạt lò, rửa chén), không phải của Khải
             if (o.has("idle") && !props.right().isEmpty()) { // cần cả hai tay
                 empty(hero);
                 jobs.add(() -> {

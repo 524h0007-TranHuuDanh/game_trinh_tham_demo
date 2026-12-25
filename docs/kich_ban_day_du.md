@@ -153,7 +153,7 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 #### Đoạn 1
 
-🎬 *Cắt cảnh, 12 giây.*
+🎬 *Cắt cảnh, 19 giây.*
 
 **Khải:** Ê, tao tới rồi nè.
 
@@ -165,7 +165,7 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 #### Đoạn 2a
 
-🎬 *Cắt cảnh, 20 giây.*
+🎬 *Cắt cảnh, 22 giây.*
 
 **Khải:** Đụ má, hết hồn.
 
@@ -177,11 +177,11 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 **Đức:** Rồi, ông streamer, dạo này sao? Còn ai coi không?
 
-▶ **Bạn chọn:** “Còn chớ. Tối qua phá xong một vụ.” → *đoạn 3a* · (Thả thính An cho vui) → *đoạn tha* · “Tao thì vậy hoài. Tiệm mày sao rồi An?” → *đoạn 3b* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho*
+▶ **Bạn chọn:** “Còn chớ. Tối qua phá xong một vụ.” → *đoạn 3a* · (Thả thính An cho vui) → *đoạn tha* · “Tao thì vậy hoài. Tiệm mày sao rồi An?” → *đoạn 3b* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho* · (Ghé ngồi xổm cạnh Đức) → *đoạn doi_d* · (Ghé ngồi xổm cạnh An) → *đoạn doi_a*
 
 #### Đoạn 2b
 
-🎬 *Cắt cảnh, 21 giây.*
+🎬 *Cắt cảnh, 23 giây.*
 
 **Khải:** Tụi bây làm tao tưởng có chuyện gì.
 
@@ -193,11 +193,11 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 **Đức:** Rồi, ông streamer, dạo này sao? Còn ai coi không?
 
-▶ **Bạn chọn:** “Còn chớ. Tối qua phá xong một vụ.” → *đoạn 3a* · (Thả thính An cho vui) → *đoạn tha* · “Tao thì vậy hoài. Tiệm mày sao rồi An?” → *đoạn 3b* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho*
+▶ **Bạn chọn:** “Còn chớ. Tối qua phá xong một vụ.” → *đoạn 3a* · (Thả thính An cho vui) → *đoạn tha* · “Tao thì vậy hoài. Tiệm mày sao rồi An?” → *đoạn 3b* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho* · (Ghé ngồi xổm cạnh Đức) → *đoạn doi_d* · (Ghé ngồi xổm cạnh An) → *đoạn doi_a*
 
 #### Đoạn tha
 
-🎬 *Cắt cảnh, 19 giây.*
+🎬 *Cắt cảnh, 23 giây.*
 
 **Khải:** An ơi, tiệm mày vá được tim không? Tim tao xì hơi rồi nè.
 
@@ -209,7 +209,7 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 #### Đoạn 3a
 
-🎬 *Cắt cảnh, 35 giây.*
+🎬 *Cắt cảnh, 40 giây.*
 
 **Khải:** Còn chớ. Tối qua ba trăm mười hai đứa ngồi coi tao phá án.
 
@@ -225,11 +225,11 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 **Đức:** Còn tao thì ngồi viết quảng cáo nước rửa chén. “Sạch tới mức quên luôn chuyện cũ.”
 
-▶ **Bạn chọn:** “Nhắc chuyện cũ… nhớ cái nhà vệ sinh không?” → *đoạn 4a* · “Ê, bà chủ nhiệm lớp mình còn dạy không?” → *đoạn 4b* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho*
+▶ **Bạn chọn:** “Nhắc chuyện cũ… nhớ cái nhà vệ sinh không?” → *đoạn 4a* · “Ê, bà chủ nhiệm lớp mình còn dạy không?” → *đoạn 4b* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho* · (Ghé ngồi xổm cạnh Đức) → *đoạn doi_d* · (Ghé ngồi xổm cạnh An) → *đoạn doi_a*
 
 #### Đoạn 3b
 
-🎬 *Cắt cảnh, 30 giây.*
+🎬 *Cắt cảnh, 32 giây.*
 
 **Khải:** Tao thì vẫn vậy, tối lên sóng, sáng ngủ. Còn tiệm mày sao rồi?
 
@@ -243,11 +243,11 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 **An:** Thì tao rượt theo tao trả! Nó tưởng bị đòi nợ, chạy muốn sút dép!
 
-▶ **Bạn chọn:** “Hồi nhỏ mày đâu có hiền vậy. Nhớ cái nhà vệ sinh không?” → *đoạn 4a* · “Ê, bà chủ nhiệm lớp mình còn dạy không?” → *đoạn 4b* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho*
+▶ **Bạn chọn:** “Hồi nhỏ mày đâu có hiền vậy. Nhớ cái nhà vệ sinh không?” → *đoạn 4a* · “Ê, bà chủ nhiệm lớp mình còn dạy không?” → *đoạn 4b* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho* · (Ghé ngồi xổm cạnh Đức) → *đoạn doi_d* · (Ghé ngồi xổm cạnh An) → *đoạn doi_a*
 
 #### Đoạn 4a
 
-🎬 *Cắt cảnh, 48 giây.*
+🎬 *Cắt cảnh, 57 giây.*
 
 **Khải:** Nhớ cái nhà vệ sinh lớp Bốn không?
 
@@ -269,11 +269,11 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 **Đức:** Vì bịch cóc ngâm.
 
-▶ **Bạn chọn:** “Còn cái kính quấn băng keo của mày nữa.” → *đoạn 5* · (Xoay lon bia trên bàn) → *đoạn 6* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho*
+▶ **Bạn chọn:** “Còn cái kính quấn băng keo của mày nữa.” → *đoạn 5* · (Xoay lon bia trên bàn) → *đoạn 6* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho* · (Ghé ngồi xổm cạnh Đức) → *đoạn doi_d* · (Ghé ngồi xổm cạnh An) → *đoạn doi_a*
 
 #### Đoạn 4b
 
-🎬 *Cắt cảnh, 29 giây.*
+🎬 *Cắt cảnh, 34 giây.*
 
 **Khải:** Bà chủ nhiệm lớp mình còn dạy không ta?
 
@@ -287,7 +287,7 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 **Đức:** Tao nói còn. Còn y nguyên.
 
-▶ **Bạn chọn:** “Còn cái kính quấn băng keo của mày nữa.” → *đoạn 5* · (Xoay lon bia trên bàn) → *đoạn 6* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho*
+▶ **Bạn chọn:** “Còn cái kính quấn băng keo của mày nữa.” → *đoạn 5* · (Xoay lon bia trên bàn) → *đoạn 6* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho* · (Ghé ngồi xổm cạnh Đức) → *đoạn doi_d* · (Ghé ngồi xổm cạnh An) → *đoạn doi_a*
 
 #### Đoạn cung
 
@@ -311,7 +311,7 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 #### Đoạn 5
 
-🎬 *Cắt cảnh, 19 giây.*
+🎬 *Cắt cảnh, 24 giây.*
 
 **Khải:** Còn cái kính quấn băng keo trong của mày nữa. Đeo từ lớp Sáu tới lớp Chín.
 
@@ -321,7 +321,7 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 **Đức:** Quên rồi. Uống đi.
 
-▶ **Bạn chọn:** (Xoay lon bia trên bàn) → *đoạn 6* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho*
+▶ **Bạn chọn:** (Xoay lon bia trên bàn) → *đoạn 6* · Cụng ly → *đoạn cung* · Vỗ đùi cười → *đoạn dui* · Hò lên → *đoạn ho* · (Ghé ngồi xổm cạnh Đức) → *đoạn doi_d* · (Ghé ngồi xổm cạnh An) → *đoạn doi_a*
 
 #### Đoạn 6
 
@@ -333,7 +333,7 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 #### Đoạn 6b
 
-🎬 *Cắt cảnh, 8 giây.*
+🎬 *Cắt cảnh, 9 giây.*
 
 **Khải:** …Thôi. Không có gì.
 
@@ -343,7 +343,7 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 #### Đoạn 7
 
-🎬 *Cắt cảnh, 9 giây.*
+🎬 *Cắt cảnh, 11 giây.*
 
 **Khải:** Không biết Linh giờ sao ha.
 
@@ -353,7 +353,7 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 #### Đoạn 8a
 
-🎬 *Cắt cảnh, 37 giây.*
+🎬 *Cắt cảnh, 43 giây.*
 
 **Khải:** Tao hỏi thăm thôi mà.
 
@@ -375,7 +375,7 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 #### Đoạn 8b
 
-🎬 *Cắt cảnh, 37 giây.*
+🎬 *Cắt cảnh, 43 giây.*
 
 **Khải:** Mày sao vậy Đức?
 
@@ -397,7 +397,7 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 #### Đoạn 9a
 
-🎬 *Cắt cảnh, 18 giây.*
+🎬 *Cắt cảnh, 19 giây.*
 
 **Khải:** Mai đi.
 
@@ -407,7 +407,7 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 #### Đoạn 9b
 
-🎬 *Cắt cảnh, 21 giây.*
+🎬 *Cắt cảnh, 23 giây.*
 
 **Khải:** Tao chỉ muốn biết nó có ổn không. Thấy nó ổn là tao về. Mai đi.
 
@@ -447,6 +447,10 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 #### Bà Tư bán hột vịt, má An
 
+**Bà Tư:** Thằng Hậu dọn xe đi rồi. Người ta kéo tới chỉ mặt. Mày làm chi vậy con? *(chỉ khi đã qua đoạn “buoc_hau_dang”)*
+
+**Bà Tư:** Ông thầy gì đó kêu phường hỏi nhà mày ở đâu. *(chỉ khi đã qua đoạn “buoc_quan_dang”)*
+
 **Bà Tư:** Cái thằng ốm tong teo! Ngồi đó, hai trứng, khỏi cãi.
 
 **Bà Tư:** Hồi ba mày mất, mày ngủ bộ ván nhà tao hai đêm. Nằm quay mặt vô vách, ai kêu gì cũng ừ.
@@ -480,6 +484,10 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 *Khải ăn hết tô. Không nhớ là nó ngon hay không.*
 
 #### Chị bán hàng ở chợ
+
+**Chị bán hàng:** Nghe em đăng thằng sửa quạt lên mạng. Nó sửa giùm cả chợ, chưa lấy ai đồng công. *(chỉ khi đã qua đoạn “buoc_minh_dang”)*
+
+**Chị bán hàng:** Cô Loan khóc ngoài chợ sáng nay. Em coi lại mình đi. *(chỉ khi đã qua đoạn “buoc_loan_dang”)*
 
 **Chị bán hàng:** Lâu quá mới thấy em ra chợ. Hồi đó đi với con nhỏ cột nơ trắng, hai đứa giành nhau bịch chè.
 
@@ -674,6 +682,10 @@ Dưới đây là đủ các đoạn của bàn nhậu; tên đoạn sau mỗi l
 
 #### Vào trong tiệm
 
+**Minh:** Mày tới nữa hả. Bữa trước mày nói tao làm, tao nhớ nguyên văn. *(chỉ khi đã qua đoạn “buoc_minh”)*
+
+**Minh:** Người ta chọi đá bể cái tủ kính. Hỏi lẹ rồi đi. *(chỉ khi đã qua đoạn “buoc_minh_dang”)*
+
 *Minh không đuổi. Anh kéo cửa xuống thêm một nấc, cho hàng xóm khỏi dòm.*
 
 ▶ **Bạn chọn:**
@@ -847,6 +859,8 @@ Khung ảnh đám giỗ treo trên quầy Minh. Đưa tay chạm thì **lật đ
 **Cảnh.** Phố trước phòng giao dịch: tấm bảng khai trương, chồng két, xe ba gác, xe bánh mì, ghế đá.
 
 #### Ngồi xuống cạnh An và Đức
+
+**Vy:** Ông nêu tên tui xong rồi còn đi theo tui? *(chỉ khi đã qua đoạn “buoc_vy”)*
 
 **An:** Cúi xuống. Cúi nữa. Cái đầu mày cao quá.
 
@@ -1367,6 +1381,10 @@ Khung ảnh đám giỗ treo trên quầy Minh. Đưa tay chạm thì **lật đ
 
 #### Cô Loan
 
+**Cô Loan:** Cậu nói tui làm hại con nhỏ. Tui nuôi nó ba tháng cơm đó. *(chỉ khi đã qua đoạn “buoc_loan”)*
+
+**Cô Loan:** Quán tui từ bữa đó vắng hoe. Đứng đó mà hỏi. *(chỉ khi đã qua đoạn “buoc_loan_dang”)*
+
 *Cô Loan bưng bình trà đá ra, ngồi đối diện. Bà nhìn cái ghế trước khi nhìn mặt nó.* *(chỉ khi đã ngồi bàn số bảy)*
 
 **Cô Loan:** Con Linh hả. Tui cho nó nghỉ. Đừng nhìn tui kiểu đó.
@@ -1499,6 +1517,11 @@ Khung ảnh đám giỗ treo trên quầy Minh. Đưa tay chạm thì **lật đ
 > ▶ “Tới liền.” → Má tao nghe mày tới bả đi mua thêm vịt.  
 > ▶ “Để tao coi.” → Ờ. Coi.  
 > *Không trả lời kịp:* Khỏi trả lời cũng được. Biết rồi.  
+
+📱 **Đức:** Phòng mày ẩm, giấy tờ mốc hết. Đưa tao giữ giùm xấp đó cho.
+
+> ▶ “Thôi, để tao giữ.” → Ừ. Tuỳ mày. Mốc thì đừng kêu.  
+> ▶ “Để tao coi.” → Tối tao ghé lấy. Có nấu mì.  
 
 #### An bán xe
 
@@ -1634,6 +1657,8 @@ Khung ảnh đám giỗ treo trên quầy Minh. Đưa tay chạm thì **lật đ
 **Cảnh.** Xe cà phê của Hậu.
 
 #### Hậu, xe cà phê
+
+**Hậu:** Anh còn dám ghé? Uống thì trả tiền, hỏi thì tui nghĩ lại. *(chỉ khi đã qua đoạn “buoc_hau”)*
 
 *Nghe tới Linh, Hậu đứng khựng, ca sữa rót tràn ra ngoài. Trong ngăn xe, bọc ni lông, có một cái bảng tên: LINH.*
 
@@ -1907,7 +1932,7 @@ Khung ảnh đám giỗ treo trên quầy Minh. Đưa tay chạm thì **lật đ
 
 #### Gặp Thảo ở bến xe
 
-*Thảo đang cho con uống nước ở ghế chờ. Thấy người xăm trổ thì định đứng dậy, nghe tên Linh thì ngồi im.*
+*Thảo đứng giữ túi, mắt canh đứa nhỏ đang ăn bánh ở ghế chờ phía trong. Thấy người xăm trổ thì định bỏ đi, nghe tên Linh thì đứng im.*
 
 **Thảo:** Một tối dọn quán, đèn tắt hết, nó nói: “Thảo, nếu tui có chuyện gì, bà đừng tin là tui tự làm. Tui còn mẹ.”
 
@@ -1985,9 +2010,9 @@ Khung ảnh đám giỗ treo trên quầy Minh. Đưa tay chạm thì **lật đ
 
 **Thảo:** Đem đi giùm. Tui để trong nhà không ngủ được.
 
-*Đứa nhỏ nhìn Khải, đưa cho nó nửa cái bánh. Khải bẻ làm đôi, trả lại một nửa.*
+*Đứa nhỏ chạy ra nhìn Khải, đưa cho nó nửa cái bánh. Khải bẻ làm đôi, trả lại một nửa.*
 
-*An đứng hút hết hai điếu liền, không nói gì.*
+*An đứng hút hết hai điếu liền, không nói gì.* *(chỉ khi chưa: an_di)*
 
 📄 **Vé xe Thảo giữ** *(Nhà xe Tám Lành)*
 
@@ -2058,6 +2083,8 @@ Từ đây An gửi dần: **tiệm tạp hoá bán sim** (“Má tao biết bà
 **Cảnh.** Phòng khoa thầy Quân, giảng đường cô Nga. An đi cùng trở lại.
 
 #### Thầy Quân
+
+**Thầy Quân:** Em nói thầy vậy trước người ta. Thầy không quên đâu. *(chỉ khi đã qua đoạn “buoc_quan”)*
 
 *Nghe tên Linh, việc đầu tiên thầy Quân làm là đứng dậy đóng cửa.*
 
@@ -2552,6 +2579,22 @@ Ba giờ sáng. Minh gửi một tấm hình, không chữ: **tấm thứ hai sa
 >
 > **An:** Đưa thứ khác coi.
 >
+**Đức:** Rồi. Giờ tao hỏi. Mày. Tối mùng bảy tháng Sáu, mày ở đâu?
+
+▶ **Bạn chọn:**
+
+**“Ở nhà.”**
+
+> **Khải:** Tao ở nhà.
+>
+**“Tao không nhớ.”** → nhưng miệng Khải nói: “Tao ở nhà.”
+
+**“Mày đừng có lảng.”** → nhưng miệng Khải nói: “Tao ở nhà.”
+
+*An quay qua nhìn Khải, lâu hơn cần thiết.*
+
+**Đức:** Đó. Giỏi vậy sao không điều tra cái đó?
+
 **Khải:** Sao mày làm vậy?
 
 *Đức nhìn nó rất lâu, và cái nhìn đó đổi dần, từ hối lỗi sang một thứ khác.*
@@ -2572,11 +2615,31 @@ Ba giờ sáng. Minh gửi một tấm hình, không chữ: **tấm thứ hai sa
 >
 > **Đức:** Mày quên đi. Mày quên giỏi lắm.
 >
+**Đức:** Mày ngừng đi. Tao xin mày. Tao mất việc, tao mất ngủ, tao nuốt cái này bảy năm…
+
+▶ **Bạn chọn:**
+
+**Dồn tiếp**
+
+> **Đức:** Được. Mày muốn tới cùng thì tao đi tới cùng.
+>
+**Tắt vòi nước, ngồi xuống nền bếp đợi**
+
+> *Im rất lâu.*
+>
+> **Đức:** …Mày không hỏi nữa hả.
+>
+> **Khải:** Chừng nào mày nói được thì nói.
+>
+> *Đức lau tay, cất dao lên giá, đủ năm cây.*
+>
+> **Đức:** Đừng mở cái ngăn đó một mình. Kêu tao.
+>
 **Đức:** Tụi bây cứ đi tới cuối đi. Tới cuối thì có ba đứa mình ở đó, chớ có ai đâu.
 
 *An mở cửa. Đức đi ra, không lấy áo khoác.*
 
-*Đi ngang giá dao, nó vuốt lại cho mấy cái cán thẳng hàng.*
+*Đi ngang giá dao, nó vuốt lại cho mấy cái cán thẳng hàng. Thiếu một cây.* *(chỉ khi đã qua đoạn “don_duc”)*
 
 *An lượm từng miếng chén bể. Nó lượm rất kỹ, như sợ sót.*
 
@@ -2595,6 +2658,16 @@ Ba giờ sáng. Minh gửi một tấm hình, không chữ: **tấm thứ hai sa
 
 > ▶ “Còn tao với mày mà.” → Đã xem.  
 > ▶ “…” → Đã xem.  
+
+📱 **Đức:** Tao mới hỏi được: thằng Minh dọn tiệm trong đêm. Mày dí nó đi, chậm là mất dấu.
+
+> ▶ “Ai nói mày?” → Người ta nói. Mày đi hay không?  
+> ▶ “Để mai tao qua.” → Mai nó đi rồi.  
+
+📱 **Đức:** Nhậu không? Sinh nhật mày tao chưa bù. Sáng nay luôn, tao xin nghỉ rồi.
+
+> ▶ “Sáng nay tao kẹt.” → Kẹt gì? Đi gặp ai?  
+> ▶ “Để bữa khác.” → Bữa khác của mày là bảy năm.  
 
 #### Đi ngang thì ký ức rỉ ra
 
@@ -2766,6 +2839,11 @@ Ba giờ sáng. Minh gửi một tấm hình, không chữ: **tấm thứ hai sa
 > ▶ “Không nhớ.” → Đã xem.  
 
 📱 **Đức:** Mày tìm ra thì tao cũng hết. Mày có nghĩ tới khúc đó không?
+
+📱 **Đức:** Đêm qua tao ngủ lại, có dọn giùm cái sọt rác. Mấy tờ rách tao bỏ luôn nha.
+
+> ▶ “Tờ nào?” → Giấy rách thì tờ nào chẳng là tờ rách.  
+> ▶ “…” → Đã xem.  
 
 #### An hỏi
 
@@ -2992,7 +3070,7 @@ Ba giờ sáng. Minh gửi một tấm hình, không chữ: **tấm thứ hai sa
 
 > *Mùi nước rửa ảnh. Mùi sữa.*
 >
-**Gọi cho An**
+**Gọi cho An** *(chỉ khi chưa: gat_an)*
 
 > *Chuông reo một tiếng thì có người bắt máy.*
 >
@@ -3004,10 +3082,36 @@ Ba giờ sáng. Minh gửi một tấm hình, không chữ: **tấm thứ hai sa
 >
 > *Tay nó đã mở rồi.*
 >
+**Gọi cho An** *(chỉ khi đã qua đoạn “gat_an”)*
+
+> *Chuông đổ tới hết. Không ai bắt máy.*
+>
+> *Tay nó đã mở rồi.*
+>
 *Trong đó tối. Có một sợi dây căng ngang, kẹp đầy ảnh.*
 
-*Phía sau lưng, bậc cầu thang thứ ba kêu một tiếng. Khải không nghe thấy.*
+*Phía sau lưng, bậc cầu thang thứ ba kêu một tiếng. Khải không nghe thấy.* *(chỉ khi chưa: doi_duc)*
 
+*Đức xuống. Trong tay không có dao, chỉ có cái quẹt lửa của An.* *(chỉ khi đã qua đoạn “doi_duc”)*
+
+**Đức:** Đốt đi. Đốt là xong. Công an đóng hồ sơ rồi. Mẹ nó tin rồi. Lần này tao quên chung. *(chỉ khi đã qua đoạn “doi_duc”)*
+
+▶ **Bạn chọn:**
+
+**Đốt** *(chỉ khi đã qua đoạn “doi_duc”)*
+
+> *Ảnh cong mép. Tấm cuối cùng cháy là cái nơ trắng.*
+>
+> *Đen. Tiếng quạt.*
+>
+**Giữ** *(chỉ khi đã qua đoạn “doi_duc”)*
+
+> *Khải gỡ từng tấm, xếp theo thứ tự, không thiếu tấm nào.*
+>
+> **Khải:** Đem theo. Cho má nó coi.
+>
+> *Đức gật. Nó ngồi bệt xuống, khóc không ra tiếng.*
+>
 #### Kho ảnh
 
 🎬 *Cắt cảnh “Dưới gầm cầu thang”, 223 giây.*
@@ -3121,9 +3225,13 @@ Ba giờ sáng. Minh gửi một tấm hình, không chữ: **tấm thứ hai sa
 
 **Cô Hạnh:** Trời đất, đi đâu sớm dữ? Tới rồi đó hả con? Vô ăn sáng.
 
-**Cô Hạnh:** Ba đứa đánh lộn hả? Lớn hết rồi mà còn. Đứng đó, bác lấy dầu.
+**Cô Hạnh:** Ba đứa đánh lộn hả? Lớn hết rồi mà còn. Đứng đó, bác lấy dầu. *(chỉ khi chưa: gat_an)*
 
-*An nhìn xuống đất. Đức đứng sau lưng An, đúng một bước, như hồi lớp Bốn.*
+**Cô Hạnh:** Đi có một mình hả con? Hai đứa kia đâu? Thôi đứng đó, bác lấy dầu. *(chỉ khi đã qua đoạn “gat_an”)*
+
+*An nhìn xuống đất. Đức đứng sau lưng An, đúng một bước, như hồi lớp Bốn.* *(chỉ khi chưa: gat_an)*
+
+*Sau lưng không có ai đứng.* *(chỉ khi đã qua đoạn “gat_an”)*
 
 *Tới rồi đó hả con.*
 
@@ -3131,6 +3239,18 @@ Ba giờ sáng. Minh gửi một tấm hình, không chữ: **tấm thứ hai sa
 
 ▶ **Bạn chọn:**
 
+**“Bác ơi. Thằng Đức biết hết. Bác hỏi nó.”** *(chỉ khi đã qua đoạn “coi_so_truc”)*
+
+> *Cô Hạnh không hỏi lại. Bà nhìn Đức.*
+>
+> *Đức đứng đúng một bước sau lưng An. Nó nhìn Khải. Gõ ngón tay lên khung cổng, ba cái.*
+>
+> **Đức:** …Dạ. Con biết.
+>
+> *Nó nhận hết. Không kéo theo ai một chữ.*
+>
+> *Mấy tháng sau.*
+>
 **“Bác ơi. Linh không có tự đi.”**
 
 > *Cây chổi trong tay bà dừng lại.*
@@ -3141,19 +3261,19 @@ Ba giờ sáng. Minh gửi một tấm hình, không chữ: **tấm thứ hai sa
 >
 > **Khải:** Bác ơi. Linh không có tự đi.
 >
-*Cổng còn mở. Cây nhang đầu ngày vừa bén, khói đi thẳng lên rồi ngoặt ra phía cửa, chỗ có người.*
+*Cổng còn mở. Cây nhang đầu ngày vừa bén, khói đi thẳng lên rồi ngoặt ra phía cửa, chỗ có người.* *(chỉ khi chưa: do_duc)*
 
-*Nó hít một hơi, và bắt đầu kể từ đầu, theo đúng thứ tự, lần này không xóa một thứ gì.*
+*Nó hít một hơi, và bắt đầu kể từ đầu, theo đúng thứ tự, lần này không xóa một thứ gì.* *(chỉ khi chưa: do_duc)*
 
-*Bà nghe hết. Bà không đánh, không la. Bà tháo tạp dề, xếp lại làm tư, rồi ngồi xuống bậc thềm.*
+*Bà nghe hết. Bà không đánh, không la. Bà tháo tạp dề, xếp lại làm tư, rồi ngồi xuống bậc thềm.* *(chỉ khi chưa: do_duc)*
 
-*Rất lâu sau bà mới nói được một câu.*
+*Rất lâu sau bà mới nói được một câu.* *(chỉ khi chưa: do_duc)*
 
-**Cô Hạnh:** Con ra ngoài đó nói với nó đi. Nói với bác thì bác nghe rồi.
+**Cô Hạnh:** Con ra ngoài đó nói với nó đi. Nói với bác thì bác nghe rồi. *(chỉ khi chưa: do_duc)*
 
-**Cô Hạnh:** Nói xong thì đi tới chỗ phải tới.
+**Cô Hạnh:** Nói xong thì đi tới chỗ phải tới. *(chỉ khi chưa: do_duc)*
 
-*Trời kéo mây từ phía chợ.*
+*Trời kéo mây từ phía chợ.* *(chỉ khi chưa: do_duc)*
 
 #### Nghĩa trang
 

@@ -139,7 +139,7 @@ f.pose('D', 'Kết ngồi bệt ngước').look('D', 'K').face('D', 'CAM_HAN', 1
 f.pose('K', 'Kết gằm mặt').face('K', 'TAI_NHOT', 1).look('K', '').cut(...KC, { zoom: 1.15 }).wait(1.6);
 f.cut(...DF).pose('D', 'Kết ngồi bệt chồm').face('D', 'GAT', 1).say('D', 'Quên xong rồi đi điều tra. Dở cái trò thám tử của mày ra, gõ cửa từng nhà, hỏi đứa nào hại Linh.', { pause: 0.5 });
 f.face('D', 'CAM_HAN', 1).say('D', 'Mày biết tao đi kế bên mày mà tao nghe cái gì không?', { pause: 1.0 });
-f.pose('D', 'Kết ngồi bệt').look('D', '').face('D', 'THAN_THO', 1).cut([-0.5, 1.7, 0.66], [X, 1.32, 0.7]).say('D', 'Mười một giờ năm mươi. Mày gọi cho tao. Mày nói: tao về tới rồi.', { pause: 0.5 }).say('D', 'Giọng mày bình thường lắm. Như đi mua bánh mì về.', { pause: 0.6 }).say('D', 'Nghe là tao biết. Mà tao thà tin mấy bài tao viết làm nó chết. Mười ngón tay này nè.', { pause: 1.0 });
+f.pose('D', 'Kết ngồi bệt').look('D', '').face('D', 'THAN_THO', 1).cut([-0.5, 1.7, 0.66], [X, 1.32, 0.7]).say('D', 'Mười một giờ năm mươi. Mày gọi cho tao. Mày nói: tao về tới rồi.', { pause: 0.5 }).cut(KC[0], [2.15, 2.7, 1.57], { zoom: 1.45 }).face('K', 'NGHEN', 1).say('D', 'Giọng mày bình thường lắm. Như đi mua bánh mì về.', { pause: 0.6 }).cut(...DF, { zoom: 1.3 }).face('D', 'CUOI_CHUA_CHAT', 0.9).say('D', 'Nghe là tao biết. Mà tao thà tin mấy bài tao viết làm nó chết. Mười ngón tay này nè.', { pause: 1.0 });
 f.cut([-0.9, 3.35, 1.25], [X + 0.3, 1.2, 0.85]).pose('D', 'Kết ngồi bệt ngước').look('D', 'K').say('D', 'Bảy bữa sau mày ngồi ăn cháo, mày hỏi tao: Linh còn giận tao không?', { pause: 0.6 });
 f.cut(...DF, { zoom: 1.5 }).face('D', 'NGHEN', 1).say('D', 'Tao nói: còn giận.', { pause: 0.6 }).face('D', 'KHOC_NAC', 0.9).say('D', 'Có hai chữ. Tao nuốt bảy năm, không trôi.', { pause: 1.0 });
 f.cut(...KC, { zoom: 1.35 }).face('K', 'NGHEN', 1).wait(1.9);
@@ -160,7 +160,7 @@ f.cut([-1.35, 1.2, 1.35], [0.75, 0.92, 1.32]).face('K', 'THAN_THO', 1).wait(0.7)
 f.pose('A', 'Kết đứng lặng').face('A', 'BUON', 1).go('A', [X, -0.1], 0.9).pose('D', 'Kết ngồi bệt').go('D', [X + 0.35, 1.75], 0.6, 'out').face('D', 'KHOC', 0.8).look('D', '').wait(0.9);
 f.go('K', [X, 0.6], 1.1, 'linear').turn('K', -90, 0.9).wait(1.3);
 // đấm yếu ớt
-const KA = [[-1.2, 0.12, 1.36], [X, 0.2, 1.32]], KK = [[-0.42, -0.42, 1.36], [X, 0.62, 1.4]], AA = [[-0.42, 0.88, 1.4], [X, -0.2, 1.48]];
+const KA = [[-1.2, 0.12, 1.36], [X, 0.2, 1.32]], KK = [[-0.42, -0.42, 1.36], [X, 0.62, 1.50]], AA = [[-0.42, 0.88, 1.4], [X, -0.2, 1.48]];
 f.cut(...KA).pose('K', 'Kết đấm yếu').wait(0.75).say('K', 'Mày đánh tao đi An.', { pause: 0.5 });
 f.pose('K', 'Kết gằm mặt').wait(0.45).pose('K', 'Kết đấm yếu').wait(0.7).say('K', 'Đánh đi.', { pause: 0.7 });
 f.cut(...KK, { zoom: 1.35 }).face('K', 'CUOI_RUNG_RUNG', 1).say('K', 'Hồi đó mày đánh tao năm cái. Tao đứng dậy đủ năm.', { pause: 0.7 });

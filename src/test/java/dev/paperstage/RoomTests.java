@@ -208,6 +208,30 @@ final class RoomTests {
         expect(w.engine.hero(2).actor() == null, "đám đông không chiếm chỗ người thứ ba của cắt cảnh");
     }
 
+    /** Đứng trước mặt ai bắt chuyện được thì bấm là phải mở lời, kể cả người đang dở tay (quạt lò, rửa chén). */
+    static void everyoneAnswersWhenSpokenTo() throws Exception {
+        StringBuilder silent = new StringBuilder();
+        for (String map : List.of("pho", "phong_khai", "quan_mua", "tiem_minh", "phong_quan", "giang_duong")) {
+            var objects = dev.paperstage.storage.JsonView.of(dev.paperstage.storage.Json.parse(Files.readString(Path.of("data/room/" + map + ".json")))).child("objects").map();
+            for (var entry : objects.entrySet()) {
+                var one = dev.paperstage.storage.JsonView.of(entry.getValue());
+                if (!one.has("cast") || !one.has("act") || !one.has("talk")) continue;
+                Watch w = new Watch();
+                w.run("life.auto off");
+                if (one.has("after")) w.run("story.mark " + one.text("after", ""));
+                w.run("map.open " + map);
+                w.engine.update();
+                double[] stand = one.numbers("stand");
+                w.engine.hero(0).teleport(new dev.paperstage.math.Vec3(stand[0], stand[1], 0.1));
+                w.engine.update();
+                w.run("room.use " + entry.getKey());
+                for (int i = 0; i < 900 && !w.engine.talk().active(); i++) w.engine.update();
+                if (!w.engine.talk().active()) silent.append(' ').append(map).append('/').append(entry.getKey());
+            }
+        }
+        expect(silent.isEmpty(), "bấm nói chuyện mà không mở lời:" + silent);
+    }
+
     /** Ai được gọi ra phố, vô nhà cũng phải dựng được, làm được việc của mình; hồ sơ hỏng thì người đó đứng mãi bằng hình giấy mà không ai hay. */
     static void everyoneCanBeSeated() throws Exception {
         Watch w = new Watch();
