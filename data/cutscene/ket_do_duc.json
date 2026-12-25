@@ -12,4 +12,4 @@
 
  "events":[{"t":1.6,"voice":"Mấy tháng sau. Kênh đông hơn bao giờ hết: “streamer phá án vụ bạn gái cũ”."},{"t":6.992,"voice":""},{"t":7.992,"say":"Rồi, tới phần mọi người chờ nè. Vụ này tui phá một mình."},{"t":12.19,"hush":true},{"t":14.99,"voice":"An không còn nhắn. Trên bàn, ly cà phê nhiều sữa."},{"t":18.932,"voice":""},{"t":21.532,"voice":"mây_trắng: Anh ngủ được không?"},{"t":24.372,"voice":""},{"t":27.972,"voice":"Khung trả lời mở. Không có từ nào để ghép."},{"t":31.508,"voice":""}],
 
- "faces":[{"t":0,"face":"MIM_CUOI","amount":0.6},{"t":13.39,"face":"CUOI_TUOI","amount":0.7},{"t":20.332,"face":"BINH_THUONG","amount":0.8},{"t":26.372,"face":"SUNG_SO","amount":0.8}]}
+ "faces":[{"t":0,"face":"MIM_CUOI","amount":0.6},{"t":7.992,"face":"TU_HAO","amount":0.9},{"t":13.39,"face":"CUOI_CHE","amount":1},{"t":20.332,"face":"THAN_THO","amount":0.9},{"t":26.372,"face":"TAI_NHOT","amount":1}]}

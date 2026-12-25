@@ -28,7 +28,9 @@
         "colour": "#2e2a30",
         "shade": "#1f1c22",
         "shine": "#4a454e",
-        "art": false
+        "art": false,
+        "grain": 0.55,
+        "edge": 0.75
       }
     },
     "gear": [

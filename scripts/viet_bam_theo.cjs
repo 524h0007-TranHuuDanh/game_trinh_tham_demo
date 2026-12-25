@@ -52,13 +52,13 @@ f.turn('K', SAW, 0.01).turn('A', SAW, 0.01).pose('K', 'Rình trên').pose('A', '
 f.ramp('', 'fade', 1, 0, 0.8);
 f.cut([0.35, 208.35, 1.2], [-3.4, 207.62, 1.02], { zoom: 1.2 }).wait(0.9).say('A', 'Cổ đâu rồi?', { pause: 0.2 }).say('K', 'Mới đứng đó mà.', { pause: 0.35 });
 f.key('V', 'shown', 1).go('V', [-5.35, 208.45], 2.6, 'linear').voice('Đức: Tao nghe có mùi bánh mì.', { pause: 0.5 }).turn('V', 180, 0.35).wait(0.4).pose('V', 'Khoanh tay').face('V', 'NGHI_NGO', 0.9).wait(0.7);
-f.say('V', 'Kiếm ai vậy?', { pause: 0.15 }).say('K', 'Suỵt. Kiếm Vy.', { pause: 0.7 });
-f.face('K', 'SUNG_SO', 1).face('A', 'SUNG_SO', 1).pose('K', 'Rình đứng hình').wait(1.3);
+f.face('V', 'CHOC_QUE', 1).say('V', 'Kiếm ai vậy?', { pause: 0.15 }).say('K', 'Suỵt. Kiếm Vy.', { pause: 0.7 });
+f.face('K', 'SOC', 1).face('A', 'CHUNG_HUNG', 1).pose('K', 'Rình đứng hình').wait(1.3);
 // ba cái đầu quay lại, chậm
 const T1 = f.t;
 f.put('A', [-3.75, 208.55]).put('K', [-3.6, 207.9]).cut([-2.45, 209.75, 1.42], [-5.35, 208.45, 1.4], { zoom: 1.5 }).turn('K', [-5.35, 208.45], 1.1).turn('A', [-5.35, 208.45], 1.3).pose('A', 'Rình đứng hình').wait(0.5).say('V', 'Vy đây.', { pause: 0.9 });
 f.put('V', [-5.35, 207.0], 180).put('K', [-3.75, 207.65]).put('A', [-3.75, 206.95]).turn('K', [-5.35, 207.0], 0.01).turn('A', [-5.35, 207.0], 0.01);
-f.cut([-6.15, 209.0, 1.5], [-3.7, 206.95, 1.12], { shake: 0.004 }).pose('V', 'Rình ngoắc tay').face('V', 'GIAN', 0.8).say('V', 'Ra đây. Cả ba.', { pause: 0.1 }).pose('K', 'Rình đầu hàng').pose('A', 'Rình đầu hàng').wait(0.8).face('A', 'CUOI_GUONG', 1).say('A', 'Tụi tui… coi quảng cáo.', { pause: 0.5 });
+f.cut([-6.15, 209.0, 1.5], [-3.7, 206.95, 1.12], { shake: 0.004 }).pose('V', 'Rình ngoắc tay').face('V', 'GAT', 1).say('V', 'Ra đây. Cả ba.', { pause: 0.1 }).face('K', 'QUE_DO', 1).pose('K', 'Rình đầu hàng').pose('A', 'Rình đầu hàng').wait(0.8).face('A', 'CUOI_CHE', 1).say('A', 'Tụi tui… coi quảng cáo.', { pause: 0.5 });
 f.put('V', [-4.15, 209.3], 0).turn('V', [-3.8, 207.2], 0.01).look('K', 'V').look('A', 'V');
 f.turn('K', [-4.15, 209.3], 0.4).turn('A', [-4.15, 209.3], 0.4).cut([-6.3, 206.0, 1.55], [-3.95, 208.4, 1.28], { shake: 0.004 }).event('V', { hold: 'dt' }).pose('V', 'Cầm một tay xem').face('V', 'NGHIEM_NGHI', 0.9).wait(0.5).say('V', 'Alo, công an phường hả anh? Dạ, ba thằng.', { pause: 0.4 }).face('K', 'HOANG_HOT', 0.9);
 f.ramp('', 'fade', 0, 1, 0.5).wait(0.6);

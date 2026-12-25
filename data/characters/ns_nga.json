@@ -1,5 +1,5 @@
 {
-  "base": "sau",
+  "base": "co_tre",
   "id": "ns_nga",
   "name": "Cô Nga",
   "shape": {
@@ -26,7 +26,9 @@
         "colour": "#4a3a34",
         "shade": "#342823",
         "shine": "#78645a",
-        "art": false
+        "art": false,
+        "grain": 0.55,
+        "edge": 0.75
       }
     },
     "gear": [

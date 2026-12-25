@@ -26,7 +26,9 @@
         "colour": "#5d524c",
         "shade": "#453c37",
         "shine": "#8d817a",
-        "art": false
+        "art": false,
+        "grain": 0.55,
+        "edge": 0.75
       }
     }
   },

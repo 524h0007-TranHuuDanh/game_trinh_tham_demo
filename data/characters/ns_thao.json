@@ -1,5 +1,5 @@
 {
-  "base": "sau",
+  "base": "co_tre",
   "id": "ns_thao",
   "name": "Thảo",
   "shape": {
@@ -27,7 +27,9 @@
         "colour": "#1f1619",
         "shade": "#140e10",
         "shine": "#463840",
-        "art": false
+        "art": false,
+        "grain": 0.55,
+        "edge": 0.75
       }
     },
     "gear": [

@@ -117,7 +117,7 @@ f.pose('A', 'Kết đỡ').face('A', 'NGHIEN_RANG', 1);
 for (const [i, y] of [[0, -0.22], [1, -0.42], [2, -0.62]]) f.pose('D', i % 2 ? 'Kết đấm phải' : 'Kết đấm trái').go('D', [X, y - 0.02], 0.16).wait(0.17).hit(0.35, 0.6, 0.02).go('A', [X, y - 0.98], 0.18, 'out').wait(0.17);
 // nhịp 5: An bắt được nắm tay. Đứng khựng
 f.pose('D', 'Kết đấm phải').go('D', [X, -0.78], 0.16).wait(0.14).pose('A', 'Kết bắt đòn').go('A', [X, -1.62], 0.12).hit(0.5, 0.3, 0.05).wait(0.3);
-f.cut([-0.75, -1.35, 1.42], [X, -1.22, 1.38], { zoom: 1.1, shake: 0.006 }).face('A', 'BUON', 0.6).look('A', 'D').look('D', 'A').wait(0.5).say('A', 'Đủ chưa?', { pause: 0.35 }).face('D', 'KHOC', 0.7).say('D', 'CHƯA!', { for: 0.7, pause: 0 });
+f.cut([-0.75, -1.35, 1.42], [X, -1.22, 1.38], { zoom: 1.1, shake: 0.006 }).face('A', 'THO_DOC', 1).look('A', 'D').look('D', 'A').wait(0.5).say('A', 'Đủ chưa?', { pause: 0.35 }).face('D', 'THET_LEN', 1).say('D', 'CHƯA!', { for: 0.7, pause: 0 });
 f.cut(...side(-0.5), { shake: 0.02 }).pose('A', 'Kết đạp').face('A', 'GANG_SUC', 1).wait(0.24).hit(1, 0.12, 0.08).pose('D', 'Kết văng').face('D', 'DAU_DON', 1).curve('D', 'place', [[0, [X, -0.78, 0]], [0.22, [X, 0.1, 0.22]], [0.52, [X, 1.55, 0]]]);
 f.spot.D = [X, 1.55, 0]; f.dolly(...side(0.5), 0.55, { ease: 'out' }).wait(0.52).pose('D', 'Kết ngồi bệt').go('D', [X, 1.9], 0.35, 'out').hit(0.4, 0.5, 0.03);
 for (let i = 2; i < 7; i++) f.curve('', 'prop:anh_' + (i + 1), [[0, [0, 0, 0, 0]], ...[1, 2, 3, 4, 5, 6].map(k => [0.17 * k, [0, 0, 0, (k % 2 ? 1 : -1) * (15 - k * 2) * (i % 2 ? 1 : -0.8)]]), [1.25, [0, 0, 0, 0]]], 'inout');
@@ -129,45 +129,45 @@ f.pose('D', 'Kết thủ thế').face('D', 'GAO_KHOC', 1).put('D', [X, 1.95], -9
 f.event('D', { say: 'AAAAA!' }).go('D', [X, 0.72], 0.55, 'in').go('A', [X, -0.42], 0.55, 'in').wait(0.4).pose('D', 'Kết đấm phải').wait(0.05).pose('A', 'Kết đấm trái').wait(0.1).event('D', { hush: true });
 f.cut([-1.35, 0.2, 1.3], [X, 0.22, 1.32], { shake: 0.004 }).go('D', [X, 0.58], 0.16, 'linear').go('A', [X, -0.2], 0.16, 'linear').curve('', 'rate', [[0, 0.2], [0.16, 0.2]]).wait(0.14);
 f.hit(1, 0.08, 0.09).pose('D', 'Kết trúng mặt').face('D', 'DAU_DON', 1).wait(0.12).pose('D', 'Kết xoay ngã').go('D', [X, 1.0], 0.35, 'out').wait(0.2).cut(...side(0.45, { z: 1.0, at: 0.9 }), { shake: 0.004 }).wait(0.2).pose('D', 'Kết ngồi bệt').go('D', [X, 1.35], 0.3, 'out').wait(0.45);
-f.key('A', 'tempo', 1).key('D', 'tempo', 1).pose('A', 'Kết đứng thở').face('A', 'MET_MOI', 0.9).face('D', 'MET_MOI', 0.9).wait(2.4);
+f.key('A', 'tempo', 1).key('D', 'tempo', 1).pose('A', 'Kết đứng thở').face('A', 'THO_DOC', 1).face('D', 'THO_DOC', 1).wait(2.4);
 
 // 1d. Đức thua, giờ mới nói
 const DC = [[-0.95, 0.45, 0.72], [X, 1.32, 0.7]], DF = [[-0.62, 0.72, 0.74], [X, 1.33, 0.74]], AC = [[-0.75, 1.0, 1.36], [X, -0.12, 1.48]], KC = [[0.75, 2.05, 1.4], [2.15, 2.7, 1.46]];
 f.look('D', '').cut(...DC).dolly([-0.8, 0.52, 0.72], [X, 1.32, 0.7], 9, { ease: 'linear' });
-f.face('D', 'CUOI_GUONG', 0.8).wait(0.8).say('D', 'Hay quá ha. Thám tử.', { pause: 0.9 });
-f.pose('D', 'Kết ngồi bệt ngước').look('D', 'K').face('D', 'GIAN_UA_LE', 0.8).say('D', 'Mày lôi tao vô chuyện này.', { pause: 0.5 }).say('D', 'Tao phải mang theo nó suốt đời. Còn mày thì quên.', { pause: 0.7 });
-f.pose('K', 'Kết gằm mặt').face('K', 'SUNG_SO', 0.8).look('K', '').cut(...KC, { zoom: 1.15 }).wait(1.6);
-f.cut(...DF).pose('D', 'Kết ngồi bệt chồm').face('D', 'GIAN', 0.85).say('D', 'Quên xong rồi đi điều tra. Dở cái trò thám tử của mày ra, gõ cửa từng nhà, hỏi đứa nào hại Linh.', { pause: 0.5 });
-f.face('D', 'GIAN_UA_LE', 1).say('D', 'Mày biết tao đi kế bên mày mà tao nghe cái gì không?', { pause: 1.0 });
-f.pose('D', 'Kết ngồi bệt').look('D', '').face('D', 'BUON', 0.9).cut([-0.5, 1.7, 0.66], [X, 1.32, 0.7]).say('D', 'Mười một giờ năm mươi. Mày gọi cho tao. Mày nói: tao về tới rồi.', { pause: 0.5 }).say('D', 'Giọng mày bình thường lắm. Như đi mua bánh mì về.', { pause: 0.6 }).say('D', 'Nghe là tao biết. Mà tao thà tin mấy bài tao viết làm nó chết. Mười ngón tay này nè.', { pause: 1.0 });
+f.face('D', 'CUOI_CHUA_CHAT', 1).wait(0.8).say('D', 'Hay quá ha. Thám tử.', { pause: 0.9 });
+f.pose('D', 'Kết ngồi bệt ngước').look('D', 'K').face('D', 'CAM_HAN', 1).say('D', 'Mày lôi tao vô chuyện này.', { pause: 0.5 }).say('D', 'Tao phải mang theo nó suốt đời. Còn mày thì quên.', { pause: 0.7 });
+f.pose('K', 'Kết gằm mặt').face('K', 'TAI_NHOT', 1).look('K', '').cut(...KC, { zoom: 1.15 }).wait(1.6);
+f.cut(...DF).pose('D', 'Kết ngồi bệt chồm').face('D', 'GAT', 1).say('D', 'Quên xong rồi đi điều tra. Dở cái trò thám tử của mày ra, gõ cửa từng nhà, hỏi đứa nào hại Linh.', { pause: 0.5 });
+f.face('D', 'CAM_HAN', 1).say('D', 'Mày biết tao đi kế bên mày mà tao nghe cái gì không?', { pause: 1.0 });
+f.pose('D', 'Kết ngồi bệt').look('D', '').face('D', 'THAN_THO', 1).cut([-0.5, 1.7, 0.66], [X, 1.32, 0.7]).say('D', 'Mười một giờ năm mươi. Mày gọi cho tao. Mày nói: tao về tới rồi.', { pause: 0.5 }).say('D', 'Giọng mày bình thường lắm. Như đi mua bánh mì về.', { pause: 0.6 }).say('D', 'Nghe là tao biết. Mà tao thà tin mấy bài tao viết làm nó chết. Mười ngón tay này nè.', { pause: 1.0 });
 f.cut([-0.9, 3.35, 1.25], [X + 0.3, 1.2, 0.85]).pose('D', 'Kết ngồi bệt ngước').look('D', 'K').say('D', 'Bảy bữa sau mày ngồi ăn cháo, mày hỏi tao: Linh còn giận tao không?', { pause: 0.6 });
-f.cut(...DF, { zoom: 1.15 }).face('D', 'KHOC', 0.9).say('D', 'Tao nói: còn giận.', { pause: 0.6 }).say('D', 'Có hai chữ. Tao nuốt bảy năm, không trôi.', { pause: 1.0 });
-f.cut(...KC, { zoom: 1.35 }).face('K', 'RUNG_RUNG', 0.9).wait(1.9);
+f.cut(...DF, { zoom: 1.5 }).face('D', 'NGHEN', 1).say('D', 'Tao nói: còn giận.', { pause: 0.6 }).face('D', 'KHOC_NAC', 0.9).say('D', 'Có hai chữ. Tao nuốt bảy năm, không trôi.', { pause: 1.0 });
+f.cut(...KC, { zoom: 1.35 }).face('K', 'NGHEN', 1).wait(1.9);
 f.cut(...side(0.45, { z: 1.0, at: 0.9 })).look('A', 'D').face('A', 'BUON', 0.8).say('A', 'Đủ rồi Đức.', { pause: 0.5 });
 // chất vấn An
-f.turn('D', -84, 0.4).pose('D', 'Kết ngồi bệt chồm').look('D', 'A').face('D', 'KHINH_BI', 0.8).cut(...DF).say('D', 'Đủ? Còn mày nữa. Hồi đó mày ở đâu?', { pause: 0.4 });
-f.cut(...AC).face('A', 'NGAP_NGUNG', 0.9).pose('A', '').say('A', '…Tao đi phụ xe.', { pause: 0.6 });
-f.cut(...DF).face('D', 'GIAN', 0.9).say('D', 'Linh có nhờ mày mà. “Coi chừng thằng Khải giùm tui.” Mày có coi không?', { pause: 0.35 });
-f.cut(...AC, { zoom: 1.15 }).face('A', 'KHO_CHIU', 1).say('A', 'Im.', { pause: 0.4 });
-f.cut([-0.35, 0.35, 0.95], [X, 1.32, 0.72]).say('D', '“Đứa nào đụng tụi mày, tao đập.” Câu đó đứa nào nói? Mày có về không An? Mày có về không?!', { pause: 0.05 });
+f.turn('D', -84, 0.4).pose('D', 'Kết ngồi bệt chồm').look('D', 'A').face('D', 'CUOI_CHUA_CHAT', 1).cut(...DF).say('D', 'Đủ? Còn mày nữa. Hồi đó mày ở đâu?', { pause: 0.4 });
+f.cut(...AC).face('A', 'NE_TRANH', 1).pose('A', '').say('A', '…Tao đi phụ xe.', { pause: 0.6 });
+f.cut(...DF).face('D', 'CAM_HAN', 1).say('D', 'Linh có nhờ mày mà. “Coi chừng thằng Khải giùm tui.” Mày có coi không?', { pause: 0.35 });
+f.cut(...AC, { zoom: 1.15 }).face('A', 'CAM_HAN', 1).say('A', 'Im.', { pause: 0.4 });
+f.cut([-0.35, 0.35, 0.95], [X, 1.32, 0.72]).face('D', 'THET_LEN', 1).say('D', '“Đứa nào đụng tụi mày, tao đập.” Câu đó đứa nào nói? Mày có về không An? Mày có về không?!', { pause: 0.05 });
 // nắm cổ áo lôi dậy
-f.cut(...side(0.7, { z: 1.15, at: 1.1 }), { shake: 0.01 }).face('A', 'GIAN', 1).go('A', [X, 0.62], 0.55, 'in').wait(0.42).pose('A', 'Kết húc').wait(0.3).pose('A', 'Kết nắm cổ áo').pose('D', 'Kết bị nắm cổ').turn('D', -90, 0.2).go('D', [X, 1.16], 0.4).face('D', 'DAU_DON', 0.7).event('A', { say: 'TAO BIỂU MÀY IM!' }).wait(1.5).event('A', { hush: true });
-f.cut([-0.72, 0.35, 1.5], [X, 1.02, 1.45], { shake: 0.004 }).face('D', 'KHOC', 1).say('D', 'Nó đợi mày đó An. Tới lúc cuối nó cũng đợi.', { pause: 0.5 }).say('D', 'Rồi bữa nay mày bay vô đỡ dao. Đỡ cho ai? Cho thằng đó?', { pause: 0.3 });
+f.cut(...side(0.7, { z: 1.15, at: 1.1 }), { shake: 0.01 }).face('A', 'THET_LEN', 1).go('A', [X, 0.62], 0.55, 'in').wait(0.42).pose('A', 'Kết húc').wait(0.3).pose('A', 'Kết nắm cổ áo').pose('D', 'Kết bị nắm cổ').turn('D', -90, 0.2).go('D', [X, 1.16], 0.4).face('D', 'DAU_DON', 0.7).event('A', { say: 'TAO BIỂU MÀY IM!' }).wait(0.6).cut([-0.62, 1.5, 1.5], [X, 0.72, 1.5], { shake: 0.012, zoom: 1.2 }).wait(1.0).event('A', { hush: true });
+f.cut([-0.72, 0.35, 1.5], [X, 1.02, 1.45], { shake: 0.004 }).face('D', 'KHOC_NAC', 1).say('D', 'Nó đợi mày đó An. Tới lúc cuối nó cũng đợi.', { pause: 0.5 }).say('D', 'Rồi bữa nay mày bay vô đỡ dao. Đỡ cho ai? Cho thằng đó?', { pause: 0.3 });
 f.cut([-0.62, 1.5, 1.5], [X, 0.72, 1.5], { shake: 0.006 }).pose('A', 'Kết giơ nắm đấm').face('A', 'NUOT_NUOC_MAT', 1).say('D', 'Đánh đi! Mày giỏi đánh lắm mà!', { pause: 1.3 });
 // 1e. Khải gằm mặt bước tới
 f.put('K', [2.0, 3.1]).turn('K', [1.3, 0.95], 0.01).cut([1.45, -0.2, 1.2], [1.8, 2.4, 1.22]).go('K', [1.22, 0.92], 3.2, 'linear').wait(2.5).turn('K', headingTo([1.22, 0.92], [X, 0.84]), 0.8).wait(0.9);
-f.cut([-1.35, 1.2, 1.35], [0.75, 0.92, 1.32]).face('K', 'BUON', 0.9).wait(0.7).say('K', 'Buông nó ra đi An.', { pause: 0.7 }).look('A', 'K').say('A', 'Mày tránh ra.', { pause: 0.7 }).say('K', 'Buông ra.', { pause: 0.9 });
+f.cut([-1.35, 1.2, 1.35], [0.75, 0.92, 1.32]).face('K', 'THAN_THO', 1).wait(0.7).say('K', 'Buông nó ra đi An.', { pause: 0.7 }).look('A', 'K').say('A', 'Mày tránh ra.', { pause: 0.7 }).say('K', 'Buông ra.', { pause: 0.9 });
 f.pose('A', 'Kết đứng lặng').face('A', 'BUON', 1).go('A', [X, -0.1], 0.9).pose('D', 'Kết ngồi bệt').go('D', [X + 0.35, 1.75], 0.6, 'out').face('D', 'KHOC', 0.8).look('D', '').wait(0.9);
 f.go('K', [X, 0.6], 1.1, 'linear').turn('K', -90, 0.9).wait(1.3);
 // đấm yếu ớt
 const KA = [[-1.2, 0.12, 1.36], [X, 0.2, 1.32]], KK = [[-0.42, -0.42, 1.36], [X, 0.62, 1.4]], AA = [[-0.42, 0.88, 1.4], [X, -0.2, 1.48]];
 f.cut(...KA).pose('K', 'Kết đấm yếu').wait(0.75).say('K', 'Mày đánh tao đi An.', { pause: 0.5 });
 f.pose('K', 'Kết gằm mặt').wait(0.45).pose('K', 'Kết đấm yếu').wait(0.7).say('K', 'Đánh đi.', { pause: 0.7 });
-f.cut(...KK, { zoom: 1.1 }).face('K', 'KHOC', 0.9).say('K', 'Hồi đó mày đánh tao năm cái. Tao đứng dậy đủ năm.', { pause: 0.7 });
+f.cut(...KK, { zoom: 1.35 }).face('K', 'CUOI_RUNG_RUNG', 1).say('K', 'Hồi đó mày đánh tao năm cái. Tao đứng dậy đủ năm.', { pause: 0.7 });
 f.cut(...AA, { zoom: 1.1 }).face('A', 'NUOT_NUOC_MAT', 1).wait(1.5);
-f.cut(...KA).pose('K', 'Kết đấm yếu').wait(0.7).pose('K', 'Kết tựa nắm tay').cut(...KK, { zoom: 1.25 }).face('K', 'KHOC', 1).say('K', 'Đánh đi. Coi Linh có tới tát mày, bảo vệ tao không.', { pause: 1.4 });
+f.cut(...KA).pose('K', 'Kết đấm yếu').wait(0.7).pose('K', 'Kết tựa nắm tay').cut(...KK, { zoom: 1.5 }).face('K', 'KHOC_NAC', 1).say('K', 'Đánh đi. Coi Linh có tới tát mày, bảo vệ tao không.', { pause: 1.4 });
 // 1f. Ba đứa im lặng
-f.cut(...AA, { zoom: 1.2 }).face('A', 'KHOC', 0.8).wait(2.2).cut(...DF, { zoom: 1.1 }).face('D', 'KHOC', 0.7).wait(2);
+f.cut(...AA, { zoom: 1.4 }).face('A', 'KHOC_NAC', 1).wait(2.2).cut(...DF, { zoom: 1.1 }).face('D', 'NGHEN', 1).wait(2);
 f.cut([-2.7, 0.7, 1.35], [1.1, 0.9, 1.15]).dolly([-3.05, 0.7, 1.4], [1.1, 0.9, 1.2], 7, { ease: 'linear' }).ramp('', 'mood', 0.6, 0.8, 5).wait(4).ramp('', 'fade', 0, 1, 2.6).wait(3);
 f.save();
 
@@ -175,30 +175,30 @@ f.save();
 const MO = { title: 'Tới nhà', map: 'nghia_trang', then: 'pho', done: 'het', back: true }, KQ = [0, 0.3];
 const m = new Film('ket_nghia_trang', MO, { K: { id: 'detective_pho', at: [0, -2.4], turn: 90 }, L: { id: 'linh_be', at: [-0.12, 0.16], turn: 90, shown: 0 }, A: { id: 'an', at: [0.5, -2.75], turn: 90 } });
 m.key('', 'prop:no_trang', hide).key('', 'wind', 0.25).ramp('', 'fade', 1, 0, 3.4);
-m.pose('K', 'Kết gằm mặt').face('K', 'BUON', 0.8).pose('A', 'Kết gằm mặt').face('A', 'BUON', 0.9);
+m.pose('K', 'Kết gằm mặt').face('K', 'CHUNG_LONG', 1).pose('A', 'Kết gằm mặt').face('A', 'CHUNG_LONG', 1);
 m.cut([-1.0, -7.4, 1.9], [0.4, 0.6, 1.0]).dolly([-0.8, -6.4, 1.7], [0.35, 0.6, 1.0], 7, { ease: 'linear' }).wait(6);
 m.cut([1.75, -0.95, 1.45], [0.62, -2.85, 1.42]).wait(1.4).voice('Đức: Năm nào tao cũng ra. Chưa năm nào dám vô tới đây.', { pause: 0.9 });
 m.face('A', 'BUON', 1).say('A', 'Vô đi. Tụi tao đứng đây.', { pause: 0.7 });
 m.cut([-3.0, -0.9, 1.15], [0.2, -0.8, 1.0]).go('K', KQ, 4.6, 'linear').dolly([-3.0, 0.1, 1.05], [0.2, 0.35, 0.9], 4.8, { ease: 'linear' }).wait(5.2);
 m.cut([-0.75, -0.75, 1.5], [0, 1.1, 0.95]).wait(2.4); // qua vai: tấm bia
-m.cut([1.5, 1.15, 1.2], [0, 0.28, 1.45]).face('K', 'RUNG_RUNG', 1).wait(1.3).say('K', 'Linh.', { pause: 1.1 }).say('K', 'Tui tới rồi.', { pause: 1.5 });
+m.cut([1.5, 1.15, 1.2], [0, 0.28, 1.45]).face('K', 'NGHEN', 1).wait(1.3).say('K', 'Linh.', { pause: 1.1 }).say('K', 'Tui tới rồi.', { pause: 1.5 });
 m.cut([-2.6, 0.35, 0.8], [0.1, 0.55, 0.72]).pose('K', 'Kết quỳ xuống').wait(1.7).pose('K', 'Kết quỳ').wait(1.6);
 const LOW = [[1.25, 1.0, 0.72], [0.02, 0.36, 0.86]], TWO = [[-1.75, 1.05, 0.95], [-0.05, 0.12, 0.88]], GIRL = [[-0.95, 0.95, 0.95], [-0.2, -0.16, 0.98]], TOUCH = [[-1.1, 1.15, 1.05], [-0.05, 0.36, 0.86]];
-m.cut(...LOW).face('K', 'KHOC', 0.8).say('K', 'Tui đi hỏi hết người ta. Ai làm bà ra vậy, ai cũng hỏi.', { pause: 0.8 }).say('K', 'Còn một đứa tui không dám hỏi.', { pause: 1.3 });
-m.face('K', 'GAO_KHOC', 0.9).pose('K', 'Kết quỳ gục').cut([-2.3, -0.5, 0.95], [0.1, 0.55, 0.55]).wait(1.4).say('K', 'Tui xin lỗi.', { pause: 0.9 }).say('K', 'Tui xin lỗi. Linh ơi, tui xin lỗi…', { pause: 1.4 });
+m.cut(...LOW).face('K', 'NGHEN', 1).say('K', 'Tui đi hỏi hết người ta. Ai làm bà ra vậy, ai cũng hỏi.', { pause: 0.8 }).cut(...LOW, { zoom: 1.45 }).face('K', 'TAI_NHOT', 0.9).say('K', 'Còn một đứa tui không dám hỏi.', { pause: 1.3 });
+m.face('K', 'KHOC_NAC', 1).pose('K', 'Kết quỳ gục').cut([-2.3, -0.5, 0.95], [0.1, 0.55, 0.55]).wait(1.4).say('K', 'Tui xin lỗi.', { pause: 0.9 }).say('K', 'Tui xin lỗi. Linh ơi, tui xin lỗi…', { pause: 1.4 });
 // An, Đức quay mặt đi
 m.cut([1.45, -1.25, 1.42], [0.78, -2.95, 1.42], { zoom: 1.05 }).face('A', 'NUOT_NUOC_MAT', 1).wait(2.6);
 // mưa như đứng lại
 m.cut([-2.1, 0.45, 0.8], [-0.05, 0.25, 0.68]).ramp('', 'wind', 0.25, 0.02, 2).ramp('', 'rate', 1, 0.7, 1.5).wait(1.2).pose('L', 'Kết vỗ vai').face('L', 'DIU_DANG', 0.9).ramp('L', 'shown', 0, 0.72, 2.6).wait(3);
 m.key('', 'rate', 1).cut(...TOUCH).wait(0.7).say('L', 'Khải.', { for: 1.2, pause: 1.1 });
-m.cut(...LOW).pose('K', 'Kết quỳ').face('K', 'SUNG_SO', 0.8).wait(1.6).pose('L', 'Kết chắp tay sau').put('L', [-0.2, -0.2]).cut(...TWO).pose('K', 'Kết quỳ ngước').face('K', 'RUNG_RUNG', 1).look('L', 'K').wait(1);
+m.cut(...LOW).pose('K', 'Kết quỳ').face('K', 'SUNG_SO', 0.8).wait(1.6).pose('L', 'Kết chắp tay sau').put('L', [-0.2, -0.2]).cut(...TWO).pose('K', 'Kết quỳ ngước').face('K', 'NHEN_NHOM', 1).look('L', 'K').wait(1);
 m.say('L', 'Coi bạn về tới nhà chưa.', { pause: 1.5 }).cut(...LOW).face('K', 'KHOC', 0.9).say('K', '…Chưa.', { pause: 0.6 }).say('K', 'Tui chưa về tới.', { pause: 0.9 });
 m.cut(...GIRL).face('L', 'BINH_THUONG', 0.8).say('L', 'Bạn đi lâu dữ vậy.', { pause: 0.8 }).cut(...TWO).say('K', 'Tui đi lạc.', { pause: 1.2 });
 m.cut(...GIRL, { zoom: 1.2 }).face('L', 'BUON', 0.7).say('L', 'Bữa đó tui đau lắm.', { pause: 1.6 });
-m.cut(...LOW).pose('K', 'Kết quỳ').face('K', 'KHOC', 1).wait(1.4).say('K', 'Tui biết.', { pause: 0.9 }).say('K', 'Giờ tui mới dám biết.', { pause: 1.3 });
+m.cut(...LOW).pose('K', 'Kết quỳ').face('K', 'NGHEN', 1).wait(1.4).say('K', 'Tui biết.', { pause: 0.9 }).cut(...LOW, { zoom: 1.45 }).face('K', 'KHOC_NAC', 1).say('K', 'Giờ tui mới dám biết.', { pause: 1.3 });
 m.cut(...GIRL).face('L', 'NGHIEM_NGHI', 0.5).say('L', 'Bạn kể cho người ta nghe hết chưa?', { pause: 0.6 }).cut(...TWO).say('K', 'Chưa. Còn phải đi kể nữa.', { pause: 0.8 });
 m.face('L', 'DIU_DANG', 0.9).say('L', 'Vậy đi đi. Đừng có quên nữa.', { pause: 0.9 }).cut(...GIRL).say('L', 'Lần này tui không đi theo nữa nha.', { pause: 1.4 });
-m.cut(...LOW).face('K', 'KHOC', 0.8).say('K', '…Ừ.', { pause: 1.3 });
+m.cut(...LOW).face('K', 'CUOI_RUNG_RUNG', 1).say('K', '…Ừ.', { pause: 1.3 });
 // bé Linh quay đi, tan vào mưa
 m.cut([1.7, 1.75, 1.35], [-0.2, -0.6, 0.9]).pose('L', '').turn('L', -90, 0.8).wait(0.8).go('L', [-0.35, -2.1], 4.2, 'linear').ramp('L', 'shown', 0.72, 0, 4).ramp('', 'wind', 0.02, 0.3, 4).wait(4.8);
 m.key('', 'prop:no_trang', [0, 0, 0, 0]).cut([-0.75, 0.2, 1.55], [0.02, 1.17, 1.28], { zoom: 1.15 }).wait(3); // cái nơ trắng trên đầu bia

@@ -14,4 +14,4 @@
 
  "events":[{"t":12.9,"say":"Tui coi nó không nổi."},{"t":15.068,"hush":true},{"t":16.268,"say":"Xin lỗi."},{"t":17.682,"hush":true},{"t":22.282,"say":"…Hồi đó bà nhắn, tui đang bốc hàng."},{"t":25.262,"hush":true},{"t":26.062,"say":"Tui tính tối trả lời."},{"t":28.23,"hush":true},{"t":33.03,"say":"Đi bộ nghe."},{"t":34.618,"hush":true},{"t":35.418,"say":"Xe tui bán rồi."},{"t":37.238,"hush":true}],
 
- "faces":[{"t":0,"face":"BUON","amount":0.9},{"t":11.3,"face":"NUOT_NUOC_MAT","amount":1},{"t":22.282,"face":"KHOC","amount":0.8},{"t":30.63,"face":"BUON","amount":0.7}]}
+ "faces":[{"t":0,"face":"CHUNG_LONG","amount":1},{"t":11.3,"face":"NGHEN","amount":1},{"t":22.282,"face":"KHOC","amount":1},{"t":26.062,"face":"KHOC_NAC","amount":0.9},{"t":30.63,"face":"CUOI_RUNG_RUNG","amount":0.9}]}

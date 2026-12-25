@@ -1,5 +1,5 @@
 {
-  "base": "sau",
+  "base": "co_tre",
   "id": "khach_4",
   "name": "Chị công nhân",
   "shape": {
@@ -28,7 +28,9 @@
         "colour": "#2b2428",
         "shade": "#1d181b",
         "shine": "#4b4046",
-        "art": false
+        "art": false,
+        "grain": 0.55,
+        "edge": 0.75
       }
     },
     "gear": [

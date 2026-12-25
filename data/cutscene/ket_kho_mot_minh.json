@@ -4,6 +4,9 @@
 "tracks":{
  "place":[{"t":0,"v":[1.95,2.95,0],"ease":"hold"},{"t":7.024,"v":[1.95,2.95,0],"ease":"out"},{"t":7.524,"v":[2.3,2.35,0],"ease":"hold"}],
  "turn":[{"t":0,"v":[180],"ease":"hold"},{"t":8.824,"v":[180],"ease":"inout"},{"t":9.124,"v":[40.601],"ease":"hold"}],
+ "gaze":[{"t":8.824,"v":[1],"ease":"hold"}],
+ "watch":[{"t":8.824,"v":[1],"ease":"hold"}],
+ "look":[{"t":8.824,"v":[60,75,70],"ease":"inout"}],
  "fade":[{"t":0,"v":[1],"ease":"inout"},{"t":2.4,"v":[0],"ease":"hold"},{"t":31.544,"v":[0],"ease":"inout"},{"t":34.144,"v":[1],"ease":"hold"}],
  "prop:kinh_2":[{"t":0,"v":[0,0,-4,0],"ease":"hold"}],
  "prop:dao":[{"t":0,"v":[0,0,-4,0],"ease":"hold"}],
@@ -18,7 +21,7 @@
 
  "events":[{"t":10.024,"voice":"Lưỡi dao trượt vô vách, cắt ngang lòng bàn tay nó."},{"t":14.024,"voice":""},{"t":24.83,"say":"Trời sáng tao đi."},{"t":26.766,"hush":true}],
 
- "faces":[{"t":0,"face":"SO_HAI","amount":0.9},{"t":23.43,"face":"BUON","amount":0.8}],
+ "faces":[{"t":0,"face":"SO_HAI","amount":0.9},{"t":8.824,"face":"SOC","amount":0.9},{"t":23.43,"face":"CHUNG_LONG","amount":1}],
 "partner":{"character":"duc","at":[-0.95,1.95],
 "tracks":{
  "place":[{"t":0,"v":[-0.95,1.95,0],"ease":"hold"},{"t":7.024,"v":[-0.95,1.95,0],"ease":"in"},{"t":7.624,"v":[1.6,2.95,0],"ease":"hold"}],
@@ -28,4 +31,4 @@
 
  "events":[{"t":0,"hold":"dao"},{"t":2.4,"say":"Coi xong chưa?"},{"t":4.162,"hush":true},{"t":4.962,"say":"NHỚ RA RỒI HẢ!"},{"t":6.724,"hush":true},{"t":8.224,"hold":""},{"t":15.024,"say":"Tao không làm được."},{"t":17.076,"hush":true},{"t":18.276,"say":"Bảy năm tao giữ cho mày. Giữ một mình."},{"t":21.43,"hush":true},{"t":27.666,"say":"…Đi một mình đi."},{"t":29.544,"hush":true}],
 
- "faces":[{"t":0,"face":"NGHIEN_RANG","amount":1},{"t":8.224,"face":"DAU_DON","amount":1},{"t":15.024,"face":"KHOC","amount":0.9}]}}
+ "faces":[{"t":0,"face":"NGHIEN_RANG","amount":1},{"t":8.224,"face":"DAU_DON","amount":1},{"t":15.024,"face":"NGHEN","amount":1},{"t":18.276,"face":"KHOC_NAC","amount":1}]}}

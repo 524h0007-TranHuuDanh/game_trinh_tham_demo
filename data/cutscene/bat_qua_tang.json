@@ -16,7 +16,7 @@
 
  "events":[{"t":2.688,"say":"Mới đứng đó mà."},{"t":4.508,"hush":true},{"t":4.858,"voice":"Đức: Tao nghe có mùi bánh mì."},{"t":7.64,"voice":""},{"t":11.036,"say":"Suỵt. Kiếm Vy."},{"t":12.798,"hush":true}],
 
- "faces":[{"t":0,"face":"NGHIEM_NGHI","amount":0.7},{"t":13.498,"face":"SUNG_SO","amount":1},{"t":27.228,"face":"HOANG_HOT","amount":0.9}],
+ "faces":[{"t":0,"face":"NGHIEM_NGHI","amount":0.7},{"t":13.498,"face":"SOC","amount":1},{"t":19.416,"face":"QUE_DO","amount":1},{"t":27.228,"face":"HOANG_HOT","amount":0.9}],
 "partner":{"character":"an","at":[-3.68,207.56],
 "tracks":{
  "place":[{"t":0,"v":[-3.68,207.56,0],"ease":"hold"},{"t":14.798,"v":[-3.75,208.55,0],"ease":"hold"},{"t":17.554,"v":[-3.75,206.95,0],"ease":"hold"}],
@@ -28,7 +28,7 @@
 
  "events":[{"t":0.9,"say":"Cổ đâu rồi?"},{"t":2.488,"hush":true},{"t":20.216,"say":"Tụi tui… coi quảng cáo."},{"t":22.5,"hush":true}],
 
- "faces":[{"t":0,"face":"NGHI_NGO","amount":0.8},{"t":13.498,"face":"SUNG_SO","amount":1},{"t":20.216,"face":"CUOI_GUONG","amount":1}]},
+ "faces":[{"t":0,"face":"NGHI_NGO","amount":0.8},{"t":13.498,"face":"CHUNG_HUNG","amount":1},{"t":20.216,"face":"CUOI_CHE","amount":1}]},
 "third":{"character":"ns_vy","at":[-5.35,211.2],
 "tracks":{
  "place":[{"t":0,"v":[-5.35,211.2,0],"ease":"hold"},{"t":4.858,"v":[-5.35,211.2,0],"ease":"linear"},{"t":7.458,"v":[-5.35,208.45,0],"ease":"hold"},{"t":17.554,"v":[-5.35,207,0],"ease":"hold"},{"t":23,"v":[-4.15,209.3,0],"ease":"hold"}],
@@ -39,4 +39,4 @@
 
  "events":[{"t":9.24,"say":"Kiếm ai vậy?"},{"t":10.886,"hush":true},{"t":15.298,"say":"Vy đây."},{"t":16.654,"hush":true},{"t":17.554,"say":"Ra đây. Cả ba."},{"t":19.316,"hush":true},{"t":23,"hold":"dt"},{"t":23.5,"say":"Alo, công an phường hả anh? Dạ, ba thằng."},{"t":26.828,"hush":true}],
 
- "faces":[{"t":8.54,"face":"NGHI_NGO","amount":0.9},{"t":17.554,"face":"GIAN","amount":0.8},{"t":23,"face":"NGHIEM_NGHI","amount":0.9}]}}
+ "faces":[{"t":8.54,"face":"NGHI_NGO","amount":0.9},{"t":9.24,"face":"CHOC_QUE","amount":1},{"t":17.554,"face":"GAT","amount":1},{"t":23,"face":"NGHIEM_NGHI","amount":0.9}]}}

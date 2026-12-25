@@ -36,7 +36,20 @@ class Film {
   face(who, face, amount = 0.9) { this.lanes[who].faces.push({ t: r2(this.t), face, amount }); return this; }
   event(who, o) { this.lanes[who].events.push({ t: r2(this.t), ...o }); return this; }
   look(who, other, amount = 1) { if (other) this.key(who, 'gaze', Object.keys(this.cast).indexOf(other)); return this.key(who, 'watch', other ? amount : 0); }
-  say(who, text, o = {}) { this.event(who, { say: text }); this.wait(o.for ?? 0.95 + text.length * 0.058); this.event(who, { hush: true }); return this.wait(o.pause ?? 0.45); }
+  /** Quay đầu về một người hay một điểm [x, y, z] (m); bỏ trống là thôi. cao: tầm mắt của người được nhìn (m), k: ngoái mấy phần. */
+  nhin(who, target, { cao = 1.55, k = 0.8 } = {}) {
+    if (!target) return this.key(who, 'look', null).look(who, '');
+    const me = this.spot[who], at = Array.isArray(target) ? target : [...this.spot[target].slice(0, 2), this.spot[target][2] + cao], a = -this.face_[who] * Math.PI / 180;
+    const xa = Math.hypot(at[0] - me[0], at[1] - me[1]) || 1, truoc = [me[0] - Math.cos(a) * xa, me[1] - Math.sin(a) * xa], g = [0, 1].map(i => truoc[i] + (at[i] - truoc[i]) * k);
+    if (!Array.isArray(target)) this.look(who, target);
+    return this.key(who, 'look', [(g[1] - me[1]) * 100, (at[2] - me[2]) * 100, -(g[0] - me[0]) * 100], 'inout');
+  }
+  /** react: { người: nét mặt } đổi mặt người nghe khi câu nói đi được quá nửa. */
+  say(who, text, o = {}) {
+    this.event(who, { say: text }); const dai = o.for ?? 0.95 + text.length * 0.058;
+    if (o.react) { this.wait(dai * 0.55); for (const [k, f] of Object.entries(o.react)) this.face(k, f, 1); this.wait(dai * 0.45); } else this.wait(dai);
+    this.event(who, { hush: true }); return this.wait(o.pause ?? 0.45);
+  }
   /** Giọng ngoài khung hình. */
   voice(text, o = {}) { const k = Object.keys(this.cast)[0]; this.event(k, { voice: text }); this.wait(o.for ?? 1.1 + text.length * 0.058); this.event(k, { voice: '' }); return this.wait(o.pause ?? 0.4); }
   /** Máy đứng ở eye nhìn tới target; zoom > 1 là ống kính dài hơn. shake là rung tay (m). */

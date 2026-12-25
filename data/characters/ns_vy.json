@@ -1,5 +1,5 @@
 {
-  "base": "sau",
+  "base": "co_tre",
   "id": "ns_vy",
   "name": "Vy",
   "shape": {
@@ -28,7 +28,9 @@
         "colour": "#2c2226",
         "shade": "#1d1619",
         "shine": "#54444a",
-        "art": false
+        "art": false,
+        "grain": 0.55,
+        "edge": 0.75
       }
     },
     "gear": [
