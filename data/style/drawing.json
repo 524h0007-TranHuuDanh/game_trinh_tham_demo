@@ -5,7 +5,7 @@
   "actorInkStrength": 0.8,
   "actorInkTint": 0.25,
   "actorGrain": 1,
-  "talkShot": { "half": 0.85, "height": 1.15, "spread": 0.9, "reach": 4.5, "speed": 2.2 },
+  "talkShot": { "half": 0.85, "height": 1.15, "spread": 0.9, "reach": 4.5, "speed": 2.2, "aside": 42, "turn": 26 },
   "name": "Chì trên giấy",
   "mode": "color",
   "paper": "#f4f1ea",

@@ -28,5 +28,5 @@ Dáng ở `data/behavior/poses.json`, hành động từng bước `acts.json`, 
 
 ## Nét mặt và khung hình khi nói chuyện
 - Câu thoại không khai `feel` thì `scripts/net_mat.cjs` đoán theo dấu câu, từ ngữ và tính người nói; đã khai thì giữ nguyên. Nét lảng tránh của An, Đức, Khải phải khai tay, đúng chỗ truyện muốn lộ.
-- Lúc trò chuyện máy tự ghé lại khung hai người. Cỡ khung ở `data/style/drawing.json`, mục `talkShot`: `half` nửa chiều cao khung (m), `height` độ cao ngắm, `spread` nới theo khoảng cách hai người, `reach` xa quá thì thôi, `speed` độ nhanh.
+- Lúc trò chuyện máy tự ghé lại khung hai người. Cỡ khung ở `data/style/drawing.json`, mục `talkShot`: `half` nửa chiều cao khung (m), `height` độ cao ngắm, `spread` nới theo khoảng cách hai người, `reach` xa quá thì thôi, `speed` độ nhanh, `aside` góc lệch tối thiểu (độ) giữa hướng máy và hai người, `turn` máy được xoay thêm tối đa. Hai người tự quay lại với nhau (`Engine.meetEyes`); ai có `act` riêng ở chỗ đứng thì vẫn làm việc của mình.
 - Phim: `film.nhin(ai, người|[x,y,z])` quay đầu, bỏ trống là thôi; `say(..., { react: { K: 'NÉT_MẶT' } })` đổi mặt người nghe giữa câu.

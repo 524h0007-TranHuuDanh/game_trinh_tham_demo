@@ -470,12 +470,16 @@ class App {
     if (on) this.pair = this.pair && this.close > 0.01 ? this.pair.map((v, i) => v + (facing[i] - v) * (1 - Math.exp(-seconds * 3))) : [...facing];
     this.close = cutscene || !set ? 0 : (this.close ?? 0) + ((on ? 1 : 0) - (this.close ?? 0)) * (1 - Math.exp(-seconds * set.speed));
     if (this.close < 0.002 || !this.pair) return;
-    const { focus, distance } = play, k = this.close, aim = this.pair.map((v, i) => (v + this.hero[i]) / 2);
+    const { focus, distance, yaw } = play, k = this.close, aim = this.pair.map((v, i) => (v + this.hero[i]) / 2);
     aim[2] += set.height;
     const half = Math.max(set.half, Math.min(gap || 0, set.reach) * set.spread / this.camera.aspect);
     const near = Math.min(distance, half / Math.tan((play.fov ?? this.camera.wide) / 2));
-    this.wideShot = { focus, distance };
-    Object.assign(play, { distance: distance + (near - distance) * k, focus: focus.map((v, i) => v + (aim[i] - v) * k) });
+    // đứng thẳng hàng với máy thì lưng Khải che mất người kia: xoay chéo ra cho thấy cả hai mặt
+    const rad = Math.PI / 180, line = Math.atan2(this.pair[1] - this.hero[1], this.pair[0] - this.hero[0]) - yaw, off = Math.atan2(Math.sin(line), Math.cos(line));
+    const miss = set.aside * rad - Math.min(Math.abs(off), Math.PI - Math.abs(off)), side = Math.sin(2 * off) < 0 ? 1 : -1;
+    const turn = side * Math.min(set.turn * rad, Math.max(0, miss));
+    this.wideShot = { focus, distance, yaw };
+    Object.assign(play, { yaw: yaw + turn * k, distance: distance + (near - distance) * k, focus: focus.map((v, i) => v + (aim[i] - v) * k) });
   }
 
   /** Ngoài phố: máy lướt theo người, ngắm vượt lên trước một chút. */

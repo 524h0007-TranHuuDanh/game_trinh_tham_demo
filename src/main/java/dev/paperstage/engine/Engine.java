@@ -1177,6 +1177,7 @@ public final class Engine {
         places.addAll(traffic.strollers(me, CROWD_REACH + 6, this::knows));
         CollisionWorld world = mapScene.collision();
         Map<String, Object> said = talk.frame();
+        meetEyes(said, places, me);
         String who = said == null ? "" : String.valueOf(said.get("who")), speaker = said == null ? "" : speaker(String.valueOf(said.get("id")), who);
         act(said, speaker);
         if (!acting.isEmpty()) places.replaceAll(p -> !acting.containsKey(p.key()) ? p : new Crowd.Place(p.key(), p.cast(), p.at(), p.vx(), p.vy(), p.facing(),
@@ -1224,6 +1225,27 @@ public final class Engine {
             else if (name.equals("Khải") && hero.actor() != null) hero.actor().performer().perform(JsonView.of(v).text("act", "NHIN_TAY"), 60, 2.6);
         });
     }
+
+    /** Quay về phía nhau chừng này phần: chừa một chút mặt cho máy quay, như diễn viên đứng trên sân khấu. */
+    private static final double OPEN_STANCE = 0.82;
+
+    /** Nói chuyện thì hai người quay lại với nhau. Đang ngồi, hay đang dở việc ở chỗ đứng (rửa chén, quạt lò) thì giữ nguyên. */
+    private void meetEyes(Map<String, Object> said, List<Crowd.Place> places, Vec3 me) {
+        String other = said == null ? "" : room.speaker(String.valueOf(said.get("id")));
+        if (other.isEmpty()) return;
+        for (int i = 0; i < places.size(); i++) {
+            Crowd.Place p = places.get(i);
+            if (!p.key().equals(other)) continue;
+            Vec3 gap = p.at().sub(me);
+            if (Math.hypot(gap.x(), gap.y()) > NEAR_ENOUGH) return;
+            if (hero.actor() != null && !room.posed() && !room.moving()) hero.actor().character().animator().face(OPEN_STANCE * Math.toDegrees(Math.atan2(gap.y(), -gap.x())));
+            if (p.act().isEmpty() && p.facing() != null) places.set(i, new Crowd.Place(p.key(), p.cast(), p.at(), p.vx(), p.vy(), OPEN_STANCE * Math.toDegrees(Math.atan2(-gap.y(), gap.x())), p.act(), p.holds(), p.feel()));
+            return;
+        }
+    }
+
+    /** Xa hơn chừng này (m) thì là gọi với, không phải đứng nói chuyện. */
+    private static final double NEAR_ENOUGH = 3;
 
     /** Chỗ đứng của người đang đối đáp với vai chính, để máy quay ghé lại gần hai người; null là không ai ở đó. */
     public List<Double> facing() {

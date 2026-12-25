@@ -64,7 +64,7 @@ f.pose('K', 'Ngồi ghế').face('K', 'MIM_CUOI', 0.6);
 f.cut([-1.3, -0.5, 1.7], [2.0, 0.3, 0.95]).dolly([-0.5, -0.3, 1.45], [2.0, 0.25, 1.0], 7, { ease: 'linear' }).wait(1.6).voice('Mấy tháng sau. Kênh đông hơn bao giờ hết: “streamer phá án vụ bạn gái cũ”.', { pause: 1 });
 f.face('K', 'TU_HAO', 0.9).say('K', 'Rồi, tới phần mọi người chờ nè. Vụ này tui phá một mình.', { pause: 1.2 });
 f.cut([0.55, 0.9, 1.4], [1.92, -0.1, 1.1]).face('K', 'CUOI_CHE', 1).wait(1.6).voice('An không còn nhắn. Trên bàn, ly cà phê nhiều sữa.', { pause: 1.4 });
-f.face('K', 'THAN_THO', 0.9).wait(1.2).voice('mây_trắng: Anh ngủ được không?', { pause: 2 }).face('K', 'TAI_NHOT', 1).wait(1.6).voice('Khung trả lời mở. Không có từ nào để ghép.', { pause: 2.4 });
+f.face('K', 'THAN_THO', 0.9).wait(1.2).voice('mây_trắng: Anh ngủ được không?', { pause: 0.6 }).cut([0.55, 0.9, 1.4], [1.92, -0.12, 1.2], { zoom: 1.9 }).wait(1.4).face('K', 'TAI_NHOT', 1).wait(1.6).voice('Khung trả lời mở. Không có từ nào để ghép.', { pause: 2.4 });
 close(f, 3).save();
 
 // ═════ C, trong kho ═════ không có cú đá nào: Đức đâm trượt, tự đứt tay, ngồi xuống
@@ -76,6 +76,6 @@ f.cut([-1.95, 0.75, 1.3], [0.9, 2.3, 1.2]).wait(2.4).say('D', 'Coi xong chưa?',
 f.pose('K', 'Kết né').go('K', [2.3, 2.35], 0.5, 'out').go('D', [1.6, 2.95], 0.6, 'in').pose('D', 'Kết đâm dao').hit(0.8, 0.2, 0.05).wait(1.2);
 f.event('D', { hold: '' }).pose('D', 'Kết ngồi bệt ngước').face('D', 'DAU_DON', 1).wait(0.6).pose('K', 'Kết đứng lặng').turn('K', [1.6, 2.95]);
 f.cut([-0.35, 0.75, 1.55], [1.75, 2.8, 0.95]).face('K', 'SOC', 0.9).nhin('K', 'D', { cao: 0.75 }).wait(1.2).voice('Lưỡi dao trượt vô vách, cắt ngang lòng bàn tay nó.', { pause: 1 });
-f.face('D', 'NGHEN', 1).say('D', 'Tao không làm được.', { pause: 1.2 }).face('D', 'KHOC_NAC', 1).say('D', 'Bảy năm tao giữ cho mày. Giữ một mình.', { pause: 2 });
+f.cut([2.1, 1.7, 1.0], [1.62, 2.95, 0.82]).face('D', 'NGHEN', 1).nhin('D', null).say('D', 'Tao không làm được.', { pause: 1.2 }).cut([2.1, 1.7, 1.0], [1.62, 2.95, 0.86], { zoom: 1.35 }).nhin('D', 'K').face('D', 'KHOC_NAC', 1).say('D', 'Bảy năm tao giữ cho mày. Giữ một mình.', { pause: 2 });
 f.cut([0.55, 1.45, 1.6], [2.2, 2.45, 1.15]).face('K', 'CHUNG_LONG', 1).wait(1.4).say('K', 'Trời sáng tao đi.', { pause: 0.9 }).say('D', '…Đi một mình đi.', { pause: 2 });
 close(f, 2.6).save();

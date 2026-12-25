@@ -172,6 +172,7 @@ public final class Crowd {
             if (!m.act.isEmpty()) actor.performer().perform(m.act);
         }
         actor.wear(p.feel);
+        if (!p.walking()) actor.heading(p.facing);
         Vec3 now = m.hero.body().position();
         double z = ground.applyAsDouble(p.at, p.walking());
         m.hero.carry(new Vec3(p.at.x(), p.at.y(), now.z() + Math.clamp(z - now.z(), -1.2 * dt, 1.2 * dt)), p.vx, p.vy, dt);
