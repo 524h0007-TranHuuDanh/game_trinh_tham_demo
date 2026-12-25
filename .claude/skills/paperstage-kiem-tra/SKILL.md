@@ -21,4 +21,5 @@ Sửa trong kịch bản sinh ra cảnh đó (dáng ở `poses.json` / kịch b�
 node scripts/kiem/chup_phim.mjs [tên...]   # chụp khung mọi cắt cảnh vào shots/soi (cần trình duyệt mở cổng 8091, khung 16:9)
 java scripts/kiem/GhepAnh.java shots/soi shots/tam   # ghép 16 khung một tấm để soi
 node scripts/kiem/di_chot.mjs   # các chốt phải đưa đúng vật chứng
+node scripts/kiem/di_vy.mjs     # chương Vy: lời khai + cuốn ghi âm ra mốc xong_vy
 ```
