@@ -9,7 +9,8 @@
   {
    "who": "Cô Loan",
    "text": "Con coi đi. Bữa đó cô đứng quầy tới đóng cửa. Coi xong thì trả lời cô: tối đó con ở đâu?",
-   "need": "buoc_loan_rieng"
+   "need": "buoc_loan_rieng",
+   "feel": "KHO_HIEU"
   },
   {
    "who": "",
@@ -19,7 +20,8 @@
   {
    "who": "Cô Loan",
    "text": "Cô nuôi nó ba bữa một tuần. Còn con, tối đó con ở đâu?",
-   "need": "buoc_loan_truocmat"
+   "need": "buoc_loan_truocmat",
+   "feel": "NGHI_NGO"
   },
   {
    "who": "",

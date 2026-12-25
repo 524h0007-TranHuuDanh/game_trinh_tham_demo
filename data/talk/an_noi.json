@@ -7,7 +7,8 @@
   },
   {
    "who": "An",
-   "text": "Tối đó mày ở đâu?"
+   "text": "Tối đó mày ở đâu?",
+   "feel": "NGHI_NGO"
   },
   {
    "who": "",
@@ -15,19 +16,23 @@
   },
   {
    "who": "An",
-   "text": "Mày coi cái hình rồi."
+   "text": "Mày coi cái hình rồi.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "An",
-   "text": "Lớp Chín. Nó đứng ngoài cổng chờ, tao tưởng chờ ai, định ra chở. Mày ra. Mặt nó sáng lên."
+   "text": "Lớp Chín. Nó đứng ngoài cổng chờ, tao tưởng chờ ai, định ra chở. Mày ra. Mặt nó sáng lên.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "An",
-   "text": "Tao lùi. Lùi cái một, khỏi ai biết."
+   "text": "Tao lùi. Lùi cái một, khỏi ai biết.",
+   "feel": "SUY_TU"
   },
   {
    "who": "An",
-   "text": "Tao lùi để mày giữ. Giữ cho đàng hoàng. Chớ không phải để…"
+   "text": "Tao lùi để mày giữ. Giữ cho đàng hoàng. Chớ không phải để…",
+   "feel": "SUY_TU"
   },
   {
    "choices": [
@@ -36,7 +41,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Xin lỗi tao làm gì. Tao có mất cái gì đâu. Tao đâu có được cái gì."
+       "text": "Xin lỗi tao làm gì. Tao có mất cái gì đâu. Tao đâu có được cái gì.",
+       "feel": "THAN_THO"
       }
      ]
     },
@@ -45,7 +51,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Hồi nào nói được? Lúc nó quen mày, lúc nó bỏ mày, hay lúc nó nằm dưới đất?"
+       "text": "Hồi nào nói được? Lúc nó quen mày, lúc nó bỏ mày, hay lúc nó nằm dưới đất?",
+       "feel": "SUY_TU"
       }
      ]
     },
@@ -58,7 +65,8 @@
       },
       {
        "who": "An",
-       "text": "Ăn đi. Má tao gửi."
+       "text": "Ăn đi. Má tao gửi.",
+       "feel": "DIU_DANG"
       }
      ]
     }

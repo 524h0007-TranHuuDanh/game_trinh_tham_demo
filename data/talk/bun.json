@@ -3,26 +3,31 @@
  "lines": [
   {
    "who": "Cô bán bún",
-   "text": "Tô đầy hả? Ngồi đi con."
+   "text": "Tô đầy hả? Ngồi đi con.",
+   "feel": "DIU_DANG"
   },
   {
    "who": "Cô bán bún",
-   "text": "Hồi đó bà Hạnh gánh chè đậu chỗ này. Con nhỏ cột nơ trắng ngồi phụ, mà mắt cứ ngó coi thằng nhà cô Thu đi học về chưa."
-  },
-  {
-   "need": "xong_vy",
-   "who": "Cô bán bún",
-   "text": "Năm đó hai mẹ con dọn qua bên kia cầu, gấp lắm. Bỏ luôn mối chè hai chục năm."
+   "text": "Hồi đó bà Hạnh gánh chè đậu chỗ này. Con nhỏ cột nơ trắng ngồi phụ, mà mắt cứ ngó coi thằng nhà cô Thu đi học về chưa.",
+   "feel": "HOAI_NIEM"
   },
   {
    "need": "xong_vy",
    "who": "Cô bán bún",
-   "text": "Con nhỏ nói cho gần trường. Trường nó đâu có đổi."
+   "text": "Năm đó hai mẹ con dọn qua bên kia cầu, gấp lắm. Bỏ luôn mối chè hai chục năm.",
+   "feel": "HOAI_NIEM"
+  },
+  {
+   "need": "xong_vy",
+   "who": "Cô bán bún",
+   "text": "Con nhỏ nói cho gần trường. Trường nó đâu có đổi.",
+   "feel": "DIU_DANG"
   },
   {
    "need": "xong_tro",
    "who": "Cô bán bún",
-   "text": "Đám con nhỏ, má con đi một mình. Nói con bệnh nặng, nằm liệt."
+   "text": "Đám con nhỏ, má con đi một mình. Nói con bệnh nặng, nằm liệt.",
+   "feel": "SUY_TU"
   },
   {
    "who": "",

@@ -25,3 +25,8 @@ Theo mẫu `SCENE(...)` trong `dung_canh.cjs`: `model()` + hàm khối ở `giay
 
 # Cử động và nhân vật
 Dáng ở `data/behavior/poses.json`, hành động từng bước `acts.json`, mã hành động chung `actions.json`; dựng bằng tay: `gesture.open … gesture.save`. Đọc `docs/bo_chuyen_dong.md`, `docs/animation.md`, `docs/lam_nhan_vat.md` (tranh gốc là chuẩn). Bảng khoá trong `README.md`.
+
+## Nét mặt và khung hình khi nói chuyện
+- Câu thoại không khai `feel` thì `scripts/net_mat.cjs` đoán theo dấu câu, từ ngữ và tính người nói; đã khai thì giữ nguyên. Nét lảng tránh của An, Đức, Khải phải khai tay, đúng chỗ truyện muốn lộ.
+- Lúc trò chuyện máy tự ghé lại khung hai người. Cỡ khung ở `data/style/drawing.json`, mục `talkShot`: `half` nửa chiều cao khung (m), `height` độ cao ngắm, `spread` nới theo khoảng cách hai người, `reach` xa quá thì thôi, `speed` độ nhanh.
+- Phim: `film.nhin(ai, người|[x,y,z])` quay đầu, bỏ trống là thôi; `say(..., { react: { K: 'NÉT_MẶT' } })` đổi mặt người nghe giữa câu.

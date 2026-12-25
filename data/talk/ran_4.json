@@ -11,7 +11,8 @@
   },
   {
    "who": "An",
-   "text": "Cột lại giùm coi."
+   "text": "Cột lại giùm coi.",
+   "feel": "BINH_THUONG"
   },
   {
    "choices": [
@@ -47,7 +48,8 @@
      "lines": [
       {
        "who": "Khải",
-       "text": "Thợ giàn giáo mà. Tuột là chết người."
+       "text": "Thợ giàn giáo mà. Tuột là chết người.",
+       "feel": "THAN_THO"
       }
      ]
     },
@@ -56,7 +58,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Không. Đẹp."
+       "text": "Không. Đẹp.",
+       "feel": "NGHIEM_NGHI"
       }
      ]
     }
@@ -68,18 +71,21 @@
   },
   {
    "who": "An",
-   "text": "Hồi ở trạm xe nó nói với theo. Tao làm bộ không nghe hết."
+   "text": "Hồi ở trạm xe nó nói với theo. Tao làm bộ không nghe hết.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "An",
-   "text": "Nó nói: “Rảnh thì coi chừng thằng Khải giùm tui. Tui coi không nổi nữa.”"
+   "text": "Nó nói: “Rảnh thì coi chừng thằng Khải giùm tui. Tui coi không nổi nữa.”",
+   "feel": "LO_LANG"
   },
   {
    "who": "An",
    "text": "Khải.",
    "cam": {
     "push": 0.15
-   }
+   },
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -94,7 +100,8 @@
    "cam": {
     "vertigo": 0.42,
     "hit": 0.3
-   }
+   },
+   "feel": "NGHI_NGO"
   },
   {
    "choices": [
@@ -121,7 +128,8 @@
      "text": "Tao ở nhà.",
      "cam": {
       "vertigo": 0.42
-     }
+     },
+     "feel": "BINH_THUONG"
     }
    ],
    "cam": {
@@ -130,11 +138,13 @@
   },
   {
    "who": "An",
-   "text": "…Gì?"
+   "text": "…Gì?",
+   "feel": "NGAP_NGUNG"
   },
   {
    "who": "An",
-   "text": "Tao hỏi mày ăn gì chưa."
+   "text": "Tao hỏi mày ăn gì chưa.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "",
@@ -151,7 +161,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Ừ. Nghe lộn."
+       "text": "Ừ. Nghe lộn.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "",
@@ -164,7 +175,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Thôi. Tao hết đói rồi."
+       "text": "Thôi. Tao hết đói rồi.",
+       "feel": "SUY_TU"
       }
      ]
     }
@@ -172,11 +184,13 @@
   },
   {
    "who": "An",
-   "text": "Mày về đi. Về tới thì…"
+   "text": "Mày về đi. Về tới thì…",
+   "feel": "SUY_TU"
   },
   {
    "who": "An",
-   "text": "Thôi. Khỏi nhắn."
+   "text": "Thôi. Khỏi nhắn.",
+   "feel": "NGHIEM_NGHI"
   }
  ]
 }

@@ -3,15 +3,18 @@
  "doubts": [
   {
    "who": "Vy",
-   "text": "Khoan gì? Tui nói thiệt mà."
+   "text": "Khoan gì? Tui nói thiệt mà.",
+   "feel": "NGHIEM_NGHI"
   },
   {
    "who": "Vy",
-   "text": "Ông làm như công an."
+   "text": "Ông làm như công an.",
+   "feel": "SUY_TU"
   },
   {
    "who": "Vy",
-   "text": "Để tui nói hết đã."
+   "text": "Để tui nói hết đã.",
+   "feel": "BINH_THUONG"
   }
  ],
  "lines": [
@@ -203,11 +206,15 @@
        },
        {
         "who": "Vy",
-        "text": "Hồi đó nhà tui kẹt lắm. Tui biết là nó không có lỡ tay."
+        "text": "Hồi đó nhà tui kẹt lắm. Tui biết là nó không có lỡ tay.",
+        "feel": "SUY_TU",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "Vy",
-        "text": "Giờ tui mua dư lại. Kỳ ha."
+        "text": "Giờ tui mua dư lại. Kỳ ha.",
+        "feel": "BINH_THUONG",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "",
@@ -236,7 +243,9 @@
       "lines": [
        {
         "who": "Vy",
-        "text": "Bài nào cũng có một chi tiết đúng, đúng tới mức người ta nghĩ phần còn lại chắc cũng đúng."
+        "text": "Bài nào cũng có một chi tiết đúng, đúng tới mức người ta nghĩ phần còn lại chắc cũng đúng.",
+        "feel": "NGHIEM_NGHI",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "Vy",
@@ -248,7 +257,8 @@
          "lines": [
           {
            "who": "Khải",
-           "text": "Không chửi. Vậy có làm gì khác không?"
+           "text": "Không chửi. Vậy có làm gì khác không?",
+           "feel": "SUY_TU"
           },
           {
            "who": "",
@@ -258,14 +268,19 @@
           },
           {
            "who": "Vy",
-           "text": "…Tui đổi chỗ ngồi."
+           "text": "…Tui đổi chỗ ngồi.",
+           "feel": "NGAP_NGUNG",
+           "act": "LAC_DAU"
           },
           {
            "who": "Vy",
-           "text": "Đổi giữa giờ. Kéo ghế nghe rột một cái, cả lớp quay lại."
+           "text": "Đổi giữa giờ. Kéo ghế nghe rột một cái, cả lớp quay lại.",
+           "feel": "SUY_TU",
+           "act": "LAC_DAU"
           }
          ]
-        }
+        },
+        "feel": "NGHIEM_NGHI"
        }
       ]
      },
@@ -289,7 +304,9 @@
        },
        {
         "who": "Vy",
-        "text": "Nó nói người đó không bao giờ lại gần. Đứng xa xa, đội nón, y như người chờ xe."
+        "text": "Nó nói người đó không bao giờ lại gần. Đứng xa xa, đội nón, y như người chờ xe.",
+        "feel": "NGHIEM_NGHI",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "Vy",
@@ -310,11 +327,15 @@
       "lines": [
        {
         "who": "Vy",
-        "text": "Ông Minh hả. Tốt. Tốt kiểu cái dù, trời nắng mới thấy đem theo."
+        "text": "Ông Minh hả. Tốt. Tốt kiểu cái dù, trời nắng mới thấy đem theo.",
+        "feel": "BINH_THUONG",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "Vy",
-        "text": "Mà Linh không sợ ổng. Nhắc tới ổng nó còn cười được."
+        "text": "Mà Linh không sợ ổng. Nhắc tới ổng nó còn cười được.",
+        "feel": "LO_LANG",
+        "act": "KHOANH_TAY"
        }
       ]
      },
@@ -333,7 +354,9 @@
       "guard": [
        {
         "who": "Vy",
-        "text": "Hỏi chỗ nó ở chi? Nó dặn tui đừng chỉ ai."
+        "text": "Hỏi chỗ nó ở chi? Nó dặn tui đừng chỉ ai.",
+        "feel": "LO_LANG",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "",
@@ -345,11 +368,15 @@
       "lines": [
        {
         "who": "Vy",
-        "text": "Nó dặn tui đừng chỉ ai. Tui có chỉ ai đâu."
+        "text": "Nó dặn tui đừng chỉ ai. Tui có chỉ ai đâu.",
+        "feel": "LO_LANG",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "Vy",
-        "text": "Vậy mà có người biết. Nó dọn tới bữa trước, bữa sau có người biết."
+        "text": "Vậy mà có người biết. Nó dọn tới bữa trước, bữa sau có người biết.",
+        "feel": "BINH_THUONG",
+        "act": "KHOANH_TAY"
        }
       ]
      },
@@ -364,7 +391,9 @@
       "lines": [
        {
         "who": "Vy",
-        "text": "Bảy năm tui đi đường vòng, khỏi ngang cái cổng xanh đó."
+        "text": "Bảy năm tui đi đường vòng, khỏi ngang cái cổng xanh đó.",
+        "feel": "THAN_THO",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "Vy",
@@ -384,7 +413,9 @@
       "lines": [
        {
         "who": "Vy",
-        "text": "Muốn biết bài vở thì lên khoa Văn hỏi thầy Quân. Ổng chấm bài Linh, hay kêu nó lên phòng."
+        "text": "Muốn biết bài vở thì lên khoa Văn hỏi thầy Quân. Ổng chấm bài Linh, hay kêu nó lên phòng.",
+        "feel": "NGHIEM_NGHI",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "Vy",
@@ -413,16 +444,20 @@
        },
        {
         "who": "Vy",
-        "text": "Ông thì tui nhớ chớ. Ông làm nó khóc gần hết mùa hè."
+        "text": "Ông thì tui nhớ chớ. Ông làm nó khóc gần hết mùa hè.",
+        "feel": "CHUNG_LONG",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "Khải",
-        "text": "Cổ bỏ tui mà."
+        "text": "Cổ bỏ tui mà.",
+        "feel": "BINH_THUONG"
        },
        {
         "who": "An",
         "text": "Cái đó tao làm chứng.",
-        "act": "CHI_TAY"
+        "act": "CHI_TAY",
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -440,7 +475,9 @@
       "lines": [
        {
         "who": "Vy",
-        "text": "Hồi đó tui cũng không tin. Được chừng một tuần."
+        "text": "Hồi đó tui cũng không tin. Được chừng một tuần.",
+        "feel": "HOAI_NIEM",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "Vy",
@@ -462,7 +499,9 @@
       "lines": [
        {
         "who": "Vy",
-        "text": "Nó đổi số hoài. Tui lưu Linh 1, Linh 2, Linh 3. Tới Linh 5 tui làm biếng, thôi khỏi lưu."
+        "text": "Nó đổi số hoài. Tui lưu Linh 1, Linh 2, Linh 3. Tới Linh 5 tui làm biếng, thôi khỏi lưu.",
+        "feel": "NGHIEM_NGHI",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "Vy",
@@ -483,7 +522,9 @@
       "lines": [
        {
         "who": "Vy",
-        "text": "Bưng nước ở Quán Mưa. Tháng Ba thì nghỉ ngang. Nó nói bị cho nghỉ, mà nói như người vừa được tha."
+        "text": "Bưng nước ở Quán Mưa. Tháng Ba thì nghỉ ngang. Nó nói bị cho nghỉ, mà nói như người vừa được tha.",
+        "feel": "BINH_THUONG",
+        "act": "KHOANH_TAY"
        }
       ]
      },
@@ -499,11 +540,15 @@
       "lines": [
        {
         "who": "Vy",
-        "text": "Nó nói nhỏ. Đi học về là nhắn, tới nhà là nhắn. Hồi đó tui tưởng con nhỏ này kỹ tính."
+        "text": "Nó nói nhỏ. Đi học về là nhắn, tới nhà là nhắn. Hồi đó tui tưởng con nhỏ này kỹ tính.",
+        "feel": "HOAI_NIEM",
+        "act": "KHOANH_TAY"
        },
        {
         "who": "Vy",
-        "text": "Sau này nó hết nhắn cho ai hết."
+        "text": "Sau này nó hết nhắn cho ai hết.",
+        "feel": "BINH_THUONG",
+        "act": "KHOANH_TAY"
        }
       ]
      },
@@ -527,7 +572,9 @@
        },
        {
         "who": "Vy",
-        "text": "Xoá. Xoá. Xoá."
+        "text": "Xoá. Xoá. Xoá.",
+        "feel": "SUY_TU",
+        "act": "CAM_MOT_TAY_XEM"
        },
        {
         "who": "Vy",
@@ -554,7 +601,9 @@
        },
        {
         "who": "Vy",
-        "text": "Chữ nó ngả về bên trái. Lúc nào cũng như đang né ai."
+        "text": "Chữ nó ngả về bên trái. Lúc nào cũng như đang né ai.",
+        "feel": "SUY_TU",
+        "act": "KHOANH_TAY"
        }
       ]
      }
@@ -567,7 +616,8 @@
       "lines": [
        {
         "who": "Khải",
-        "text": "Xin lỗi. Tụi tui không biết hỏi sao cho phải."
+        "text": "Xin lỗi. Tụi tui không biết hỏi sao cho phải.",
+        "feel": "BUON"
        },
        {
         "who": "Vy",
@@ -616,7 +666,8 @@
       {
        "who": "Vy",
        "text": "Ý ông là sao?",
-       "act": "NHUN_VAI"
+       "act": "NHUN_VAI",
+       "feel": "SUY_TU"
       }
      ],
      [
@@ -627,7 +678,8 @@
       },
       {
        "who": "An",
-       "text": "Nó hỏi dở từ hồi lớp Bốn rồi."
+       "text": "Nó hỏi dở từ hồi lớp Bốn rồi.",
+       "feel": "BINH_THUONG"
       }
      ],
      [
@@ -645,13 +697,17 @@
     "guard": [
      {
       "who": "Vy",
-      "text": "Câu đó để sau đi. Tui chưa biết mấy ông muốn gì."
+      "text": "Câu đó để sau đi. Tui chưa biết mấy ông muốn gì.",
+      "feel": "SUY_TU",
+      "act": "KHOANH_TAY"
      }
     ],
     "again": [
      {
       "who": "Vy",
-      "text": "Cái đó tui trả lời rồi mà."
+      "text": "Cái đó tui trả lời rồi mà.",
+      "feel": "SUY_TU",
+      "act": "KHOANH_TAY"
      }
     ],
     "restless": [
@@ -678,7 +734,8 @@
   },
   {
    "who": "Linh",
-   "text": "Vy ơi, tối nay cho tui ngủ nhờ một bữa được không. Một bữa thôi. Tui không muốn ở phòng."
+   "text": "Vy ơi, tối nay cho tui ngủ nhờ một bữa được không. Một bữa thôi. Tui không muốn ở phòng.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "Vy",
@@ -690,18 +747,23 @@
     "lines": [
      {
       "who": "Khải",
-      "text": "Bữa đó bà kẹt gì?"
+      "text": "Bữa đó bà kẹt gì?",
+      "feel": "KHO_HIEU"
      },
      {
       "who": "Vy",
-      "text": "Kẹt gì đâu. Kẹt cái mùng chưa giăng."
+      "text": "Kẹt gì đâu. Kẹt cái mùng chưa giăng.",
+      "feel": "NGHIEM_NGHI",
+      "act": "KHOANH_TAY"
      }
     ]
    }
   },
   {
    "who": "Vy",
-   "text": "Tui không kẹt gì hết. Tui nằm coi phim."
+   "text": "Tui không kẹt gì hết. Tui nằm coi phim.",
+   "feel": "BINH_THUONG",
+   "act": "KHOANH_TAY"
   },
   {
    "who": "",
@@ -709,16 +771,20 @@
   },
   {
    "who": "An",
-   "text": "Nó sợ cái gì ở phòng?"
+   "text": "Nó sợ cái gì ở phòng?",
+   "feel": "LO_LANG"
   },
   {
    "who": "Vy",
-   "text": "Nó nói có người biết phòng nó. Nói ra cũng không ai tin, vì người đó hiền lắm."
+   "text": "Nó nói có người biết phòng nó. Nói ra cũng không ai tin, vì người đó hiền lắm.",
+   "feel": "BINH_THUONG",
+   "act": "KHOANH_TAY"
   },
   {
    "who": "Vy",
    "text": "Linh làm thêm ở Quán Mưa, ngay kia. Cô Loan giữ sổ kỹ lắm. Bả nói ngược thì lật sổ ra.",
-   "act": "CHI_TAY"
+   "act": "CHI_TAY",
+   "feel": "NGHIEM_NGHI"
   },
   {
    "who": "An",

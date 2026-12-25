@@ -11,7 +11,8 @@
   },
   {
    "who": "Cô gái",
-   "text": "Bạn đi theo tui chi?"
+   "text": "Bạn đi theo tui chi?",
+   "feel": "KHO_HIEU"
   },
   {
    "choices": [
@@ -24,7 +25,8 @@
       },
       {
        "who": "Cô gái",
-       "text": "Câu đó của tui mà."
+       "text": "Câu đó của tui mà.",
+       "feel": "DIU_DANG"
       }
      ]
     },
@@ -33,7 +35,8 @@
      "lines": [
       {
        "who": "Cô gái",
-       "text": "Bạn còn nhớ tên."
+       "text": "Bạn còn nhớ tên.",
+       "feel": "HOAI_NIEM"
       }
      ]
     },
@@ -42,7 +45,8 @@
      "lines": [
       {
        "who": "Cô gái",
-       "text": "Ừ. Bạn hay lộn."
+       "text": "Ừ. Bạn hay lộn.",
+       "feel": "BINH_THUONG"
       }
      ]
     }
@@ -54,7 +58,8 @@
   },
   {
    "who": "Cô gái",
-   "text": "Đứng đây mỏi chân không?"
+   "text": "Đứng đây mỏi chân không?",
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -66,7 +71,8 @@
   },
   {
    "who": "Cô gái",
-   "text": "Ảnh giữ cái bảng tên. Bạn hỏi ảnh đi. Hỏi cho đàng hoàng."
+   "text": "Ảnh giữ cái bảng tên. Bạn hỏi ảnh đi. Hỏi cho đàng hoàng.",
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -74,7 +80,8 @@
   },
   {
    "who": "Cô gái",
-   "text": "Bạn ăn cơm chưa?"
+   "text": "Bạn ăn cơm chưa?",
+   "feel": "NGHI_NGO"
   },
   {
    "choices": [
@@ -83,7 +90,8 @@
      "lines": [
       {
        "who": "Cô gái",
-       "text": "Người đó biết giờ tui về. Biết hơn mẹ tui."
+       "text": "Người đó biết giờ tui về. Biết hơn mẹ tui.",
+       "feel": "SUY_TU"
       }
      ]
     },
@@ -92,7 +100,8 @@
      "lines": [
       {
        "who": "Cô gái",
-       "text": "Bữa đó tui đứng ngoài hành lang hoài, không dám mở cửa phòng mình."
+       "text": "Bữa đó tui đứng ngoài hành lang hoài, không dám mở cửa phòng mình.",
+       "feel": "BINH_THUONG"
       }
      ]
     },
@@ -105,7 +114,8 @@
       },
       {
        "who": "Cô gái",
-       "text": "Bạn muốn nghe thiệt hông?"
+       "text": "Bạn muốn nghe thiệt hông?",
+       "feel": "KHO_HIEU"
       },
       {
        "who": "",
@@ -113,7 +123,8 @@
       },
       {
        "who": "Cô gái",
-       "text": "Chừng nào muốn thiệt thì hỏi."
+       "text": "Chừng nào muốn thiệt thì hỏi.",
+       "feel": "BINH_THUONG"
       }
      ]
     },

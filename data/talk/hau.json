@@ -3,18 +3,21 @@
  "doubts": [
   {
    "who": "Hậu",
-   "text": "Khoan… khoan gì anh?"
+   "text": "Khoan… khoan gì anh?",
+   "feel": "SUY_TU"
   },
   {
    "who": "Hậu",
-   "text": "Tui nói thiệt đó."
+   "text": "Tui nói thiệt đó.",
+   "feel": "SUY_TU"
   }
  ],
  "lines": [
   {
    "need": "buoc_hau",
    "who": "Hậu",
-   "text": "Anh còn dám ghé? Uống thì trả tiền, hỏi thì tui nghĩ lại."
+   "text": "Anh còn dám ghé? Uống thì trả tiền, hỏi thì tui nghĩ lại.",
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -27,7 +30,8 @@
      "lines": [
       {
        "who": "Khải",
-       "text": "Sao anh còn giữ cái này?"
+       "text": "Sao anh còn giữ cái này?",
+       "feel": "KHO_HIEU"
       }
      ]
     },
@@ -36,7 +40,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Sao mày giữ cái này?"
+       "text": "Sao mày giữ cái này?",
+       "feel": "SUY_TU"
       }
      ]
     }
@@ -44,19 +49,23 @@
   },
   {
    "who": "Hậu",
-   "text": "Tại không có ai giữ!"
+   "text": "Tại không có ai giữ!",
+   "feel": "NGAC_NHIEN"
   },
   {
    "who": "Hậu",
-   "text": "Cổ mượn tui hai triệu, hẹn tháng Bảy trả. Người tính chết không ai hẹn tháng Bảy."
+   "text": "Cổ mượn tui hai triệu, hẹn tháng Bảy trả. Người tính chết không ai hẹn tháng Bảy.",
+   "feel": "THAN_THO"
   },
   {
    "who": "Hậu",
-   "text": "Tui nói với công an vậy. Ảnh cười, nói em trai đọc nhiều truyện quá."
+   "text": "Tui nói với công an vậy. Ảnh cười, nói em trai đọc nhiều truyện quá.",
+   "feel": "SUY_TU"
   },
   {
    "who": "Hậu",
-   "text": "Máy cổ mà kêu đúng hai tiếng liền nhau là vai cổ rụt lại."
+   "text": "Máy cổ mà kêu đúng hai tiếng liền nhau là vai cổ rụt lại.",
+   "feel": "BINH_THUONG"
   },
   {
    "choices": [
@@ -65,7 +74,8 @@
      "lines": [
       {
        "who": "Hậu",
-       "text": "Đứng ca. Sổ chấm công còn ở quán đó."
+       "text": "Đứng ca. Sổ chấm công còn ở quán đó.",
+       "feel": "DIU_DANG"
       },
       {
        "who": "",
@@ -78,7 +88,8 @@
      "lines": [
       {
        "who": "Hậu",
-       "text": "Thảo, đứng ca tối. Đúng bữa đó nó nghỉ luôn, về Cái Bè. Tui không có số."
+       "text": "Thảo, đứng ca tối. Đúng bữa đó nó nghỉ luôn, về Cái Bè. Tui không có số.",
+       "feel": "SUY_TU"
       }
      ]
     }
@@ -103,7 +114,8 @@
       "guard": [
        {
         "who": "Hậu",
-        "text": "Ai nói tui đi theo? Tui… đi cùng đường."
+        "text": "Ai nói tui đi theo? Tui… đi cùng đường.",
+        "feel": "SUY_TU"
        },
        {
         "who": "",
@@ -113,15 +125,18 @@
       "lines": [
        {
         "who": "Hậu",
-        "text": "Có một bữa. Tui lo. Tui đi sau một khúc."
+        "text": "Có một bữa. Tui lo. Tui đi sau một khúc.",
+        "feel": "SUY_TU"
        },
        {
         "who": "Hậu",
-        "text": "Tới đầu hẻm thì có người đứng đó trước rồi. Thấy tui, người đó gật đầu chào."
+        "text": "Tới đầu hẻm thì có người đứng đó trước rồi. Thấy tui, người đó gật đầu chào.",
+        "feel": "DIU_DANG"
        },
        {
         "who": "Hậu",
-        "text": "Chào như người nhà."
+        "text": "Chào như người nhà.",
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -140,13 +155,15 @@
       "guard": [
        {
         "who": "Hậu",
-        "text": "Người nào?"
+        "text": "Người nào?",
+        "feel": "NGHI_NGO"
        }
       ],
       "lines": [
        {
         "who": "Hậu",
-        "text": "Tối thui, đội nón. Cao cỡ…"
+        "text": "Tối thui, đội nón. Cao cỡ…",
+        "feel": "THAN_THO"
        },
        {
         "who": "",
@@ -154,7 +171,8 @@
        },
        {
         "who": "Hậu",
-        "text": "Cỡ người ta."
+        "text": "Cỡ người ta.",
+        "feel": "BINH_THUONG"
        }
       ]
      },
@@ -170,11 +188,13 @@
       "lines": [
        {
         "who": "Hậu",
-        "text": "Tiếng đầu là chữ. Tiếng sau tui liếc thấy có hai dấu chấm."
+        "text": "Tiếng đầu là chữ. Tiếng sau tui liếc thấy có hai dấu chấm.",
+        "feel": "DIU_DANG"
        },
        {
         "who": "Hậu",
-        "text": "Ai đời nhắn hai dấu chấm. Vậy mà cổ đọc cái đó lâu hơn cái trên."
+        "text": "Ai đời nhắn hai dấu chấm. Vậy mà cổ đọc cái đó lâu hơn cái trên.",
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -191,7 +211,8 @@
       "lines": [
        {
         "who": "Hậu",
-        "text": "Tui nói khỏi viết giấy. Cổ đòi viết. Cổ nói phải có cái hẹn thì mới có chuyện để làm."
+        "text": "Tui nói khỏi viết giấy. Cổ đòi viết. Cổ nói phải có cái hẹn thì mới có chuyện để làm.",
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -207,11 +228,13 @@
       "lines": [
        {
         "who": "Hậu",
-        "text": "Có. Rồi sao. Thương đâu có tội."
+        "text": "Có. Rồi sao. Thương đâu có tội.",
+        "feel": "BINH_THUONG"
        },
        {
         "who": "Hậu",
-        "text": "…Tội là tui thấy mà tui không hỏi."
+        "text": "…Tội là tui thấy mà tui không hỏi.",
+        "feel": "NGAP_NGUNG"
        }
       ]
      },
@@ -235,18 +258,21 @@
          "lines": [
           {
            "who": "Khải",
-           "text": "Đứng tới mấy giờ?"
+           "text": "Đứng tới mấy giờ?",
+           "feel": "SUY_TU"
           },
           {
            "who": "Hậu",
-           "text": "Tới… hết ca."
+           "text": "Tới… hết ca.",
+           "feel": "BINH_THUONG"
           },
           {
            "who": "",
            "text": "Cái khăn trên tay anh lau hoài một chỗ đã sạch."
           }
          ]
-        }
+        },
+        "feel": "DIU_DANG"
        }
       ]
      },
@@ -260,7 +286,8 @@
       "lines": [
        {
         "who": "Hậu",
-        "text": "Cổ gỡ bảng tên bỏ lại trên quầy. Cổ nói bữa nay khỏi ai biết cổ tên gì, sướng."
+        "text": "Cổ gỡ bảng tên bỏ lại trên quầy. Cổ nói bữa nay khỏi ai biết cổ tên gì, sướng.",
+        "feel": "BINH_THUONG"
        }
       ]
      }
@@ -273,11 +300,13 @@
       "lines": [
        {
         "who": "Hậu",
-        "text": "Uống sao?"
+        "text": "Uống sao?",
+        "feel": "SUY_TU"
        },
        {
         "who": "Khải",
-        "text": "Nhiều sữa."
+        "text": "Nhiều sữa.",
+        "feel": "NGHIEM_NGHI"
        },
        {
         "who": "",
@@ -292,7 +321,8 @@
       "lines": [
        {
         "who": "An",
-        "text": "Ê, tao có làm gì đâu."
+        "text": "Ê, tao có làm gì đâu.",
+        "feel": "KHO_HIEU"
        },
        {
         "who": "",
@@ -306,7 +336,8 @@
       "lines": [
        {
         "who": "Hậu",
-        "text": "Đừng có im kiểu đó. Cổ cũng hay im kiểu đó."
+        "text": "Đừng có im kiểu đó. Cổ cũng hay im kiểu đó.",
+        "feel": "LO_LANG"
        }
       ]
      }
@@ -315,7 +346,8 @@
      [
       {
        "who": "Hậu",
-       "text": "Dạ?"
+       "text": "Dạ?",
+       "feel": "SUY_TU"
       }
      ],
      [
@@ -328,13 +360,15 @@
     "guard": [
      {
       "who": "Hậu",
-      "text": "Tui không biết."
+      "text": "Tui không biết.",
+      "feel": "BINH_THUONG"
      }
     ],
     "again": [
      {
       "who": "Hậu",
-      "text": "Tui nói rồi mà. Nói nữa cũng vậy."
+      "text": "Tui nói rồi mà. Nói nữa cũng vậy.",
+      "feel": "BINH_THUONG"
      }
     ],
     "restless": [
@@ -346,7 +380,8 @@
     "tired": [
      {
       "who": "Hậu",
-      "text": "Tui còn bán. Mấy anh đi giùm."
+      "text": "Tui còn bán. Mấy anh đi giùm.",
+      "feel": "SUY_TU"
      }
     ]
    }
@@ -357,7 +392,8 @@
   },
   {
    "who": "Hậu",
-   "text": "Thảo hồi đó bán khô cá trên mạng, nghe đâu giờ còn bán."
+   "text": "Thảo hồi đó bán khô cá trên mạng, nghe đâu giờ còn bán.",
+   "feel": "SUY_TU"
   }
  ]
 }

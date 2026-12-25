@@ -9,7 +9,8 @@
   {
    "who": "Hậu",
    "text": "Tui đợi bảy năm coi có ai hỏi. Hỏi kiểu này thì thôi.",
-   "need": "buoc_hau_rieng"
+   "need": "buoc_hau_rieng",
+   "feel": "THAN_THO"
   },
   {
    "who": "",
@@ -19,7 +20,8 @@
   {
    "who": "Hậu",
    "text": "Anh nói xong chưa? Nói xong thì tránh cho tui dắt xe.",
-   "need": "buoc_hau_truocmat"
+   "need": "buoc_hau_truocmat",
+   "feel": "SUY_TU"
   },
   {
    "who": "",

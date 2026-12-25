@@ -29,11 +29,13 @@
   },
   {
    "who": "Linh · 18:02",
-   "text": "Qua đi. Nói lần cuối."
+   "text": "Qua đi. Nói lần cuối.",
+   "feel": "SUY_TU"
   },
   {
    "who": "Tui · 18:05",
-   "text": "Ờ. Tui qua."
+   "text": "Ờ. Tui qua.",
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -48,7 +50,8 @@
    "text": "Ông về đi. Lần này tui không chờ ông nhắn nữa.",
    "cam": {
     "vertigo": 0.35
-   }
+   },
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -143,7 +146,8 @@
    "cam": {
     "vertigo": 0.45,
     "hit": 0.3
-   }
+   },
+   "feel": "BINH_THUONG"
   },
   {
    "who": "",

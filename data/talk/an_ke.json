@@ -3,7 +3,8 @@
  "lines": [
   {
    "who": "An",
-   "text": "Gì nữa đây thám tử?"
+   "text": "Gì nữa đây thám tử?",
+   "feel": "SUY_TU"
   },
   {
    "choices": [
@@ -12,15 +13,18 @@
      "lines": [
       {
        "who": "An",
-       "text": "Đụ má, còn nhắc. Tao đấm mày năm lần."
+       "text": "Đụ má, còn nhắc. Tao đấm mày năm lần.",
+       "feel": "BUC_BOI"
       },
       {
        "who": "An",
-       "text": "Đứa nào đau đủ thì nằm. Mày không nằm. Mày đâu có đánh với tao, mày chỉ thấy cái cửa."
+       "text": "Đứa nào đau đủ thì nằm. Mày không nằm. Mày đâu có đánh với tao, mày chỉ thấy cái cửa.",
+       "feel": "NGHIEM_NGHI"
       },
       {
        "who": "An",
-       "text": "Con Linh nó nhón chân lên tát tao. Tao đứng yên cho nó tát."
+       "text": "Con Linh nó nhón chân lên tát tao. Tao đứng yên cho nó tát.",
+       "feel": "SUY_TU"
       }
      ]
     },
@@ -30,15 +34,18 @@
      "lines": [
       {
        "who": "An",
-       "text": "Tháng Ba. Ở trạm xe. Nó ốm nhom, mất cái nơ, hai đứa đứng ăn hai ổ bánh mì."
+       "text": "Tháng Ba. Ở trạm xe. Nó ốm nhom, mất cái nơ, hai đứa đứng ăn hai ổ bánh mì.",
+       "feel": "SUY_TU"
       },
       {
        "who": "An",
-       "text": "Tao leo lên xe rồi nó còn nói với theo cái gì đó. Xe nổ máy, tao gật đại."
+       "text": "Tao leo lên xe rồi nó còn nói với theo cái gì đó. Xe nổ máy, tao gật đại.",
+       "feel": "SUY_TU"
       },
       {
        "who": "An",
-       "text": "…Phải chi bữa đó tao xuống xe."
+       "text": "…Phải chi bữa đó tao xuống xe.",
+       "feel": "NGAP_NGUNG"
       }
      ]
     },
@@ -48,11 +55,13 @@
      "lines": [
       {
        "who": "An",
-       "text": "Lúc đó tao chạy xe ngoài Trung. Tết về hỏi thằng Đức, nó nói mày “đang đỡ”."
+       "text": "Lúc đó tao chạy xe ngoài Trung. Tết về hỏi thằng Đức, nó nói mày “đang đỡ”.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "An",
-       "text": "Nó đâu có biết xạo. Tao tin liền."
+       "text": "Nó đâu có biết xạo. Tao tin liền.",
+       "feel": "NGHIEM_NGHI"
       }
      ]
     }
@@ -60,7 +69,8 @@
   },
   {
    "who": "An",
-   "text": "Thôi đi đi. Đứng đó dòm tao nổi da gà."
+   "text": "Thôi đi đi. Đứng đó dòm tao nổi da gà.",
+   "feel": "BINH_THUONG"
   }
  ]
 }

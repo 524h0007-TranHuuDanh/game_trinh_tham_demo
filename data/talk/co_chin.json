@@ -3,7 +3,8 @@
  "lines": [
   {
    "who": "Cô chủ tiệm",
-   "text": "Mua gì em?"
+   "text": "Mua gì em?",
+   "feel": "KHO_HIEU"
   },
   {
    "show": [
@@ -19,11 +20,13 @@
      "lines": [
       {
        "who": "Cô chủ tiệm",
-       "text": "Số này lô của tiệm mình nè. Hồi đó má chồng chị còn, bả bán cái gì cũng ghi."
+       "text": "Số này lô của tiệm mình nè. Hồi đó má chồng chị còn, bả bán cái gì cũng ghi.",
+       "feel": "HOAI_NIEM"
       },
       {
        "who": "Cô chủ tiệm",
-       "text": "Chị mới về đây ba năm, chị đâu biết ai với ai."
+       "text": "Chị mới về đây ba năm, chị đâu biết ai với ai.",
+       "feel": "SUY_TU"
       },
       {
        "who": "",
@@ -36,13 +39,15 @@
     [
      {
       "who": "Cô chủ tiệm",
-      "text": "Cái này chị chịu. Có cái gì ghi số má không?"
+      "text": "Cái này chị chịu. Có cái gì ghi số má không?",
+      "feel": "SUY_TU"
      }
     ],
     [
      {
       "who": "Cô chủ tiệm",
-      "text": "Thôi mua giùm chị gói mì đi."
+      "text": "Thôi mua giùm chị gói mì đi.",
+      "feel": "BINH_THUONG"
      }
     ]
    ]

@@ -7,7 +7,8 @@
   },
   {
    "who": "Đức",
-   "text": "Về rồi hả. Cơm còn trong nồi đó."
+   "text": "Về rồi hả. Cơm còn trong nồi đó.",
+   "feel": "BINH_THUONG"
   },
   {
    "show": [
@@ -26,11 +27,13 @@
       },
       {
        "who": "Đức",
-       "text": "Ờ, tao có đọc. Hồi đó cả trường đọc."
+       "text": "Ờ, tao có đọc. Hồi đó cả trường đọc.",
+       "feel": "SUY_TU"
       },
       {
        "who": "Đức",
-       "text": "Ai viết chẳng được. Câu ngắn thì đứa nào không viết được."
+       "text": "Ai viết chẳng được. Câu ngắn thì đứa nào không viết được.",
+       "feel": "MET_MOI"
       }
      ]
     },
@@ -45,7 +48,8 @@
      "lines": [
       {
        "who": "Đức",
-       "text": "Mày đưa rồi. Rồi sao?"
+       "text": "Mày đưa rồi. Rồi sao?",
+       "feel": "NGHI_NGO"
       }
      ]
     },
@@ -57,7 +61,8 @@
      "lines": [
       {
        "who": "Đức",
-       "text": "Trời, mày còn giữ cuốn này. Dở ẹc."
+       "text": "Trời, mày còn giữ cuốn này. Dở ẹc.",
+       "feel": "CHUNG_HUNG"
       },
       {
        "who": "",
@@ -86,7 +91,8 @@
       },
       {
        "who": "Đức",
-       "text": "Tao viết. Bốn bài. Bảy năm nay đêm nào tao cũng xóa lại một lần."
+       "text": "Tao viết. Bốn bài. Bảy năm nay đêm nào tao cũng xóa lại một lần.",
+       "feel": "BUON"
       }
      ]
     },
@@ -101,19 +107,23 @@
       },
       {
        "who": "Đức",
-       "text": "…Ừ. Mấy tin gửi thằng sửa quạt là tao."
+       "text": "…Ừ. Mấy tin gửi thằng sửa quạt là tao.",
+       "feel": "NGAP_NGUNG"
       },
       {
        "who": "An",
-       "text": "Mày quen nó hồi nào?"
+       "text": "Mày quen nó hồi nào?",
+       "feel": "NGHI_NGO"
       },
       {
        "who": "Đức",
-       "text": "Không quen. Tao chỉ cần nó đừng lại gần."
+       "text": "Không quen. Tao chỉ cần nó đừng lại gần.",
+       "feel": "LO_LANG"
       },
       {
        "who": "Đức",
-       "text": "Mấy tin khác thì đừng hỏi tao."
+       "text": "Mấy tin khác thì đừng hỏi tao.",
+       "feel": "LO_LANG"
       }
      ]
     },
@@ -124,15 +134,18 @@
      "lines": [
       {
        "who": "Đức",
-       "text": "Mắt kiếng thì cả phường này thiếu gì."
+       "text": "Mắt kiếng thì cả phường này thiếu gì.",
+       "feel": "SUY_TU"
       },
       {
        "who": "Đức",
-       "text": "…Tao có mua giùm một lần. Bạn nhờ thì mua."
+       "text": "…Tao có mua giùm một lần. Bạn nhờ thì mua.",
+       "feel": "NGAP_NGUNG"
       },
       {
        "who": "An",
-       "text": "Bạn nào?"
+       "text": "Bạn nào?",
+       "feel": "NGHI_NGO"
       },
       {
        "who": "",
@@ -147,15 +160,18 @@
      "lines": [
       {
        "who": "Đức",
-       "text": "Ai cho mày coi cái đó?"
+       "text": "Ai cho mày coi cái đó?",
+       "feel": "NGHI_NGO"
       },
       {
        "who": "An",
-       "text": "Ai gọi mày lúc mười một giờ năm mươi?"
+       "text": "Ai gọi mày lúc mười một giờ năm mươi?",
+       "feel": "SUY_TU"
       },
       {
        "who": "Đức",
-       "text": "Nó không nói gì hết. Nó chỉ báo là về tới rồi."
+       "text": "Nó không nói gì hết. Nó chỉ báo là về tới rồi.",
+       "feel": "BINH_THUONG"
       }
      ]
     }
@@ -164,26 +180,30 @@
     [
      {
       "who": "Đức",
-      "text": "Đưa tao coi cái này chi?"
+      "text": "Đưa tao coi cái này chi?",
+      "feel": "KHO_HIEU"
      }
     ],
     [
      {
       "who": "Đức",
-      "text": "Tao không biết. Mày lau giùm cái bàn đi."
+      "text": "Tao không biết. Mày lau giùm cái bàn đi.",
+      "feel": "BINH_THUONG"
      }
     ],
     [
      {
       "who": "An",
-      "text": "Đưa thứ khác coi."
+      "text": "Đưa thứ khác coi.",
+      "feel": "NGHIEM_NGHI"
      }
     ]
    ]
   },
   {
    "who": "Đức",
-   "text": "Rồi. Giờ tao hỏi. Mày. Tối mùng bảy tháng Sáu, mày ở đâu?"
+   "text": "Rồi. Giờ tao hỏi. Mày. Tối mùng bảy tháng Sáu, mày ở đâu?",
+   "feel": "SUY_TU"
   },
   {
    "choices": [
@@ -192,7 +212,8 @@
      "lines": [
       {
        "who": "Khải",
-       "text": "Tao ở nhà."
+       "text": "Tao ở nhà.",
+       "feel": "BINH_THUONG"
       }
      ]
     },
@@ -214,11 +235,13 @@
   },
   {
    "who": "Đức",
-   "text": "Đó. Giỏi vậy sao không điều tra cái đó?"
+   "text": "Đó. Giỏi vậy sao không điều tra cái đó?",
+   "feel": "SUY_TU"
   },
   {
    "who": "Khải",
-   "text": "Sao mày làm vậy?"
+   "text": "Sao mày làm vậy?",
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -226,7 +249,8 @@
   },
   {
    "who": "Đức",
-   "text": "Tao biết viết thôi. Mẹ nó bán chè, nó thiếu học phí bao nhiêu, nó sợ cái gì nhất… mấy cái đó tao đâu có biết."
+   "text": "Tao biết viết thôi. Mẹ nó bán chè, nó thiếu học phí bao nhiêu, nó sợ cái gì nhất… mấy cái đó tao đâu có biết.",
+   "feel": "LO_LANG"
   },
   {
    "choices": [
@@ -235,11 +259,13 @@
      "lines": [
       {
        "who": "Đức",
-       "text": "Mày hỏi thiệt hả?"
+       "text": "Mày hỏi thiệt hả?",
+       "feel": "KHO_HIEU"
       },
       {
        "who": "Đức",
-       "text": "…Mày hỏi thiệt."
+       "text": "…Mày hỏi thiệt.",
+       "feel": "NGAP_NGUNG"
       }
      ]
     },
@@ -248,11 +274,13 @@
      "lines": [
       {
        "who": "Đức",
-       "text": "Được. Tao viết thì tao chịu."
+       "text": "Được. Tao viết thì tao chịu.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "Đức",
-       "text": "Mày quên đi. Mày quên giỏi lắm."
+       "text": "Mày quên đi. Mày quên giỏi lắm.",
+       "feel": "MET_MOI"
       }
      ]
     }
@@ -260,7 +288,8 @@
   },
   {
    "who": "Đức",
-   "text": "Mày ngừng đi. Tao xin mày. Tao mất việc, tao mất ngủ, tao nuốt cái này bảy năm…"
+   "text": "Mày ngừng đi. Tao xin mày. Tao mất việc, tao mất ngủ, tao nuốt cái này bảy năm…",
+   "feel": "THAN_THO"
   },
   {
    "choices": [
@@ -270,7 +299,8 @@
       {
        "who": "Đức",
        "text": "Được. Mày muốn tới cùng thì tao đi tới cùng.",
-       "mark": "don_duc"
+       "mark": "don_duc",
+       "feel": "MET_MOI"
       }
      ]
     },
@@ -283,11 +313,13 @@
       },
       {
        "who": "Đức",
-       "text": "…Mày không hỏi nữa hả."
+       "text": "…Mày không hỏi nữa hả.",
+       "feel": "NGAP_NGUNG"
       },
       {
        "who": "Khải",
-       "text": "Chừng nào mày nói được thì nói."
+       "text": "Chừng nào mày nói được thì nói.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "",
@@ -296,7 +328,8 @@
       },
       {
        "who": "Đức",
-       "text": "Đừng mở cái ngăn đó một mình. Kêu tao."
+       "text": "Đừng mở cái ngăn đó một mình. Kêu tao.",
+       "feel": "LO_LANG"
       }
      ]
     }
@@ -304,7 +337,8 @@
   },
   {
    "who": "Đức",
-   "text": "Tụi bây cứ đi tới cuối đi. Tới cuối thì có ba đứa mình ở đó, chớ có ai đâu."
+   "text": "Tụi bây cứ đi tới cuối đi. Tới cuối thì có ba đứa mình ở đó, chớ có ai đâu.",
+   "feel": "MET_MOI"
   },
   {
    "who": "",
@@ -321,7 +355,8 @@
   },
   {
    "who": "An",
-   "text": "Còn cái phòng trọ. Chưa ai vô lại đó."
+   "text": "Còn cái phòng trọ. Chưa ai vô lại đó.",
+   "feel": "NGHIEM_NGHI"
   }
  ]
 }

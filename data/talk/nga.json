@@ -7,7 +7,8 @@
   },
   {
    "who": "Cô Nga",
-   "text": "Mỗi năm tôi dạy sáu trăm em. Tôi không nhớ tên. Tôi nhớ câu hỏi."
+   "text": "Mỗi năm tôi dạy sáu trăm em. Tôi không nhớ tên. Tôi nhớ câu hỏi.",
+   "feel": "HOAI_NIEM"
   },
   {
    "show": [
@@ -20,11 +21,13 @@
      "lines": [
       {
        "who": "Cô Nga",
-       "text": "Câu này. Có em ở lại cầm phấn giùm tôi, hỏi xong thì đứng im rất lâu."
+       "text": "Câu này. Có em ở lại cầm phấn giùm tôi, hỏi xong thì đứng im rất lâu.",
+       "feel": "SUY_TU"
       },
       {
        "who": "Cô Nga",
-       "text": "Tôi nói đừng cố làm cho họ hiểu. Hãy giữ khoảng cách, và nhờ người khác."
+       "text": "Tôi nói đừng cố làm cho họ hiểu. Hãy giữ khoảng cách, và nhờ người khác.",
+       "feel": "LO_LANG"
       }
      ]
     },
@@ -36,11 +39,13 @@
      "lines": [
       {
        "who": "Cô Nga",
-       "text": "Cậu này không có tên trong lớp. Dự thính, bàn cuối, chép bài kỹ hơn sinh viên của tôi."
+       "text": "Cậu này không có tên trong lớp. Dự thính, bàn cuối, chép bài kỹ hơn sinh viên của tôi.",
+       "feel": "SUY_TU"
       },
       {
        "who": "Cô Nga",
-       "text": "Có bữa cậu ấy ở lại xếp ghế."
+       "text": "Có bữa cậu ấy ở lại xếp ghế.",
+       "feel": "BINH_THUONG"
       }
      ]
     },
@@ -54,11 +59,13 @@
      "lines": [
       {
        "who": "Cô Nga",
-       "text": "Người viết mấy câu này không thấy mình đang dọa ai. Cái đó mới khó."
+       "text": "Người viết mấy câu này không thấy mình đang dọa ai. Cái đó mới khó.",
+       "feel": "DIU_DANG"
       },
       {
        "who": "Cô Nga",
-       "text": "Hộp phiếu năm đó còn trên bàn. Tôi không vứt câu hỏi của ai hết."
+       "text": "Hộp phiếu năm đó còn trên bàn. Tôi không vứt câu hỏi của ai hết.",
+       "feel": "HOAI_NIEM"
       }
      ]
     }
@@ -67,13 +74,15 @@
     [
      {
       "who": "Cô Nga",
-      "text": "Tôi dạy đại cương thôi, không đoán được."
+      "text": "Tôi dạy đại cương thôi, không đoán được.",
+      "feel": "BINH_THUONG"
      }
     ],
     [
      {
       "who": "Cô Nga",
-      "text": "Hồi đó em ấy có bỏ câu hỏi vô hộp không?"
+      "text": "Hồi đó em ấy có bỏ câu hỏi vô hộp không?",
+      "feel": "SUY_TU"
      }
     ]
    ]
@@ -85,15 +94,18 @@
      "lines": [
       {
        "who": "Cô Nga",
-       "text": "Chưa chắc. Có người chịu không nổi thì đầu óc cất nó đi. Họ sống bình thường, có khi còn tử tế."
+       "text": "Chưa chắc. Có người chịu không nổi thì đầu óc cất nó đi. Họ sống bình thường, có khi còn tử tế.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "Cô Nga",
-       "text": "Có điều cái gì cất đi vẫn rỉ ra. Một thói quen. Một món đồ không dám vứt."
+       "text": "Có điều cái gì cất đi vẫn rỉ ra. Một thói quen. Một món đồ không dám vứt.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "Khải",
-       "text": "Ghê vậy."
+       "text": "Ghê vậy.",
+       "feel": "NGHIEM_NGHI"
       }
      ]
     },
@@ -102,7 +114,8 @@
      "lines": [
       {
        "who": "Cô Nga",
-       "text": "Cậu nhớ ngủ. Cậu nhìn như lâu rồi chưa ngủ."
+       "text": "Cậu nhớ ngủ. Cậu nhìn như lâu rồi chưa ngủ.",
+       "feel": "SUY_TU"
       }
      ]
     }
@@ -110,7 +123,8 @@
   },
   {
    "who": "Cô Nga",
-   "text": "…Cậu có học tôi hồi nào chưa?"
+   "text": "…Cậu có học tôi hồi nào chưa?",
+   "feel": "NGAP_NGUNG"
   },
   {
    "who": "",

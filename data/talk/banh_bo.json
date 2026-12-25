@@ -3,7 +3,8 @@
  "lines": [
   {
    "who": "Chị bán bánh",
-   "text": "Bánh bò bông hông em? Xanh hay trắng?"
+   "text": "Bánh bò bông hông em? Xanh hay trắng?",
+   "feel": "NGHI_NGO"
   },
   {
    "choices": [

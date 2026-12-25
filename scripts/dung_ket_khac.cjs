@@ -41,7 +41,7 @@ f.pose('K', 'Nằm tay trên bụng').pose('D', 'Ngồi ghế').face('K', 'LIM_D
 f.cut([-1.7, 0.35, 1.9], [2.1, -0.25, 0.6]).dolly([-1.1, 0.25, 1.7], [2.1, -0.3, 0.6], 6, { ease: 'linear' }).wait(3.5);
 f.nhin('D', [2.2, -0.75, 0.75]).face('D', 'LO_LANG', 0.9).say('D', 'Sốt sáu ngày. Ăn đi.', { pause: 1.2 });
 f.cut([0.5, -0.2, 1.65], [2.2, -0.85, 0.55]).face('K', 'THAN_THO', 1).wait(1.4).say('K', 'Linh còn giận tao không?', { pause: 2.2 });
-f.cut([0.6, 0.75, 1.25], [1.55, -0.8, 0.95]).face('D', 'SOC', 1).wait(1.2).voice('Cái muỗng trên tay Đức rơi.', { pause: 0.6 }).face('D', 'NGHEN', 1).key('D', 'bone:HEAD', [0, 0, 0], 'inout').wait(1).key('D', 'bone:HEAD', [16, 0, 0]).wait(0.6).cut([0.85, 0.1, 1.2], [1.55, -0.8, 1.1]).wait(1.8);
+f.cut([0.6, 0.75, 1.25], [1.55, -0.8, 0.95]).face('D', 'SOC', 1).wait(1.2).voice('Cái muỗng trên tay Đức rơi.', { pause: 0.6 }).face('D', 'NGHEN', 1).key('D', 'bone:HEAD', [0, 0, 0], 'inout').wait(1).key('D', 'bone:HEAD', [16, 0, 0]).wait(0.6).cut([1.85, 0.8, 1.25], [1.58, -0.8, 1.1], { zoom: 1.5 }).wait(1.8);
 f.nhin('D', null).face('D', 'NE_TRANH', 1).say('D', '…Ờ. Còn giận.', { pause: 0.6 }).face('D', 'KHOC', 0.9).wait(1.4);
 f.cut([-1.7, 0.35, 1.9], [2.1, -0.25, 0.6]).wait(1).voice('mây_trắng: Anh vẫn thức khuya vậy à?', { pause: 1.2 }).voice('Tấm ảnh trên bàn đã úp xuống.', { pause: 1.4 });
 close(f, 3).save();

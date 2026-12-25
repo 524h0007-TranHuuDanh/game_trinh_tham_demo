@@ -7,7 +7,8 @@
   },
   {
    "who": "Đức",
-   "text": "Tao coi giùm xấp giấy cho. Phòng mày ẩm, mốc hết."
+   "text": "Tao coi giùm xấp giấy cho. Phòng mày ẩm, mốc hết.",
+   "feel": "MET_MOI"
   },
   {
    "who": "",
@@ -20,7 +21,8 @@
      "lines": [
       {
        "who": "Sáng ra so ảnh",
-       "text": "thiếu một tờ. Tờ đó nằm dưới đáy sọt rác, xé đôi. Ảnh không cho biết ai."
+       "text": "thiếu một tờ. Tờ đó nằm dưới đáy sọt rác, xé đôi. Ảnh không cho biết ai.",
+       "feel": "DIU_DANG"
       }
      ]
     },
@@ -49,7 +51,8 @@
           {
            "who": "Đức",
            "text": "Tao… dọn giùm mày.",
-           "mark": "bat_duoc_duc"
+           "mark": "bat_duoc_duc",
+           "feel": "MET_MOI"
           },
           {
            "choices": [
@@ -67,7 +70,8 @@
              "lines": [
               {
                "who": "Đức",
-               "text": "Đủ để mày còn ngủ được."
+               "text": "Đủ để mày còn ngủ được.",
+               "feel": "MET_MOI"
               }
              ]
             }
@@ -85,7 +89,8 @@
           {
            "who": "Đức",
            "text": "Ngủ đi. Ngủ như hồi đó đi.",
-           "mark": "biet_co_nguoi"
+           "mark": "biet_co_nguoi",
+           "feel": "SUY_TU"
           }
          ]
         }

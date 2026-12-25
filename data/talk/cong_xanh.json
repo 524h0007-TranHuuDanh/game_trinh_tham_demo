@@ -7,17 +7,20 @@
  "lines": [
   {
    "who": "Cô Hạnh",
-   "text": "Trời đất, đi đâu sớm dữ? Tới rồi đó hả con? Vô ăn sáng."
+   "text": "Trời đất, đi đâu sớm dữ? Tới rồi đó hả con? Vô ăn sáng.",
+   "feel": "CHUNG_HUNG"
   },
   {
    "not": "gat_an",
    "who": "Cô Hạnh",
-   "text": "Ba đứa đánh lộn hả? Lớn hết rồi mà còn. Đứng đó, bác lấy dầu."
+   "text": "Ba đứa đánh lộn hả? Lớn hết rồi mà còn. Đứng đó, bác lấy dầu.",
+   "feel": "DIU_DANG"
   },
   {
    "need": "gat_an",
    "who": "Cô Hạnh",
-   "text": "Đi có một mình hả con? Hai đứa kia đâu? Thôi đứng đó, bác lấy dầu."
+   "text": "Đi có một mình hả con? Hai đứa kia đâu? Thôi đứng đó, bác lấy dầu.",
+   "feel": "DIU_DANG"
   },
   {
    "not": "gat_an",
@@ -54,7 +57,8 @@
       },
       {
        "who": "Đức",
-       "text": "…Dạ. Con biết."
+       "text": "…Dạ. Con biết.",
+       "feel": "NGAP_NGUNG"
       },
       {
        "who": "",
@@ -88,7 +92,8 @@
       },
       {
        "who": "Khải",
-       "text": "Bác ơi. Linh không có tự đi."
+       "text": "Bác ơi. Linh không có tự đi.",
+       "feel": "SUY_TU"
       }
      ]
     }
@@ -117,12 +122,14 @@
   {
    "not": "do_duc",
    "who": "Cô Hạnh",
-   "text": "Con ra ngoài đó nói với nó đi. Nói với bác thì bác nghe rồi."
+   "text": "Con ra ngoài đó nói với nó đi. Nói với bác thì bác nghe rồi.",
+   "feel": "BINH_THUONG"
   },
   {
    "not": "do_duc",
    "who": "Cô Hạnh",
-   "text": "Nói xong thì đi tới chỗ phải tới."
+   "text": "Nói xong thì đi tới chỗ phải tới.",
+   "feel": "SUY_TU"
   },
   {
    "not": "do_duc",

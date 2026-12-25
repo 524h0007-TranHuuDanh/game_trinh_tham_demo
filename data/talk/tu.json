@@ -4,20 +4,24 @@
   {
    "need": "buoc_hau_dang",
    "who": "Bà Tư",
-   "text": "Thằng Hậu dọn xe đi rồi. Người ta kéo tới chỉ mặt. Mày làm chi vậy con?"
+   "text": "Thằng Hậu dọn xe đi rồi. Người ta kéo tới chỉ mặt. Mày làm chi vậy con?",
+   "feel": "KHO_HIEU"
   },
   {
    "need": "buoc_quan_dang",
    "who": "Bà Tư",
-   "text": "Ông thầy gì đó kêu phường hỏi nhà mày ở đâu."
+   "text": "Ông thầy gì đó kêu phường hỏi nhà mày ở đâu.",
+   "feel": "SUY_TU"
   },
   {
    "who": "Bà Tư",
-   "text": "Cái thằng ốm tong teo! Ngồi đó, hai trứng, khỏi cãi."
+   "text": "Cái thằng ốm tong teo! Ngồi đó, hai trứng, khỏi cãi.",
+   "feel": "SUY_TU"
   },
   {
    "who": "Bà Tư",
-   "text": "Hồi ba mày mất, mày ngủ bộ ván nhà tao hai đêm. Nằm quay mặt vô vách, ai kêu gì cũng ừ."
+   "text": "Hồi ba mày mất, mày ngủ bộ ván nhà tao hai đêm. Nằm quay mặt vô vách, ai kêu gì cũng ừ.",
+   "feel": "DIU_DANG"
   },
   {
    "choices": [
@@ -35,7 +39,8 @@
      "lines": [
       {
        "who": "Bà Tư",
-       "text": "Ờ. Con nít mà."
+       "text": "Ờ. Con nít mà.",
+       "feel": "SUY_TU"
       }
      ]
     }
@@ -43,11 +48,13 @@
   },
   {
    "who": "Bà Tư",
-   "text": "Cái giàn trầu ba mày cột cho tao nè, mười mấy năm gió không tuột. Nút ổng cột, thợ cả đội không ai gỡ nổi. Ổng chỉ có mình mày."
+   "text": "Cái giàn trầu ba mày cột cho tao nè, mười mấy năm gió không tuột. Nút ổng cột, thợ cả đội không ai gỡ nổi. Ổng chỉ có mình mày.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "Bà Tư",
-   "text": "Bà Hạnh về lại đầu đường rồi đó, cái cổng sơn xanh."
+   "text": "Bà Hạnh về lại đầu đường rồi đó, cái cổng sơn xanh.",
+   "feel": "DIU_DANG"
   }
  ]
 }

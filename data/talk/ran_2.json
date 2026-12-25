@@ -7,7 +7,8 @@
   },
   {
    "who": "An",
-   "text": "Hồi hôm ngủ được mấy tiếng?"
+   "text": "Hồi hôm ngủ được mấy tiếng?",
+   "feel": "NGHI_NGO"
   },
   {
    "choices": [
@@ -16,11 +17,13 @@
      "lines": [
       {
        "who": "An",
-       "text": "Mắt mày nói khác."
+       "text": "Mắt mày nói khác.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "An",
-       "text": "Mà thôi. Đi bộ nghe. Xe tao bán rồi."
+       "text": "Mà thôi. Đi bộ nghe. Xe tao bán rồi.",
+       "feel": "SUY_TU"
       }
      ]
     },
@@ -29,11 +32,13 @@
      "lines": [
       {
        "who": "An",
-       "text": "Ờ. Câu đó mày nói từ hôm kia."
+       "text": "Ờ. Câu đó mày nói từ hôm kia.",
+       "feel": "NGHIEM_NGHI"
       },
       {
        "who": "An",
-       "text": "Đi bộ nghe. Xe tao bán rồi."
+       "text": "Đi bộ nghe. Xe tao bán rồi.",
+       "feel": "BINH_THUONG"
       }
      ]
     },
@@ -46,7 +51,8 @@
       },
       {
        "who": "An",
-       "text": "Xe tao bán rồi."
+       "text": "Xe tao bán rồi.",
+       "feel": "BINH_THUONG"
       }
      ],
      "instead": "Rảnh không, chở tao đi một vòng."
@@ -56,21 +62,25 @@
    "silence": [
     {
      "who": "An",
-     "text": "Khỏi nói. Mặt mày xám như tro."
+     "text": "Khỏi nói. Mặt mày xám như tro.",
+     "feel": "BINH_THUONG"
     },
     {
      "who": "An",
-     "text": "Xe tao bán rồi, nên từ giờ đi bộ nghe."
+     "text": "Xe tao bán rồi, nên từ giờ đi bộ nghe.",
+     "feel": "SUY_TU"
     }
    ]
   },
   {
    "who": "An",
-   "text": "Có gì đâu. Tháng này không ai sửa xe, tại tiệm đóng suốt."
+   "text": "Có gì đâu. Tháng này không ai sửa xe, tại tiệm đóng suốt.",
+   "feel": "NGHIEM_NGHI"
   },
   {
    "who": "An",
-   "text": "Mai giỗ ông ngoại tao. Má tao đếm chén có phần mày."
+   "text": "Mai giỗ ông ngoại tao. Má tao đếm chén có phần mày.",
+   "feel": "CHUNG_LONG"
   },
   {
    "choices": [
@@ -79,7 +89,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Nhớ nghen."
+       "text": "Nhớ nghen.",
+       "feel": "HOAI_NIEM"
       }
      ]
     },
@@ -96,11 +107,13 @@
   },
   {
    "who": "An",
-   "text": "Thằng Đức hỏi thăm mày hoài. Nó không hỏi mày khỏe không."
+   "text": "Thằng Đức hỏi thăm mày hoài. Nó không hỏi mày khỏe không.",
+   "feel": "SUY_TU"
   },
   {
    "who": "An",
-   "text": "Nó hỏi mày ăn uống gì chưa."
+   "text": "Nó hỏi mày ăn uống gì chưa.",
+   "feel": "BINH_THUONG"
   }
  ]
 }

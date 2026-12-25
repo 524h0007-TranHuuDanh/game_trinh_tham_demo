@@ -7,7 +7,8 @@
   },
   {
    "who": "An",
-   "text": "Thám tử tới. Ăn đã, hung thủ nó chạy đâu mà lo."
+   "text": "Thám tử tới. Ăn đã, hung thủ nó chạy đâu mà lo.",
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -20,11 +21,13 @@
      "lines": [
       {
        "who": "An",
-       "text": "Của bả. Bả dặn đưa mày hai trứng."
+       "text": "Của bả. Bả dặn đưa mày hai trứng.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "An",
-       "text": "Tao ăn mất một."
+       "text": "Tao ăn mất một.",
+       "feel": "SUY_TU"
       }
      ]
     },
@@ -33,11 +36,13 @@
      "lines": [
       {
        "who": "An",
-       "text": "No cái đầu mày."
+       "text": "No cái đầu mày.",
+       "feel": "SUY_TU"
       },
       {
        "who": "Đức",
-       "text": "Nó nói no là chưa ăn từ hôm qua."
+       "text": "Nó nói no là chưa ăn từ hôm qua.",
+       "feel": "BINH_THUONG"
       }
      ]
     }
@@ -45,15 +50,18 @@
   },
   {
    "who": "An",
-   "text": "Chiều nay tao đóng tiệm đi với mày. Xe hư bữa khác sửa."
+   "text": "Chiều nay tao đóng tiệm đi với mày. Xe hư bữa khác sửa.",
+   "feel": "SUY_TU"
   },
   {
    "who": "Đức",
-   "text": "Đóng tiệm vì ba cái chuyện này?"
+   "text": "Đóng tiệm vì ba cái chuyện này?",
+   "feel": "SUY_TU"
   },
   {
    "who": "An",
-   "text": "Vì nó. Lớp Bốn nó đứng dậy năm lần vì mày, nhớ không?"
+   "text": "Vì nó. Lớp Bốn nó đứng dậy năm lần vì mày, nhớ không?",
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -61,7 +69,8 @@
   },
   {
    "who": "An",
-   "text": "Đụng một đứa là đụng ba đứa. Luật cũ."
+   "text": "Đụng một đứa là đụng ba đứa. Luật cũ.",
+   "feel": "SUY_TU"
   },
   {
    "choices": [

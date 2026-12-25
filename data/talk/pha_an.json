@@ -9,12 +9,14 @@
   {
    "not": "lat_khung",
    "who": "An",
-   "text": "Khớp hết rồi. Ổng nói ổng đi giỗ, mà hình chụp mười giờ mấy sáng. Xe hai tiếng là về tới."
+   "text": "Khớp hết rồi. Ổng nói ổng đi giỗ, mà hình chụp mười giờ mấy sáng. Xe hai tiếng là về tới.",
+   "feel": "THAN_THO"
   },
   {
    "not": "lat_khung",
    "who": "Đức",
-   "text": "Đúng. Tao cũng nghĩ là nó. Đem lên phường đi."
+   "text": "Đúng. Tao cũng nghĩ là nó. Đem lên phường đi.",
+   "feel": "MET_MOI"
   },
   {
    "choices": [
@@ -55,11 +57,13 @@
       },
       {
        "who": "Đức",
-       "text": "Coi gì nữa?"
+       "text": "Coi gì nữa?",
+       "feel": "SUY_TU"
       },
       {
        "who": "An",
-       "text": "Nó nói coi lại thì để nó coi."
+       "text": "Nó nói coi lại thì để nó coi.",
+       "feel": "BINH_THUONG"
       }
      ]
     }
@@ -78,7 +82,8 @@
   {
    "not": "lat_khung",
    "who": "An",
-   "text": "Xong rồi đó mày. Từ mai ngủ đi."
+   "text": "Xong rồi đó mày. Từ mai ngủ đi.",
+   "feel": "NGHIEM_NGHI"
   },
   {
    "not": "lat_khung",
@@ -94,7 +99,8 @@
   {
    "not": "lat_khung",
    "who": "Minh",
-   "text": "Tao không định đưa. Đưa thì tụi bây biết tối đó tao ở tuốt dưới quê, bỏ cổ một mình."
+   "text": "Tao không định đưa. Đưa thì tụi bây biết tối đó tao ở tuốt dưới quê, bỏ cổ một mình.",
+   "feel": "SUY_TU"
   },
   {
    "not": "lat_khung",
@@ -110,7 +116,8 @@
       {
        "who": "Minh",
        "text": "Xin lỗi xong thì kiếm cho ra.",
-       "mark": "xin_loi_minh"
+       "mark": "xin_loi_minh",
+       "feel": "BUON"
       }
      ]
     },
@@ -146,7 +153,8 @@
   {
    "need": "lat_khung",
    "who": "An",
-   "text": "Khớp hết rồi, là thằng Minh. Hình chụp buổi sáng, chiều nó thừa sức về."
+   "text": "Khớp hết rồi, là thằng Minh. Hình chụp buổi sáng, chiều nó thừa sức về.",
+   "feel": "BINH_THUONG"
   },
   {
    "need": "lat_khung",
@@ -156,12 +164,14 @@
   {
    "need": "lat_khung",
    "who": "An",
-   "text": "Mày có cái này hồi nào?"
+   "text": "Mày có cái này hồi nào?",
+   "feel": "NGHI_NGO"
   },
   {
    "need": "lat_khung",
    "who": "Khải",
-   "text": "Từ bữa ở tiệm nó."
+   "text": "Từ bữa ở tiệm nó.",
+   "feel": "BINH_THUONG"
   },
   {
    "need": "lat_khung",
@@ -171,7 +181,8 @@
   {
    "need": "lat_khung",
    "who": "An",
-   "text": "Được. Mày nhìn kỹ hơn tao. Vậy ai nhắn tin dọa nó?"
+   "text": "Được. Mày nhìn kỹ hơn tao. Vậy ai nhắn tin dọa nó?",
+   "feel": "NGHI_NGO"
   }
  ]
 }

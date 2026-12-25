@@ -9,12 +9,14 @@
   {
    "who": "Minh",
    "text": "Tao treo tấm hình đó để khỏi phải nghe câu này.",
-   "need": "buoc_minh_rieng"
+   "need": "buoc_minh_rieng",
+   "feel": "SUY_TU"
   },
   {
    "who": "Minh",
    "text": "Đi về đi.",
-   "need": "buoc_minh_rieng"
+   "need": "buoc_minh_rieng",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "",
@@ -29,7 +31,8 @@
   {
    "who": "Minh",
    "text": "…Ừ. Nói cho lớn vô. Cả phường nghe luôn đi.",
-   "need": "buoc_minh_truocmat"
+   "need": "buoc_minh_truocmat",
+   "feel": "NGAP_NGUNG"
   },
   {
    "who": "",

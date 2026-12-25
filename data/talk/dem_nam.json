@@ -12,15 +12,18 @@
      "lines": [
       {
        "who": "Đức",
-       "text": "Chưa ngủ hả."
+       "text": "Chưa ngủ hả.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "Đức",
-       "text": "Tao coi mày hát. Bảy năm rồi mới thấy mày hát."
+       "text": "Tao coi mày hát. Bảy năm rồi mới thấy mày hát.",
+       "feel": "THAN_THO"
       },
       {
        "who": "Đức",
-       "text": "Vậy là được rồi Khải. Đừng đào nữa. Mai tao xin sếp thêm ba ngày, mình đi biển."
+       "text": "Vậy là được rồi Khải. Đừng đào nữa. Mai tao xin sếp thêm ba ngày, mình đi biển.",
+       "feel": "LO_LANG"
       },
       {
        "choices": [
@@ -29,7 +32,8 @@
          "lines": [
           {
            "who": "Đức",
-           "text": "Xong vụ."
+           "text": "Xong vụ.",
+           "feel": "BINH_THUONG"
           },
           {
            "who": "",
@@ -37,7 +41,8 @@
           },
           {
            "who": "Đức",
-           "text": "Ừ."
+           "text": "Ừ.",
+           "feel": "SUY_TU"
           }
          ]
         },
@@ -50,7 +55,8 @@
           },
           {
            "who": "Đức",
-           "text": "Sợ mày ốm thêm."
+           "text": "Sợ mày ốm thêm.",
+           "feel": "LO_LANG"
           }
          ]
         },
@@ -64,7 +70,8 @@
           {
            "who": "Đức",
            "text": "Hồi đó mày đứng dậy năm lần. Tao đếm đủ. Cái gì tao cũng đếm.",
-           "mark": "quy_duc"
+           "mark": "quy_duc",
+           "feel": "HOAI_NIEM"
           }
          ]
         }
@@ -114,11 +121,13 @@
           },
           {
            "who": "An",
-           "text": "Ngủ đi."
+           "text": "Ngủ đi.",
+           "feel": "SUY_TU"
           },
           {
            "who": "An",
-           "text": "…Tao nói ngủ đi."
+           "text": "…Tao nói ngủ đi.",
+           "feel": "NGAP_NGUNG"
           }
          ]
         }
@@ -131,7 +140,8 @@
      "lines": [
       {
        "who": "Khải lẩm bẩm",
-       "text": "“Tới rồi.”"
+       "text": "“Tới rồi.”",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "",

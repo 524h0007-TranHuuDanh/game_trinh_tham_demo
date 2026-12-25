@@ -7,15 +7,18 @@
   },
   {
    "who": "Bà Tư",
-   "text": "Thằng ốm tong teo tới rồi! Ngồi đây, phần con nè."
+   "text": "Thằng ốm tong teo tới rồi! Ngồi đây, phần con nè.",
+   "feel": "SUY_TU"
   },
   {
    "who": "Một ông cậu",
-   "text": "Đứa này con ai?"
+   "text": "Đứa này con ai?",
+   "feel": "NGHI_NGO"
   },
   {
    "who": "Bà Tư",
-   "text": "Con tui luôn chớ ai."
+   "text": "Con tui luôn chớ ai.",
+   "feel": "SUY_TU"
   },
   {
    "choices": [
@@ -37,7 +40,8 @@
      "text": "Dì Tư, hồi đó Linh có nói gì với dì không?",
      "cam": {
       "hit": 0.1
-     }
+     },
+     "feel": "KHO_HIEU"
     }
    ]
   },
@@ -51,7 +55,8 @@
   },
   {
    "who": "Bà Tư",
-   "text": "Bữa nay giỗ ngoại, con. Ăn đi đã."
+   "text": "Bữa nay giỗ ngoại, con. Ăn đi đã.",
+   "feel": "THAN_THO"
   },
   {
    "who": "",
@@ -67,7 +72,8 @@
   },
   {
    "who": "An",
-   "text": "Má tao đậy đó. Tao thì tao đổ rồi."
+   "text": "Má tao đậy đó. Tao thì tao đổ rồi.",
+   "feel": "BINH_THUONG"
   }
  ]
 }

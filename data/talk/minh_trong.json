@@ -4,12 +4,14 @@
   {
    "need": "buoc_minh",
    "who": "Minh",
-   "text": "Mày tới nữa hả. Bữa trước mày nói tao làm, tao nhớ nguyên văn."
+   "text": "Mày tới nữa hả. Bữa trước mày nói tao làm, tao nhớ nguyên văn.",
+   "feel": "LO_LANG"
   },
   {
    "need": "buoc_minh_dang",
    "who": "Minh",
-   "text": "Người ta chọi đá bể cái tủ kính. Hỏi lẹ rồi đi."
+   "text": "Người ta chọi đá bể cái tủ kính. Hỏi lẹ rồi đi.",
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -23,7 +25,8 @@
      "lines": [
       {
        "who": "Minh",
-       "text": "Rồi tụi bây nghĩ là tao? Tao còn không biết phòng cổ ở đâu."
+       "text": "Rồi tụi bây nghĩ là tao? Tao còn không biết phòng cổ ở đâu.",
+       "feel": "DIU_DANG"
       }
      ]
     },
@@ -32,7 +35,8 @@
      "lines": [
       {
        "who": "Minh",
-       "text": "Cho mượn cái áo mưa. Rồi quen mấy tháng. Rồi tao mệt."
+       "text": "Cho mượn cái áo mưa. Rồi quen mấy tháng. Rồi tao mệt.",
+       "feel": "SUY_TU"
       }
      ]
     }
@@ -56,17 +60,20 @@
       "guard": [
        {
         "who": "Minh",
-        "text": "Người ta tìm tao làm gì thì kệ tao."
+        "text": "Người ta tìm tao làm gì thì kệ tao.",
+        "feel": "BINH_THUONG"
        }
       ],
       "lines": [
        {
         "who": "Minh",
-        "text": "Có một thằng mời tao cà phê, hỏi thăm cổ. Đội nón, đeo khẩu trang, ngồi quay lưng ra đèn."
+        "text": "Có một thằng mời tao cà phê, hỏi thăm cổ. Đội nón, đeo khẩu trang, ngồi quay lưng ra đèn.",
+        "feel": "DIU_DANG"
        },
        {
         "who": "Minh",
-        "text": "Về tới nhà tao mới thấy lạ. Tao kể hết trơn rồi, mà nó chưa nói nó là ai."
+        "text": "Về tới nhà tao mới thấy lạ. Tao kể hết trơn rồi, mà nó chưa nói nó là ai.",
+        "feel": "DIU_DANG"
        }
       ]
      },
@@ -84,11 +91,13 @@
       "lines": [
        {
         "who": "Minh",
-        "text": "Không có câu nào chửi. Toàn hỏi thăm."
+        "text": "Không có câu nào chửi. Toàn hỏi thăm.",
+        "feel": "DIU_DANG"
        },
        {
         "who": "Minh",
-        "text": "Mày thử được hỏi thăm lúc hai giờ sáng coi. Hỏi đúng cái áo mày đang mặc."
+        "text": "Mày thử được hỏi thăm lúc hai giờ sáng coi. Hỏi đúng cái áo mày đang mặc.",
+        "feel": "DIU_DANG"
        }
       ]
      },
@@ -104,11 +113,13 @@
       "lines": [
        {
         "who": "Minh",
-        "text": "Cổ kêu tao đi đi, đi lẹ lên. Tao tưởng cổ hết thương."
+        "text": "Cổ kêu tao đi đi, đi lẹ lên. Tao tưởng cổ hết thương.",
+        "feel": "SUY_TU"
        },
        {
         "who": "Minh",
-        "text": "Bán được chừng trăm cái quạt tao mới nghĩ ra. Hay là cổ lo."
+        "text": "Bán được chừng trăm cái quạt tao mới nghĩ ra. Hay là cổ lo.",
+        "feel": "DIU_DANG"
        }
       ]
      },
@@ -125,7 +136,8 @@
       "lines": [
        {
         "who": "Minh",
-        "text": "Tao treo trên tường kìa, tự coi. Treo từ hồi bị hỏi lần đầu, để khỏi phải nói."
+        "text": "Tao treo trên tường kìa, tự coi. Treo từ hồi bị hỏi lần đầu, để khỏi phải nói.",
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -139,11 +151,13 @@
       "lines": [
        {
         "who": "Minh",
-        "text": "Trời mưa, cổ đứng dưới mái hiên mà không chịu gọi ai. Tao đưa cái áo mưa hàng tặng."
+        "text": "Trời mưa, cổ đứng dưới mái hiên mà không chịu gọi ai. Tao đưa cái áo mưa hàng tặng.",
+        "feel": "KHO_HIEU"
        },
        {
         "who": "Minh",
-        "text": "Cổ nhìn ra đường trước rồi mới dám cầm."
+        "text": "Cổ nhìn ra đường trước rồi mới dám cầm.",
+        "feel": "DIU_DANG"
        }
       ]
      },
@@ -157,7 +171,8 @@
       "lines": [
        {
         "who": "Minh",
-        "text": "Đi với tao mà cổ toàn chọn cái bàn quay mặt ra cửa."
+        "text": "Đi với tao mà cổ toàn chọn cái bàn quay mặt ra cửa.",
+        "feel": "DIU_DANG"
        }
       ]
      }
@@ -170,15 +185,18 @@
       "lines": [
        {
         "who": "Minh",
-        "text": "Mua thiệt hả?"
+        "text": "Mua thiệt hả?",
+        "feel": "CHUNG_HUNG"
        },
        {
         "who": "Minh",
-        "text": "Loại này nấc số hai hay kêu lạch cạch đó. Nói trước."
+        "text": "Loại này nấc số hai hay kêu lạch cạch đó. Nói trước.",
+        "feel": "DIU_DANG"
        },
        {
         "who": "Khải",
-        "text": "Vậy cũng được."
+        "text": "Vậy cũng được.",
+        "feel": "NGHIEM_NGHI"
        }
       ]
      },
@@ -189,11 +207,13 @@
       "lines": [
        {
         "who": "Minh",
-        "text": "Mày xin lỗi chuyện gì?"
+        "text": "Mày xin lỗi chuyện gì?",
+        "feel": "THAN_THO"
        },
        {
         "who": "Khải",
-        "text": "Phá buổi bán của anh."
+        "text": "Phá buổi bán của anh.",
+        "feel": "BINH_THUONG"
        }
       ]
      }
@@ -202,7 +222,8 @@
      [
       {
        "who": "Minh",
-       "text": "Hỏi vậy ai mà trả lời."
+       "text": "Hỏi vậy ai mà trả lời.",
+       "feel": "BINH_THUONG"
       }
      ],
      [
@@ -215,13 +236,15 @@
     "guard": [
      {
       "who": "Minh",
-      "text": "Bỏ đi."
+      "text": "Bỏ đi.",
+      "feel": "SUY_TU"
      }
     ],
     "again": [
      {
       "who": "Minh",
-      "text": "Hỏi rồi. Tao đâu có đổi lời."
+      "text": "Hỏi rồi. Tao đâu có đổi lời.",
+      "feel": "DIU_DANG"
      }
     ],
     "restless": [
@@ -233,7 +256,8 @@
     "tired": [
      {
       "who": "Minh",
-      "text": "Đủ rồi. Tao còn phải ngủ."
+      "text": "Đủ rồi. Tao còn phải ngủ.",
+      "feel": "SUY_TU"
      }
     ]
    }
@@ -244,7 +268,8 @@
   },
   {
    "who": "Minh",
-   "text": "Tự coi đi. Tao đọc tới thuộc rồi."
+   "text": "Tự coi đi. Tao đọc tới thuộc rồi.",
+   "feel": "BINH_THUONG"
   }
  ]
 }

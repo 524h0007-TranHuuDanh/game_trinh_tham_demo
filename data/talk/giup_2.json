@@ -7,7 +7,8 @@
   },
   {
    "who": "An",
-   "text": "Lên. Ba đứa một xe, công an thổi thì thằng Đức khóc."
+   "text": "Lên. Ba đứa một xe, công an thổi thì thằng Đức khóc.",
+   "feel": "BUON"
   },
   {
    "who": "",
@@ -15,11 +16,13 @@
   },
   {
    "who": "Đức",
-   "text": "Con nhỏ đó về quê thì phải bán gì để sống. Bán gì thì cũng phải đăng lên mạng."
+   "text": "Con nhỏ đó về quê thì phải bán gì để sống. Bán gì thì cũng phải đăng lên mạng.",
+   "feel": "MET_MOI"
   },
   {
    "who": "An",
-   "text": "Má. Thằng này có ích thiệt."
+   "text": "Má. Thằng này có ích thiệt.",
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -42,7 +45,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Mày nói “một chỗ thôi” ba lần rồi đó."
+       "text": "Mày nói “một chỗ thôi” ba lần rồi đó.",
+       "feel": "BINH_THUONG"
       }
      ],
      "instead": "Còn một chỗ nữa. Một chỗ thôi."
@@ -52,7 +56,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Đói từ hồi trưa. Tao đợi mày hỏi."
+       "text": "Đói từ hồi trưa. Tao đợi mày hỏi.",
+       "feel": "NGHIEM_NGHI"
       },
       {
        "who": "",
@@ -65,21 +70,25 @@
    "silence": [
     {
      "who": "An",
-     "text": "Im là đồng ý chạy tiếp hả? Ờ. Chạy."
+     "text": "Im là đồng ý chạy tiếp hả? Ờ. Chạy.",
+     "feel": "SUY_TU"
     }
    ]
   },
   {
    "who": "Đức",
-   "text": "Sếp tao hỏi sao tuần này trễ ba bài."
+   "text": "Sếp tao hỏi sao tuần này trễ ba bài.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "An",
-   "text": "Rồi mày nói sao?"
+   "text": "Rồi mày nói sao?",
+   "feel": "KHO_HIEU"
   },
   {
    "who": "Đức",
-   "text": "Tao nói nhà có người bệnh."
+   "text": "Tao nói nhà có người bệnh.",
+   "feel": "MET_MOI"
   },
   {
    "who": "",

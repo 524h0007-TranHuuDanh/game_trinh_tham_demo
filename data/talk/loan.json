@@ -3,23 +3,27 @@
  "doubts": [
   {
    "who": "Cô Loan",
-   "text": "Khoan cái gì. Tui nói có sổ sách."
+   "text": "Khoan cái gì. Tui nói có sổ sách.",
+   "feel": "SUY_TU"
   },
   {
    "who": "Cô Loan",
-   "text": "Cậu để tui nói cho hết câu."
+   "text": "Cậu để tui nói cho hết câu.",
+   "feel": "BINH_THUONG"
   }
  ],
  "lines": [
   {
    "need": "buoc_loan",
    "who": "Cô Loan",
-   "text": "Cậu nói tui làm hại con nhỏ. Tui nuôi nó ba tháng cơm đó."
+   "text": "Cậu nói tui làm hại con nhỏ. Tui nuôi nó ba tháng cơm đó.",
+   "feel": "BINH_THUONG"
   },
   {
    "need": "buoc_loan_dang",
    "who": "Cô Loan",
-   "text": "Quán tui từ bữa đó vắng hoe. Đứng đó mà hỏi."
+   "text": "Quán tui từ bữa đó vắng hoe. Đứng đó mà hỏi.",
+   "feel": "BINH_THUONG"
   },
   {
    "need": "ngoi_ban_bay",
@@ -28,23 +32,28 @@
   },
   {
    "who": "Cô Loan",
-   "text": "Con Linh hả. Tui cho nó nghỉ. Đừng nhìn tui kiểu đó."
+   "text": "Con Linh hả. Tui cho nó nghỉ. Đừng nhìn tui kiểu đó.",
+   "feel": "LO_LANG"
   },
   {
    "who": "An",
-   "text": "Mắc gì cô cho nó nghỉ?"
+   "text": "Mắc gì cô cho nó nghỉ?",
+   "feel": "KHO_HIEU"
   },
   {
    "who": "Cô Loan",
-   "text": "Vì tui phải giữ cái quán. Đêm nào cũng có điện thoại. Con trai, trẻ, lễ phép lắm. Lễ phép mà tui nổi da gà."
+   "text": "Vì tui phải giữ cái quán. Đêm nào cũng có điện thoại. Con trai, trẻ, lễ phép lắm. Lễ phép mà tui nổi da gà.",
+   "feel": "SUY_TU"
   },
   {
    "who": "Cô Loan",
-   "text": "Bữa cuối nó trả đồng phục giặt sạch, hỏi tui có cần người rửa ly ban đêm không. Rửa ở trong, không ai thấy mặt."
+   "text": "Bữa cuối nó trả đồng phục giặt sạch, hỏi tui có cần người rửa ly ban đêm không. Rửa ở trong, không ai thấy mặt.",
+   "feel": "SUY_TU"
   },
   {
    "who": "Cô Loan",
-   "text": "Tui nói không cần. Tui có cần."
+   "text": "Tui nói không cần. Tui có cần.",
+   "feel": "DIU_DANG"
   },
   {
    "ask": {
@@ -67,11 +76,13 @@
       "lines": [
        {
         "who": "Cô Loan",
-        "text": "Tui nhớ ly chớ không nhớ mặt. Sữa gấp đôi người ta."
+        "text": "Tui nhớ ly chớ không nhớ mặt. Sữa gấp đôi người ta.",
+        "feel": "SUY_TU"
        },
        {
         "who": "Cô Loan",
-        "text": "Trả tiền tờ nào cũng vuốt thẳng, xếp cùng một chiều."
+        "text": "Trả tiền tờ nào cũng vuốt thẳng, xếp cùng một chiều.",
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -89,11 +100,13 @@
       "lines": [
        {
         "who": "Cô Loan",
-        "text": "Hỏi con Linh về chưa. Tui nói về rồi. Nó cám ơn tui."
+        "text": "Hỏi con Linh về chưa. Tui nói về rồi. Nó cám ơn tui.",
+        "feel": "SUY_TU"
        },
        {
         "who": "Cô Loan",
-        "text": "Bữa nào con Linh ra trễ mười phút, đúng mười phút sau là chuông reo."
+        "text": "Bữa nào con Linh ra trễ mười phút, đúng mười phút sau là chuông reo.",
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -108,7 +121,8 @@
       "lines": [
        {
         "who": "Cô Loan",
-        "text": "Bàn nào nó cũng lau, trừ bàn bảy. Bàn bảy nó nhờ con Thảo."
+        "text": "Bàn nào nó cũng lau, trừ bàn bảy. Bàn bảy nó nhờ con Thảo.",
+        "feel": "DIU_DANG"
        }
       ]
      },
@@ -130,18 +144,22 @@
          "lines": [
           {
            "who": "Khải",
-           "text": "Sao người bị đuổi lại cám ơn?"
+           "text": "Sao người bị đuổi lại cám ơn?",
+           "feel": "LO_LANG"
           },
           {
            "who": "Cô Loan",
-           "text": "Chắc nó mừng."
+           "text": "Chắc nó mừng.",
+           "feel": "DIU_DANG"
           },
           {
            "who": "Cô Loan",
-           "text": "Nghỉ thì khỏi phải tới đúng giờ, đúng chỗ nữa. Lúc đó tui đâu có nghĩ ra."
+           "text": "Nghỉ thì khỏi phải tới đúng giờ, đúng chỗ nữa. Lúc đó tui đâu có nghĩ ra.",
+           "feel": "DIU_DANG"
           }
          ]
-        }
+        },
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -156,15 +174,18 @@
       "lines": [
        {
         "who": "Cô Loan",
-        "text": "Thằng Hậu hiền. Tan ca hay ngó theo con Linh tới hết con dốc."
+        "text": "Thằng Hậu hiền. Tan ca hay ngó theo con Linh tới hết con dốc.",
+        "feel": "DIU_DANG"
        },
        {
         "who": "An",
-        "text": "Ngó thôi hả cô?"
+        "text": "Ngó thôi hả cô?",
+        "feel": "NGHI_NGO"
        },
        {
         "who": "Cô Loan",
-        "text": "Tui đứng trong quầy, tui thấy tới đâu nói tới đó."
+        "text": "Tui đứng trong quầy, tui thấy tới đâu nói tới đó.",
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -179,11 +200,13 @@
       "lines": [
        {
         "who": "Cô Loan",
-        "text": "Hồi đó treo tấm hình chụp cả quán. Con Linh xin gỡ. Tui hỏi sao, nó nói hình xấu."
+        "text": "Hồi đó treo tấm hình chụp cả quán. Con Linh xin gỡ. Tui hỏi sao, nó nói hình xấu.",
+        "feel": "HOAI_NIEM"
        },
        {
         "who": "Cô Loan",
-        "text": "Con nhỏ đó chụp có xấu bao giờ."
+        "text": "Con nhỏ đó chụp có xấu bao giờ.",
+        "feel": "SUY_TU"
        }
       ]
      }
@@ -200,11 +223,13 @@
        },
        {
         "who": "Cô Loan",
-        "text": "Úp khéo ha. Làm quán rồi hả?"
+        "text": "Úp khéo ha. Làm quán rồi hả?",
+        "feel": "KHO_HIEU"
        },
        {
         "who": "Khải",
-        "text": "Dạ chưa."
+        "text": "Dạ chưa.",
+        "feel": "DIU_DANG"
        }
       ]
      },
@@ -214,7 +239,8 @@
       "lines": [
        {
         "who": "Cô Loan",
-        "text": "Ngồi im dữ ha."
+        "text": "Ngồi im dữ ha.",
+        "feel": "DIU_DANG"
        }
       ]
      }
@@ -223,26 +249,30 @@
      [
       {
        "who": "Cô Loan",
-       "text": "Nói lớn lên. Tui lãng tai bên này."
+       "text": "Nói lớn lên. Tui lãng tai bên này.",
+       "feel": "BINH_THUONG"
       }
      ],
      [
       {
        "who": "Cô Loan",
-       "text": "Cái đó tui không có ghi."
+       "text": "Cái đó tui không có ghi.",
+       "feel": "BINH_THUONG"
       }
      ]
     ],
     "guard": [
      {
       "who": "Cô Loan",
-      "text": "Chuyện của khách, tui không nói."
+      "text": "Chuyện của khách, tui không nói.",
+      "feel": "DIU_DANG"
      }
     ],
     "again": [
      {
       "who": "Cô Loan",
-      "text": "Nói rồi. Tui già chớ tui không lẫn."
+      "text": "Nói rồi. Tui già chớ tui không lẫn.",
+      "feel": "DIU_DANG"
      }
     ],
     "restless": [
@@ -254,7 +284,8 @@
     "tired": [
      {
       "who": "Cô Loan",
-      "text": "Thôi, tui còn bán."
+      "text": "Thôi, tui còn bán.",
+      "feel": "DIU_DANG"
      }
     ]
    }
@@ -269,15 +300,18 @@
   },
   {
    "who": "Cô Loan",
-   "text": "Hồi đó có một cậu hay ngồi đúng chỗ đó, uống đúng món đó. Gầy. Đội nón. Ngồi từ lúc lên đèn, không kêu thêm gì."
+   "text": "Hồi đó có một cậu hay ngồi đúng chỗ đó, uống đúng món đó. Gầy. Đội nón. Ngồi từ lúc lên đèn, không kêu thêm gì.",
+   "feel": "HOAI_NIEM"
   },
   {
    "who": "An",
-   "text": "Gầy. Thấy chưa, gầy!"
+   "text": "Gầy. Thấy chưa, gầy!",
+   "feel": "NGAC_NHIEN"
   },
   {
    "who": "Cô Loan",
-   "text": "Pha chế hồi đó là thằng Hậu. Giờ nó bán xe cà phê ngay dưới kia."
+   "text": "Pha chế hồi đó là thằng Hậu. Giờ nó bán xe cà phê ngay dưới kia.",
+   "feel": "SUY_TU"
   }
  ]
 }

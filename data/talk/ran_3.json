@@ -15,15 +15,18 @@
    "cam": {
     "tilt": 3,
     "hit": 0.1
-   }
+   },
+   "feel": "SUY_TU"
   },
   {
    "who": "An",
-   "text": "Công ty cho thằng Đức nghỉ. Hồi sáng."
+   "text": "Công ty cho thằng Đức nghỉ. Hồi sáng.",
+   "feel": "NGHIEM_NGHI"
   },
   {
    "who": "Đức",
-   "text": "Có người gọi lên chỗ tao làm lúc mười một giờ đêm, hỏi hồi đại học tao viết cái gì. Gọi bốn đêm. Lễ phép lắm."
+   "text": "Có người gọi lên chỗ tao làm lúc mười một giờ đêm, hỏi hồi đại học tao viết cái gì. Gọi bốn đêm. Lễ phép lắm.",
+   "feel": "SUY_TU"
   },
   {
    "choices": [
@@ -40,7 +43,8 @@
       },
       {
        "who": "Đức",
-       "text": "Đó. Tao mất việc, nó hỏi tao viết cái gì."
+       "text": "Đó. Tao mất việc, nó hỏi tao viết cái gì.",
+       "feel": "SUY_TU"
       }
      ],
      "instead": "Vậy hồi đó mày viết cái gì?"
@@ -50,7 +54,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Khải. Số của mày."
+       "text": "Khải. Số của mày.",
+       "feel": "NGHIEM_NGHI"
       }
      ]
     },
@@ -63,7 +68,8 @@
        "cam": {
         "tilt": 5,
         "hit": 0.12
-       }
+       },
+       "feel": "SUY_TU"
       }
      ]
     }
@@ -76,7 +82,8 @@
      "cam": {
       "tilt": 6,
       "hit": 0.15
-     }
+     },
+     "feel": "MET_MOI"
     }
    ]
   },
@@ -85,7 +92,8 @@
    "text": "Mày ngừng được chưa? Mày coi lại mày đi. Mày ốm hơn hồi đó nữa.",
    "cam": {
     "tilt": 4
-   }
+   },
+   "feel": "HOAI_NIEM"
   },
   {
    "who": "An",
@@ -93,7 +101,8 @@
    "cam": {
     "tilt": 4,
     "push": 0.15
-   }
+   },
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -114,15 +123,18 @@
        "cam": {
         "tilt": 5,
         "hit": 0.1
-       }
+       },
+       "feel": "LO_LANG"
       },
       {
        "who": "An",
-       "text": "Bệnh thì đi bác sĩ."
+       "text": "Bệnh thì đi bác sĩ.",
+       "feel": "NGHIEM_NGHI"
       },
       {
        "who": "Đức",
-       "text": "Bác sĩ nào coi được cái này."
+       "text": "Bác sĩ nào coi được cái này.",
+       "feel": "MET_MOI"
       }
      ]
     },
@@ -134,7 +146,8 @@
        "text": "Được mà.",
        "cam": {
         "tilt": 5
-       }
+       },
+       "feel": "BINH_THUONG"
       },
       {
        "who": "Đức",
@@ -142,7 +155,8 @@
        "cam": {
         "tilt": 6,
         "hit": 0.15
-       }
+       },
+       "feel": "BINH_THUONG"
       }
      ]
     },
@@ -151,7 +165,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Ê. Mày vừa nói cái gì?"
+       "text": "Ê. Mày vừa nói cái gì?",
+       "feel": "CHUNG_HUNG"
       },
       {
        "who": "",
@@ -173,21 +188,25 @@
      "cam": {
       "tilt": 6,
       "hit": 0.15
-     }
+     },
+     "feel": "BINH_THUONG"
     }
    ]
   },
   {
    "who": "An",
-   "text": "Tao bán xe. Tao trả tiệm. Sáng nào tao cũng nói dối má tao là đi làm."
+   "text": "Tao bán xe. Tao trả tiệm. Sáng nào tao cũng nói dối má tao là đi làm.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "An",
-   "text": "Còn mày. Chủ nhà gọi tao hỏi tiền phòng mày hai tháng. Kênh của mày, người ta hỏi thằng Khải còn sống không."
+   "text": "Còn mày. Chủ nhà gọi tao hỏi tiền phòng mày hai tháng. Kênh của mày, người ta hỏi thằng Khải còn sống không.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "An",
-   "text": "Tao không kể công. Tao muốn một câu thôi."
+   "text": "Tao không kể công. Tao muốn một câu thôi.",
+   "feel": "SUY_TU"
   },
   {
    "who": "An",
@@ -195,7 +214,8 @@
    "cam": {
     "tilt": 3,
     "push": 0.3
-   }
+   },
+   "feel": "NGHIEM_NGHI"
   },
   {
    "choices": [
@@ -214,7 +234,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Ờ. Ít ra câu đó thiệt."
+       "text": "Ờ. Ít ra câu đó thiệt.",
+       "feel": "BINH_THUONG"
       }
      ]
     }
@@ -227,7 +248,8 @@
     },
     {
      "who": "An",
-     "text": "Tao đếm tới tám đó."
+     "text": "Tao đếm tới tám đó.",
+     "feel": "BINH_THUONG"
     }
    ]
   },
@@ -241,11 +263,13 @@
   },
   {
    "who": "Đức",
-   "text": "Tao nói rồi mà. Ba đứa mình đi quá xa rồi."
+   "text": "Tao nói rồi mà. Ba đứa mình đi quá xa rồi.",
+   "feel": "MET_MOI"
   },
   {
    "who": "An",
-   "text": "Linh nó cũng là tụi mình. Mày nói cho tao nghe, xa là xa chỗ nào?"
+   "text": "Linh nó cũng là tụi mình. Mày nói cho tao nghe, xa là xa chỗ nào?",
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -253,7 +277,8 @@
   },
   {
    "who": "An",
-   "text": "Đi đi. Hai đứa bây. Tối tao ghé."
+   "text": "Đi đi. Hai đứa bây. Tối tao ghé.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "",

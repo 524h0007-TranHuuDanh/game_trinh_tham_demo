@@ -386,6 +386,8 @@ class App {
   }
 
   follow(seconds) {
+    if (this.wideShot) Object.assign(this.camera.play, this.wideShot); // trả lại khung rộng để đường lướt của máy không bị cộng dồn
+    this.wideShot = null;
     const { hero: target, partner, room, third } = this.track.advance(seconds);
     this.thirdFeet = third ? [...third] : null;
     this.room.body = room;
@@ -399,6 +401,7 @@ class App {
       return;
     }
     this.hero = [...target];
+    if (framed) this.lean(seconds);
     // Hai người đi cùng thì máy quay ngắm giữa hai người.
     const near = this.partnerFeet && Math.hypot(...this.partnerFeet.map((v, i) => v - this.hero[i])) < 3;
     if (!framed) this.camera.follow(near ? this.hero.map((v, i) => (v + this.partnerFeet[i]) / 2) : this.hero, seconds);
@@ -457,6 +460,22 @@ class App {
     }
     this.filming = !!shot;
     return true;
+  }
+
+  /** Đang nói chuyện thì máy ghé lại vừa khung hai người cho thấy nét mặt, nói xong lùi ra. Cỡ khung ghi ở style/drawing, mục talkShot. */
+  lean(seconds) {
+    const { facing, talk, cutscene, style } = this.frame, set = style?.talkShot, play = this.camera.play;
+    const gap = facing && Math.hypot(facing[0] - this.hero[0], facing[1] - this.hero[1]);
+    const on = !!(set && talk && !cutscene && this.mode === 'PLAY' && !this.room.open && facing && gap < set.reach);
+    if (on) this.pair = this.pair && this.close > 0.01 ? this.pair.map((v, i) => v + (facing[i] - v) * (1 - Math.exp(-seconds * 3))) : [...facing];
+    this.close = cutscene || !set ? 0 : (this.close ?? 0) + ((on ? 1 : 0) - (this.close ?? 0)) * (1 - Math.exp(-seconds * set.speed));
+    if (this.close < 0.002 || !this.pair) return;
+    const { focus, distance } = play, k = this.close, aim = this.pair.map((v, i) => (v + this.hero[i]) / 2);
+    aim[2] += set.height;
+    const half = Math.max(set.half, Math.min(gap || 0, set.reach) * set.spread / this.camera.aspect);
+    const near = Math.min(distance, half / Math.tan((play.fov ?? this.camera.wide) / 2));
+    this.wideShot = { focus, distance };
+    Object.assign(play, { distance: distance + (near - distance) * k, focus: focus.map((v, i) => v + (aim[i] - v) * k) });
   }
 
   /** Ngoài phố: máy lướt theo người, ngắm vượt lên trước một chút. */

@@ -7,15 +7,18 @@
   },
   {
    "who": "Đức",
-   "text": "Hai đêm. Tao lục báo cũ, rồi năn nỉ thằng bạn làm báo cho photo cái biên bản."
+   "text": "Hai đêm. Tao lục báo cũ, rồi năn nỉ thằng bạn làm báo cho photo cái biên bản.",
+   "feel": "MET_MOI"
   },
   {
    "who": "An",
-   "text": "Thư ký bữa nay siêng dữ. Có đòi lương không?"
+   "text": "Thư ký bữa nay siêng dữ. Có đòi lương không?",
+   "feel": "KHO_HIEU"
   },
   {
    "who": "Đức",
-   "text": "Đòi ly cà phê mày thiếu tao từ Tết."
+   "text": "Đòi ly cà phê mày thiếu tao từ Tết.",
+   "feel": "SUY_TU"
   },
   {
    "choices": [
@@ -28,7 +31,8 @@
       },
       {
        "who": "Đức",
-       "text": "Cảm ơn gì. Hồi đó mày đứng dậy năm lần, tao mới đi photo có một lần."
+       "text": "Cảm ơn gì. Hồi đó mày đứng dậy năm lần, tao mới đi photo có một lần.",
+       "feel": "DIU_DANG"
       }
      ]
     },
@@ -37,7 +41,8 @@
      "lines": [
       {
        "who": "Đức",
-       "text": "Thì giấy tờ. Người ta ghi vậy thì nó là vậy."
+       "text": "Thì giấy tờ. Người ta ghi vậy thì nó là vậy.",
+       "feel": "MET_MOI"
       }
      ]
     }
@@ -45,7 +50,8 @@
   },
   {
    "who": "Đức",
-   "text": "Có một dòng mờ, chắc máy photo dơ. Tao đọc không ra."
+   "text": "Có một dòng mờ, chắc máy photo dơ. Tao đọc không ra.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "",
@@ -53,7 +59,8 @@
   },
   {
    "who": "An",
-   "text": "Ê đứng sát vô. Chụp một tấm. Ba thám tử."
+   "text": "Ê đứng sát vô. Chụp một tấm. Ba thám tử.",
+   "feel": "CHUNG_HUNG"
   },
   {
    "who": "",

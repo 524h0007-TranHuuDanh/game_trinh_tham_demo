@@ -11,15 +11,18 @@
   },
   {
    "who": "An",
-   "text": "Đây. Ba đêm, hai trăm rưỡi một đêm, chủ nhà tin người."
+   "text": "Đây. Ba đêm, hai trăm rưỡi một đêm, chủ nhà tin người.",
+   "feel": "SUY_TU"
   },
   {
    "who": "Đức",
-   "text": "Mày đóng tiệm ba bữa để đi ngủ chiếu?"
+   "text": "Mày đóng tiệm ba bữa để đi ngủ chiếu?",
+   "feel": "NGHI_NGO"
   },
   {
    "who": "An",
-   "text": "Để thằng này khỏi nằm trong cái phòng tối của nó ba bữa. Chiếu thì chiếu."
+   "text": "Để thằng này khỏi nằm trong cái phòng tối của nó ba bữa. Chiếu thì chiếu.",
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -27,11 +30,13 @@
   },
   {
    "who": "An",
-   "text": "Luật. Chín giờ trở đi cấm nhắc chữ L. Đứa nào nhắc trả tiền ốc."
+   "text": "Luật. Chín giờ trở đi cấm nhắc chữ L. Đứa nào nhắc trả tiền ốc.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "Đức",
-   "text": "Vậy thằng Khải trả tới Tết."
+   "text": "Vậy thằng Khải trả tới Tết.",
+   "feel": "MET_MOI"
   },
   {
    "choices": [
@@ -40,7 +45,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Nói là phải giữ nghe con."
+       "text": "Nói là phải giữ nghe con.",
+       "feel": "DIU_DANG"
       }
      ]
     },
@@ -49,7 +55,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Biết mà. Nên tao đem theo tiền ít thôi."
+       "text": "Biết mà. Nên tao đem theo tiền ít thôi.",
+       "feel": "BINH_THUONG"
       }
      ]
     },
@@ -76,7 +83,8 @@
       {
        "who": "An",
        "text": "Trời đất, mày còn nhớ.",
-       "mark": "quy_an"
+       "mark": "quy_an",
+       "feel": "KHO_HIEU"
       }
      ]
     },
@@ -86,7 +94,8 @@
       {
        "who": "Đức",
        "text": "…Mày nhớ tao ăn cái này hả.",
-       "mark": "quy_duc"
+       "mark": "quy_duc",
+       "feel": "NGAP_NGUNG"
       }
      ]
     },
@@ -111,15 +120,18 @@
   },
   {
    "who": "An",
-   "text": "Hồi nhỏ thằng Đức ăn ốc bị mắc cái mày, khóc."
+   "text": "Hồi nhỏ thằng Đức ăn ốc bị mắc cái mày, khóc.",
+   "feel": "CHUNG_LONG"
   },
   {
    "who": "Đức",
-   "text": "Tao khóc vì mày cười."
+   "text": "Tao khóc vì mày cười.",
+   "feel": "THAN_THO"
   },
   {
    "who": "An",
-   "text": "Ờ thì tao cười. Giờ tao lột giùm rồi nè."
+   "text": "Ờ thì tao cười. Giờ tao lột giùm rồi nè.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "",

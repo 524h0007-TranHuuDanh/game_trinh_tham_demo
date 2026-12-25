@@ -7,15 +7,18 @@
   },
   {
    "who": "An",
-   "text": "Vô đây là khỏi điều tra. Đứa nào mở sổ tao nhúng sổ vô bia."
+   "text": "Vô đây là khỏi điều tra. Đứa nào mở sổ tao nhúng sổ vô bia.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "Đức",
-   "text": "Tao không hát."
+   "text": "Tao không hát.",
+   "feel": "SUY_TU"
   },
   {
    "who": "An",
-   "text": "Mày lắc trống. Không hát không lắc thì mày trả tiền."
+   "text": "Mày lắc trống. Không hát không lắc thì mày trả tiền.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "",
@@ -32,7 +35,8 @@
       },
       {
        "who": "An",
-       "text": "DZÔ!"
+       "text": "DZÔ!",
+       "feel": "CUOI_KHOAI"
       }
      ]
     },
@@ -45,7 +49,8 @@
       },
       {
        "who": "Đức",
-       "text": "Mày làm con ruột của má An được rồi đó."
+       "text": "Mày làm con ruột của má An được rồi đó.",
+       "feel": "SUY_TU"
       }
      ]
     },
@@ -54,7 +59,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Bài này tao hát cho."
+       "text": "Bài này tao hát cho.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "",
@@ -67,11 +73,13 @@
       },
       {
        "who": "Đức",
-       "text": "Dở quá. Đổi bài."
+       "text": "Dở quá. Đổi bài.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "An",
-       "text": "…Ờ. Dở thiệt."
+       "text": "…Ờ. Dở thiệt.",
+       "feel": "NGAP_NGUNG"
       }
      ]
     }
@@ -83,15 +91,18 @@
   },
   {
    "who": "An",
-   "text": "Mày cười được vậy là tao lời rồi. Vụ kia mai tính, nghe."
+   "text": "Mày cười được vậy là tao lời rồi. Vụ kia mai tính, nghe.",
+   "feel": "SUY_TU"
   },
   {
    "who": "Khải",
-   "text": "Ừ. Mai."
+   "text": "Ừ. Mai.",
+   "feel": "NGHIEM_NGHI"
   },
   {
    "who": "Đức",
-   "text": "Hay là khỏi tính luôn."
+   "text": "Hay là khỏi tính luôn.",
+   "feel": "SUY_TU"
   },
   {
    "who": "",

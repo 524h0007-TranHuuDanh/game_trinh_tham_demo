@@ -34,15 +34,18 @@
       },
       {
        "who": "An",
-       "text": "Mày đang ở đâu?"
+       "text": "Mày đang ở đâu?",
+       "feel": "NGHI_NGO"
       },
       {
        "who": "Khải",
-       "text": "Dưới gầm cầu thang."
+       "text": "Dưới gầm cầu thang.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "An",
-       "text": "Đứng yên đó. Đừng có mở. Tao tới liền."
+       "text": "Đứng yên đó. Đừng có mở. Tao tới liền.",
+       "feel": "LO_LANG"
       },
       {
        "who": "",
@@ -83,7 +86,8 @@
   {
    "need": "doi_duc",
    "who": "Đức",
-   "text": "Đốt đi. Đốt là xong. Công an đóng hồ sơ rồi. Mẹ nó tin rồi. Lần này tao quên chung."
+   "text": "Đốt đi. Đốt là xong. Công an đóng hồ sơ rồi. Mẹ nó tin rồi. Lần này tao quên chung.",
+   "feel": "SUY_TU"
   },
   {
    "choices": [
@@ -116,7 +120,8 @@
       },
       {
        "who": "Khải",
-       "text": "Đem theo. Cho má nó coi."
+       "text": "Đem theo. Cho má nó coi.",
+       "feel": "NGHIEM_NGHI"
       },
       {
        "who": "",

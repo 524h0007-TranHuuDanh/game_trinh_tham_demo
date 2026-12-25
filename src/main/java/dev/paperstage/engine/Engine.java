@@ -1225,6 +1225,16 @@ public final class Engine {
         });
     }
 
+    /** Chỗ đứng của người đang đối đáp với vai chính, để máy quay ghé lại gần hai người; null là không ai ở đó. */
+    public List<Double> facing() {
+        Map<String, Object> said = talk().frame();
+        if (said == null) return null;
+        String who = String.valueOf(said.get("who")), id = String.valueOf(said.get("id")), key = speaker(id, who);
+        String at = key.isEmpty() ? room.speaker(id) : key;
+        return crowd.members().stream().filter(m -> m.key().equals(at)).findFirst().map(m -> m.hero().body().position())
+                .map(p -> List.of(p.x(), p.y(), p.z())).orElse(null);
+    }
+
     private static final Set<String> FRIENDS = Set.of("An", "Đức", "Linh");
 
     /** Khoá của người đang nói: bạn đi cùng thì đúng đứa đó, còn lại là người mình đang đứng trước mặt. */

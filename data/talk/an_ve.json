@@ -7,33 +7,40 @@
   },
   {
    "who": "An",
-   "text": "Má tao đỡ rồi."
+   "text": "Má tao đỡ rồi.",
+   "feel": "SUY_TU"
   },
   {
    "who": "An",
-   "text": "Tao lục thùng đồ Tết năm đó kiếm cái thẻ bảo hiểm cho bả. Có cái điện thoại cũ của tao."
+   "text": "Tao lục thùng đồ Tết năm đó kiếm cái thẻ bảo hiểm cho bả. Có cái điện thoại cũ của tao.",
+   "feel": "HOAI_NIEM"
   },
   {
    "who": "Ảnh chụp",
-   "text": "“Linh · 16/3/2019: An, chừng nào về coi chừng thằng Khải giùm tui. Tui coi không nổi nữa.”"
+   "text": "“Linh · 16/3/2019: An, chừng nào về coi chừng thằng Khải giùm tui. Tui coi không nổi nữa.”",
+   "feel": "LO_LANG"
   },
   {
    "who": "An",
-   "text": "Tao đọc lúc đang bốc hàng. Tao tưởng hai đứa mày giận nhau."
+   "text": "Tao đọc lúc đang bốc hàng. Tao tưởng hai đứa mày giận nhau.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "An",
-   "text": "Mày đúng. Nó không có tự đi."
+   "text": "Mày đúng. Nó không có tự đi.",
+   "feel": "SUY_TU"
   },
   {
    "not": "di_trong_gian",
    "who": "An",
-   "text": "Tao xin lỗi vụ bỏ về."
+   "text": "Tao xin lỗi vụ bỏ về.",
+   "feel": "CHUNG_LONG"
   },
   {
    "need": "di_trong_gian",
    "who": "An",
-   "text": "Gửi vậy thôi."
+   "text": "Gửi vậy thôi.",
+   "feel": "SUY_TU"
   },
   {
    "choices": [
@@ -42,7 +49,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Sáng tao qua."
+       "text": "Sáng tao qua.",
+       "feel": "BINH_THUONG"
       }
      ]
     },
@@ -51,7 +59,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Khỏi. Trả nợ."
+       "text": "Khỏi. Trả nợ.",
+       "feel": "NGHIEM_NGHI"
       }
      ]
     },
@@ -65,7 +74,8 @@
       {
        "who": "An",
        "text": "Ừ.",
-       "mark": "gat_an"
+       "mark": "gat_an",
+       "feel": "SUY_TU"
       }
      ]
     }

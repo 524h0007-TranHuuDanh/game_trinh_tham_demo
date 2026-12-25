@@ -7,7 +7,8 @@
   },
   {
    "who": "An",
-   "text": "Ngồi chút nữa. Mai đằng nào tao cũng mở tiệm trễ."
+   "text": "Ngồi chút nữa. Mai đằng nào tao cũng mở tiệm trễ.",
+   "feel": "SUY_TU"
   },
   {
    "ask": {
@@ -25,11 +26,13 @@
       "lines": [
        {
         "who": "An",
-        "text": "Ba thằng đứng phạt ngoài hành lang nhiều hơn ngồi trong lớp."
+        "text": "Ba thằng đứng phạt ngoài hành lang nhiều hơn ngồi trong lớp.",
+        "feel": "NGHIEM_NGHI"
        },
        {
         "who": "Đức",
-        "text": "Tại mày. Tao toàn đứng ké."
+        "text": "Tại mày. Tao toàn đứng ké.",
+        "feel": "BINH_THUONG"
        }
       ]
      },
@@ -44,11 +47,13 @@
       "lines": [
        {
         "who": "An",
-        "text": "Bả kêu tên tao trước khi bả biết ai làm. Mà lần nào cũng trúng."
+        "text": "Bả kêu tên tao trước khi bả biết ai làm. Mà lần nào cũng trúng.",
+        "feel": "BINH_THUONG"
        },
        {
         "who": "Đức",
-        "text": "Vì lần nào cũng là mày."
+        "text": "Vì lần nào cũng là mày.",
+        "feel": "MET_MOI"
        }
       ]
      },
@@ -63,15 +68,18 @@
       "lines": [
        {
         "who": "An",
-        "text": "Cái nhà vệ sinh sau trường, tao khóa trong đó hai tiết."
+        "text": "Cái nhà vệ sinh sau trường, tao khóa trong đó hai tiết.",
+        "feel": "NGHIEM_NGHI"
        },
        {
         "who": "Đức",
-        "text": "Mày khóa tao trong đó. Mày đứng ngoài."
+        "text": "Mày khóa tao trong đó. Mày đứng ngoài.",
+        "feel": "MET_MOI"
        },
        {
         "who": "An",
-        "text": "Ờ ha."
+        "text": "Ờ ha.",
+        "feel": "BINH_THUONG"
        }
       ]
      },
@@ -86,15 +94,18 @@
       "lines": [
        {
         "who": "Đức",
-        "text": "Cái gọng quấn băng keo tao đeo hai năm."
+        "text": "Cái gọng quấn băng keo tao đeo hai năm.",
+        "feel": "MET_MOI"
        },
        {
         "who": "An",
-        "text": "Tại thằng Khải ngồi trúng."
+        "text": "Tại thằng Khải ngồi trúng.",
+        "feel": "BINH_THUONG"
        },
        {
         "who": "Đức",
-        "text": "Nó đền tao bằng cuộn băng keo mới."
+        "text": "Nó đền tao bằng cuộn băng keo mới.",
+        "feel": "BINH_THUONG"
        }
       ]
      },
@@ -112,11 +123,13 @@
       "lines": [
        {
         "who": "An",
-        "text": "Tao sửa xe, nó viết bài giật gân, mày ngồi nói chuyện một mình kiếm tiền."
+        "text": "Tao sửa xe, nó viết bài giật gân, mày ngồi nói chuyện một mình kiếm tiền.",
+        "feel": "NGHIEM_NGHI"
        },
        {
         "who": "Đức",
-        "text": "Trong ba đứa, chỉ có thằng sửa xe là làm việc có thiệt."
+        "text": "Trong ba đứa, chỉ có thằng sửa xe là làm việc có thiệt.",
+        "feel": "BINH_THUONG"
        }
       ]
      },
@@ -131,19 +144,23 @@
       "lines": [
        {
         "who": "An",
-        "text": "Gõ ba cái là “tao đang không ổn, đừng hỏi”. Luật lớp Bốn."
+        "text": "Gõ ba cái là “tao đang không ổn, đừng hỏi”. Luật lớp Bốn.",
+        "feel": "LO_LANG"
        },
        {
         "who": "Đức",
-        "text": "Sai. Là “đừng bỏ tao ở đây”."
+        "text": "Sai. Là “đừng bỏ tao ở đây”.",
+        "feel": "LO_LANG"
        },
        {
         "who": "An",
-        "text": "Hồi nào?"
+        "text": "Hồi nào?",
+        "feel": "KHO_HIEU"
        },
        {
         "who": "Đức",
-        "text": "Hồi tao đặt ra."
+        "text": "Hồi tao đặt ra.",
+        "feel": "MET_MOI"
        }
       ]
      },
@@ -177,7 +194,8 @@
       "lines": [
        {
         "who": "An",
-        "text": "Trời, nay biết gắp cho người ta. Già thiệt rồi."
+        "text": "Trời, nay biết gắp cho người ta. Già thiệt rồi.",
+        "feel": "KHO_HIEU"
        }
       ]
      },
@@ -202,7 +220,8 @@
        },
        {
         "who": "An",
-        "text": "Dzô!"
+        "text": "Dzô!",
+        "feel": "CUOI_KHOAI"
        }
       ]
      },
@@ -229,26 +248,30 @@
      [
       {
        "who": "An",
-       "text": "Hả? Say rồi hả mày?"
+       "text": "Hả? Say rồi hả mày?",
+       "feel": "CHUNG_HUNG"
       }
      ],
      [
       {
        "who": "Đức",
-       "text": "Câu đó tao không biết trả lời."
+       "text": "Câu đó tao không biết trả lời.",
+       "feel": "BINH_THUONG"
       }
      ]
     ],
     "guard": [
      {
       "who": "Đức",
-      "text": "Thôi. Chuyện đó để bữa khác."
+      "text": "Thôi. Chuyện đó để bữa khác.",
+      "feel": "MET_MOI"
      }
     ],
     "again": [
      {
       "who": "An",
-      "text": "Nãy nói rồi mà. Mày lãng tai hay muốn nghe lại?"
+      "text": "Nãy nói rồi mà. Mày lãng tai hay muốn nghe lại?",
+      "feel": "KHO_HIEU"
      }
     ],
     "restless": [
@@ -260,11 +283,13 @@
     "tired": [
      {
       "who": "An",
-      "text": "Thôi về. Mai còn mở tiệm."
+      "text": "Thôi về. Mai còn mở tiệm.",
+      "feel": "SUY_TU"
      },
      {
       "who": "Đức",
-      "text": "Tới nhà nhớ nhắn."
+      "text": "Tới nhà nhớ nhắn.",
+      "feel": "SUY_TU"
      }
     ]
    }

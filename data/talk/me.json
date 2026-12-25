@@ -7,7 +7,8 @@
   },
   {
    "who": "Khải",
-   "text": "Năm đó mẹ đi đám ai?"
+   "text": "Năm đó mẹ đi đám ai?",
+   "feel": "SUY_TU"
   },
   {
    "who": "",
@@ -15,7 +16,8 @@
   },
   {
    "who": "Mẹ",
-   "text": "Mẹ đã mất một người. Mẹ không chịu mất người nữa."
+   "text": "Mẹ đã mất một người. Mẹ không chịu mất người nữa.",
+   "feel": "SUY_TU"
   },
   {
    "choices": [
@@ -24,7 +26,8 @@
      "lines": [
       {
        "who": "Mẹ",
-       "text": "Con hỏi chi, con biết rồi mà."
+       "text": "Con hỏi chi, con biết rồi mà.",
+       "feel": "DIU_DANG"
       }
      ]
     },
@@ -33,7 +36,8 @@
      "lines": [
       {
        "who": "Mẹ",
-       "text": "Con biết trước mẹ."
+       "text": "Con biết trước mẹ.",
+       "feel": "DIU_DANG"
       }
      ]
     }
@@ -41,11 +45,13 @@
   },
   {
    "who": "Mẹ",
-   "text": "Cái quần bữa đó con mặc, hai đầu gối dính bột gạch. Mẹ giặt rồi."
+   "text": "Cái quần bữa đó con mặc, hai đầu gối dính bột gạch. Mẹ giặt rồi.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "Mẹ",
-   "text": "Giặt xong mẹ mới nghe tin."
+   "text": "Giặt xong mẹ mới nghe tin.",
+   "feel": "DIU_DANG"
   },
   {
    "who": "",

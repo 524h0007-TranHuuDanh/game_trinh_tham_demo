@@ -4,7 +4,8 @@
   {
    "need": "buoc_vy",
    "who": "Vy",
-   "text": "Ông nêu tên tui xong rồi còn đi theo tui?"
+   "text": "Ông nêu tên tui xong rồi còn đi theo tui?",
+   "feel": "NGHI_NGO"
   },
   {
    "who": "An",
@@ -33,7 +34,8 @@
      "lines": [
       {
        "who": "Khải",
-       "text": "Cách cổ hai chục bước. Đừng nhìn gáy người ta, nhìn gót giày. Người ta biết khi bị nhìn gáy."
+       "text": "Cách cổ hai chục bước. Đừng nhìn gáy người ta, nhìn gót giày. Người ta biết khi bị nhìn gáy.",
+       "feel": "LO_LANG"
       },
       {
        "who": "An",
@@ -42,7 +44,8 @@
       },
       {
        "who": "Khải",
-       "text": "…Coi phim."
+       "text": "…Coi phim.",
+       "feel": "NGAP_NGUNG"
       }
      ]
     },
@@ -56,15 +59,18 @@
       },
       {
        "who": "An",
-       "text": "Vậy nên mới phải cúi. Cách bao nhiêu thì vừa?"
+       "text": "Vậy nên mới phải cúi. Cách bao nhiêu thì vừa?",
+       "feel": "NGHI_NGO"
       },
       {
        "who": "Khải",
-       "text": "Hai chục bước. Nhìn gót giày thôi, đừng nhìn gáy."
+       "text": "Hai chục bước. Nhìn gót giày thôi, đừng nhìn gáy.",
+       "feel": "LO_LANG"
       },
       {
        "who": "An",
-       "text": "Coi phim cho cố vô."
+       "text": "Coi phim cho cố vô.",
+       "feel": "SUY_TU"
       }
      ]
     },
@@ -84,7 +90,8 @@
       },
       {
        "who": "Khải",
-       "text": "Cách cổ hai chục bước thì không nghe đâu."
+       "text": "Cách cổ hai chục bước thì không nghe đâu.",
+       "feel": "BINH_THUONG"
       }
      ]
     }
@@ -93,7 +100,8 @@
   {
    "who": "Đức",
    "text": "Có chuyện gì thì chụp hình lại. Máy mày còn chỗ chừng năm tấm.",
-   "act": "CAM_MOT_TAY_XEM"
+   "act": "CAM_MOT_TAY_XEM",
+   "feel": "SUY_TU"
   },
   {
    "who": "An",

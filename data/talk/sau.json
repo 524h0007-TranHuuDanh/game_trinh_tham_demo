@@ -3,7 +3,8 @@
  "lines": [
   {
    "who": "Bà Sáu",
-   "text": "Sao cậu biết chỗ đó có viên gạch mẻ? Tui thay nguyên cái nền từ năm đó rồi."
+   "text": "Sao cậu biết chỗ đó có viên gạch mẻ? Tui thay nguyên cái nền từ năm đó rồi.",
+   "feel": "LO_LANG"
   },
   {
    "choices": [
@@ -12,7 +13,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Nó làm nghề đoán mò đó cô."
+       "text": "Nó làm nghề đoán mò đó cô.",
+       "feel": "SUY_TU"
       }
      ]
     },
@@ -29,37 +31,45 @@
   },
   {
    "who": "Bà Sáu",
-   "text": "Tối đó tui thấy một cậu tới lúc nhá nhem. Gầy nhom, cúi gằm, xách bịch bánh mì. Gần nửa đêm mới đi."
+   "text": "Tối đó tui thấy một cậu tới lúc nhá nhem. Gầy nhom, cúi gằm, xách bịch bánh mì. Gần nửa đêm mới đi.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "Bà Sáu",
-   "text": "Đó là lần đầu tui thấy vô được trong phòng. Chớ đứng ngoài đầu hẻm thì tui thấy hoài."
+   "text": "Đó là lần đầu tui thấy vô được trong phòng. Chớ đứng ngoài đầu hẻm thì tui thấy hoài.",
+   "feel": "BINH_THUONG"
   },
   {
    "need": "gap_hau",
    "who": "An",
-   "text": "Cô có thấy anh nào bán cà phê không?"
+   "text": "Cô có thấy anh nào bán cà phê không?",
+   "feel": "SUY_TU"
   },
   {
    "need": "gap_hau",
    "who": "Bà Sáu",
-   "text": "Có một anh, đứng ngoài cổng chừng năm phút rồi về. Lúc đó cậu kia còn ở trong."
+   "text": "Có một anh, đứng ngoài cổng chừng năm phút rồi về. Lúc đó cậu kia còn ở trong.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "Bà Sáu",
-   "text": "Người ta ghi sao thì tui ký vậy. Có một chuyện tui nói mà không ai chép."
+   "text": "Người ta ghi sao thì tui ký vậy. Có một chuyện tui nói mà không ai chép.",
+   "feel": "DIU_DANG"
   },
   {
    "who": "Bà Sáu",
-   "text": "Cái ghế. Sáng đó cái ghế nằm trong gầm bàn, đẩy vô ngay ngắn. Vậy thì ai đẩy?"
+   "text": "Cái ghế. Sáng đó cái ghế nằm trong gầm bàn, đẩy vô ngay ngắn. Vậy thì ai đẩy?",
+   "feel": "KHO_HIEU"
   },
   {
    "who": "An",
-   "text": "Bà có nói với công an không?"
+   "text": "Bà có nói với công an không?",
+   "feel": "KHO_HIEU"
   },
   {
    "who": "Bà Sáu",
-   "text": "Có chớ. Người ta kêu chắc tui đẩy mà tui quên. Tui già chớ tui đâu có lẫn."
+   "text": "Có chớ. Người ta kêu chắc tui đẩy mà tui quên. Tui già chớ tui đâu có lẫn.",
+   "feel": "DIU_DANG"
   },
   {
    "ask": {
@@ -79,15 +89,18 @@
       "lines": [
        {
         "who": "Bà Sáu",
-        "text": "Nghe cái quạt kêu. Nghe nước chảy."
+        "text": "Nghe cái quạt kêu. Nghe nước chảy.",
+        "feel": "SUY_TU"
        },
        {
         "who": "Bà Sáu",
-        "text": "Có người rửa ly. Hai cái, úp lên kệ nghe cộp, cộp."
+        "text": "Có người rửa ly. Hai cái, úp lên kệ nghe cộp, cộp.",
+        "feel": "DIU_DANG"
        },
        {
         "who": "Bà Sáu",
-        "text": "Ai làm chuyện ác mà rửa ly hả cậu?"
+        "text": "Ai làm chuyện ác mà rửa ly hả cậu?",
+        "feel": "KHO_HIEU"
        }
       ]
      },
@@ -104,7 +117,8 @@
       "lines": [
        {
         "who": "Bà Sáu",
-        "text": "Tui lãng mặt người ta. Mà cái dáng thì tui nhớ. Đi nép vô tường, nhường cho người khác đi."
+        "text": "Tui lãng mặt người ta. Mà cái dáng thì tui nhớ. Đi nép vô tường, nhường cho người khác đi.",
+        "feel": "HOAI_NIEM"
        },
        {
         "who": "",
@@ -121,11 +135,13 @@
       "lines": [
        {
         "who": "Bà Sáu",
-        "text": "Đứng lên ghế thì cái ghế phải ngã, phải không? Nhà tui chết ba người rồi, tui biết chớ."
+        "text": "Đứng lên ghế thì cái ghế phải ngã, phải không? Nhà tui chết ba người rồi, tui biết chớ.",
+        "feel": "CHUNG_LONG"
        },
        {
         "who": "Bà Sáu",
-        "text": "Cái ghế đó còn ngay ngắn hơn lúc con Linh đi học."
+        "text": "Cái ghế đó còn ngay ngắn hơn lúc con Linh đi học.",
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -140,11 +156,13 @@
       "lines": [
        {
         "who": "Bà Sáu",
-        "text": "Đài hết cải lương lâu rồi. Tui dậy uống thuốc thì nghe cổng kêu."
+        "text": "Đài hết cải lương lâu rồi. Tui dậy uống thuốc thì nghe cổng kêu.",
+        "feel": "SUY_TU"
        },
        {
         "who": "Bà Sáu",
-        "text": "Cổng nhà tui kêu dữ lắm. Vậy mà cậu đó đóng, nó chỉ kêu có một tiếng nhỏ."
+        "text": "Cổng nhà tui kêu dữ lắm. Vậy mà cậu đó đóng, nó chỉ kêu có một tiếng nhỏ.",
+        "feel": "BINH_THUONG"
        }
       ]
      },
@@ -158,7 +176,8 @@
       "lines": [
        {
         "who": "Bà Sáu",
-        "text": "Mẻ một góc, ngay chỗ quỳ xuống lượm đồ. Đâu có ai để ý, trừ người từng cấn đầu gối vô đó."
+        "text": "Mẻ một góc, ngay chỗ quỳ xuống lượm đồ. Đâu có ai để ý, trừ người từng cấn đầu gối vô đó.",
+        "feel": "DIU_DANG"
        }
       ]
      },
@@ -173,11 +192,13 @@
       "lines": [
        {
         "who": "Bà Sáu",
-        "text": "Nó đóng tiền sớm. Nó xin tui thay ổ khoá ba lần."
+        "text": "Nó đóng tiền sớm. Nó xin tui thay ổ khoá ba lần.",
+        "feel": "DIU_DANG"
        },
        {
         "who": "Bà Sáu",
-        "text": "Lần thứ ba tui cằn nhằn. Giờ đêm nào tui cũng nghe tiếng mình cằn nhằn."
+        "text": "Lần thứ ba tui cằn nhằn. Giờ đêm nào tui cũng nghe tiếng mình cằn nhằn.",
+        "feel": "BINH_THUONG"
        }
       ]
      }
@@ -200,7 +221,8 @@
       "lines": [
        {
         "who": "Bà Sáu",
-        "text": "Cậu im vậy làm tui nhớ cái tối đó. Im y vậy."
+        "text": "Cậu im vậy làm tui nhớ cái tối đó. Im y vậy.",
+        "feel": "HOAI_NIEM"
        }
       ]
      }
@@ -209,26 +231,30 @@
      [
       {
        "who": "Bà Sáu",
-       "text": "Hả?"
+       "text": "Hả?",
+       "feel": "KHO_HIEU"
       }
      ],
      [
       {
        "who": "Bà Sáu",
-       "text": "Nói chậm thôi, tui già rồi."
+       "text": "Nói chậm thôi, tui già rồi.",
+       "feel": "DIU_DANG"
       }
      ]
     ],
     "guard": [
      {
       "who": "Bà Sáu",
-      "text": "Cái đó tui không dám chắc."
+      "text": "Cái đó tui không dám chắc.",
+      "feel": "DIU_DANG"
      }
     ],
     "again": [
      {
       "who": "Bà Sáu",
-      "text": "Tui nói rồi. Cậu cũng như mấy ông kia, không chép."
+      "text": "Tui nói rồi. Cậu cũng như mấy ông kia, không chép.",
+      "feel": "BINH_THUONG"
      }
     ],
     "restless": [
@@ -240,7 +266,8 @@
     "tired": [
      {
       "who": "Bà Sáu",
-      "text": "Thôi. Để tui lấy cái này cho coi."
+      "text": "Thôi. Để tui lấy cái này cho coi.",
+      "feel": "SUY_TU"
      }
     ]
    }
@@ -251,7 +278,8 @@
   },
   {
    "who": "Bà Sáu",
-   "text": "Nút gì mà cả xóm này không ai gỡ ra. Tìm không thấy cái đầu dây nằm đâu. Phải cắt."
+   "text": "Nút gì mà cả xóm này không ai gỡ ra. Tìm không thấy cái đầu dây nằm đâu. Phải cắt.",
+   "feel": "SUY_TU"
   },
   {
    "choices": [

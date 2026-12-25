@@ -4,16 +4,19 @@
   {
    "need": "buoc_minh_dang",
    "who": "Chị bán hàng",
-   "text": "Nghe em đăng thằng sửa quạt lên mạng. Nó sửa giùm cả chợ, chưa lấy ai đồng công."
+   "text": "Nghe em đăng thằng sửa quạt lên mạng. Nó sửa giùm cả chợ, chưa lấy ai đồng công.",
+   "feel": "DIU_DANG"
   },
   {
    "need": "buoc_loan_dang",
    "who": "Chị bán hàng",
-   "text": "Cô Loan khóc ngoài chợ sáng nay. Em coi lại mình đi."
+   "text": "Cô Loan khóc ngoài chợ sáng nay. Em coi lại mình đi.",
+   "feel": "BUON"
   },
   {
    "who": "Chị bán hàng",
-   "text": "Lâu quá mới thấy em ra chợ. Hồi đó đi với con nhỏ cột nơ trắng, hai đứa giành nhau bịch chè."
+   "text": "Lâu quá mới thấy em ra chợ. Hồi đó đi với con nhỏ cột nơ trắng, hai đứa giành nhau bịch chè.",
+   "feel": "SUY_TU"
   }
  ]
 }

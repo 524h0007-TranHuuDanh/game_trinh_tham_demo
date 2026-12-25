@@ -7,7 +7,8 @@
   },
   {
    "who": "Minh",
-   "text": "Đi đi. Tao không muốn dính gì tới chuyện đó nữa."
+   "text": "Đi đi. Tao không muốn dính gì tới chuyện đó nữa.",
+   "feel": "BINH_THUONG"
   },
   {
    "choices": [
@@ -16,7 +17,8 @@
      "lines": [
       {
        "who": "An",
-       "text": "Chuyện gì? Nói rõ coi."
+       "text": "Chuyện gì? Nói rõ coi.",
+       "feel": "NGHIEM_NGHI"
       }
      ]
     },
@@ -25,11 +27,13 @@
      "lines": [
       {
        "who": "Khải",
-       "text": "Tôi chỉ hỏi về Linh thôi."
+       "text": "Tôi chỉ hỏi về Linh thôi.",
+       "feel": "BINH_THUONG"
       },
       {
        "who": "Minh",
-       "text": "Ai tới cũng nói “chỉ”."
+       "text": "Ai tới cũng nói “chỉ”.",
+       "feel": "DIU_DANG"
       }
      ]
     }
@@ -41,15 +45,18 @@
   },
   {
    "who": "Minh",
-   "text": "Ai biểu tụi bây tới?"
+   "text": "Ai biểu tụi bây tới?",
+   "feel": "NGHI_NGO"
   },
   {
    "who": "An",
-   "text": "Không ai biểu. Ông sợ ai dữ vậy?"
+   "text": "Không ai biểu. Ông sợ ai dữ vậy?",
+   "feel": "LO_LANG"
   },
   {
    "who": "Minh",
-   "text": "…"
+   "text": "…",
+   "feel": "NGAP_NGUNG"
   },
   {
    "who": "",
@@ -57,11 +64,13 @@
   },
   {
    "who": "An",
-   "text": "Thằng này giấu cái gì đó."
+   "text": "Thằng này giấu cái gì đó.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "An",
-   "text": "Năm đó tao nghe người ta đồn nó la con Linh om sòm ngoài tiệm."
+   "text": "Năm đó tao nghe người ta đồn nó la con Linh om sòm ngoài tiệm.",
+   "feel": "HOAI_NIEM"
   }
  ]
 }

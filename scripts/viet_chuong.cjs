@@ -4,6 +4,7 @@
 const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..'), OUT = path.join(root, 'data', 'talk');
 fs.mkdirSync(OUT, { recursive: true });
+const { dien } = require('./net_mat.cjs');
 
 // "Tên: lời" một dòng; [câu chọn, ...lời theo sau] là một chỗ cho người chơi chọn.
 // { show: [{ of: [tờ hoặc tờ:dòng], need?, done?, lines }], else: [[...]] } là chỗ chìa một mẩu đang ghim ra cho người ta coi.
@@ -20,7 +21,7 @@ const swap = l => {
 };
 const ready = l => typeof l === 'object' && !Array.isArray(l) && (l.choices || l.cam || l.limit || l.ask) ? l : line(l);
 /** Mục đầu tiên là { doubts: [...] } thì câu nào của người ta cũng ngắt lời được. */
-const talk = (id, mark, ...lines) => fs.writeFileSync(path.join(OUT, id + '.json'), JSON.stringify({ mark, ...(lines[0]?.doubts ? { doubts: lines.shift().doubts.map(line) } : {}), lines: lines.map(ready).map(swap) }, null, 1) + '\n');
+const talk = (id, mark, ...lines) => fs.writeFileSync(path.join(OUT, id + '.json'), JSON.stringify({ mark, ...(lines[0]?.doubts ? { doubts: dien(lines.shift().doubts.map(line)) } : {}), lines: dien(lines.map(ready).map(swap)) }, null, 1) + '\n');
 /** Nói xong thì chiếu luôn một cắt cảnh. */
 const film = (id, map, cutscene) => { const file = path.join(OUT, id + '.json'); fs.writeFileSync(file, JSON.stringify({ film: { map, cutscene }, ...JSON.parse(fs.readFileSync(file, 'utf8')) }, null, 1) + '\n'); };
 const { hold, cam } = require('./viet_ap_luc.cjs')(talk, line);

@@ -7,7 +7,8 @@
   },
   {
    "who": "Thảo",
-   "text": "Một tối dọn quán, đèn tắt hết, nó nói: “Thảo, nếu tui có chuyện gì, bà đừng tin là tui tự làm. Tui còn mẹ.”"
+   "text": "Một tối dọn quán, đèn tắt hết, nó nói: “Thảo, nếu tui có chuyện gì, bà đừng tin là tui tự làm. Tui còn mẹ.”",
+   "feel": "LO_LANG"
   },
   {
    "choices": [
@@ -16,7 +17,8 @@
      "lines": [
       {
        "who": "Thảo",
-       "text": "Tui hai mươi tuổi. Lỡ có người làm thật, thì người đó biết nó làm ở đâu, chắc biết luôn tui."
+       "text": "Tui hai mươi tuổi. Lỡ có người làm thật, thì người đó biết nó làm ở đâu, chắc biết luôn tui.",
+       "feel": "BINH_THUONG"
       }
      ]
     },
@@ -25,7 +27,8 @@
      "lines": [
       {
        "who": "Thảo",
-       "text": "Chín giờ sáng. Vé tui còn giữ. Tui giữ để tự nhắc là tui bỏ nó lại."
+       "text": "Chín giờ sáng. Vé tui còn giữ. Tui giữ để tự nhắc là tui bỏ nó lại.",
+       "feel": "SUY_TU"
       }
      ]
     }
@@ -49,11 +52,13 @@
       "lines": [
        {
         "who": "Thảo",
-        "text": "Nó không chịu nói tên. Nó nói nói ra thì người ta khổ."
+        "text": "Nó không chịu nói tên. Nó nói nói ra thì người ta khổ.",
+        "feel": "BINH_THUONG"
        },
        {
         "who": "Thảo",
-        "text": "Sợ muốn chết mà còn lo cho cái người mình sợ."
+        "text": "Sợ muốn chết mà còn lo cho cái người mình sợ.",
+        "feel": "CHUNG_LONG"
        }
       ]
      },
@@ -68,11 +73,13 @@
       "lines": [
        {
         "who": "Thảo",
-        "text": "Nó đổi ca, tuần sau người đó cũng đổi giờ uống cà phê."
+        "text": "Nó đổi ca, tuần sau người đó cũng đổi giờ uống cà phê.",
+        "feel": "SUY_TU"
        },
        {
         "who": "Thảo",
-        "text": "Tui nói chắc trùng hợp. Nó nhìn tui như nhìn con nít."
+        "text": "Tui nói chắc trùng hợp. Nó nhìn tui như nhìn con nít.",
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -89,11 +96,13 @@
       "lines": [
        {
         "who": "Thảo",
-        "text": "Bữa đó cả quán chụp chơi. Rửa ra, nó nhìn đúng một góc, rồi xin gỡ."
+        "text": "Bữa đó cả quán chụp chơi. Rửa ra, nó nhìn đúng một góc, rồi xin gỡ.",
+        "feel": "DIU_DANG"
        },
        {
         "who": "Thảo",
-        "text": "Tui nhìn hoài có thấy gì đâu. Anh nhìn giùm tui coi."
+        "text": "Tui nhìn hoài có thấy gì đâu. Anh nhìn giùm tui coi.",
+        "feel": "DIU_DANG"
        }
       ]
      },
@@ -108,11 +117,13 @@
       "lines": [
        {
         "who": "Thảo",
-        "text": "Nó viết đơn rồi, viết mấy lần. Chỗ quan trọng nhất nó để trống."
+        "text": "Nó viết đơn rồi, viết mấy lần. Chỗ quan trọng nhất nó để trống.",
+        "feel": "SUY_TU"
        },
        {
         "who": "Thảo",
-        "text": "Ai mà nhận cái đơn không có tên."
+        "text": "Ai mà nhận cái đơn không có tên.",
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -129,11 +140,13 @@
       "lines": [
        {
         "who": "Thảo",
-        "text": "Sáng tui đi. Nó ra tận bến xe đưa tui bịch bánh mì, hai ổ."
+        "text": "Sáng tui đi. Nó ra tận bến xe đưa tui bịch bánh mì, hai ổ.",
+        "feel": "DIU_DANG"
        },
        {
         "who": "Thảo",
-        "text": "Nó nói: tới nhà nhớ nhắn. Rồi nó tự bụm miệng, như lỡ nói câu gì ghê lắm."
+        "text": "Nó nói: tới nhà nhớ nhắn. Rồi nó tự bụm miệng, như lỡ nói câu gì ghê lắm.",
+        "feel": "SUY_TU"
        }
       ]
      },
@@ -146,7 +159,8 @@
       "lines": [
        {
         "who": "Thảo",
-        "text": "Anh Hậu thì thương nó thiệt. Mà ảnh nhát lắm."
+        "text": "Anh Hậu thì thương nó thiệt. Mà ảnh nhát lắm.",
+        "feel": "SUY_TU"
        }
       ]
      }
@@ -174,7 +188,8 @@
        },
        {
         "who": "Thảo",
-        "text": "Nó tên Linh."
+        "text": "Nó tên Linh.",
+        "feel": "DIU_DANG"
        },
        {
         "who": "",
@@ -187,7 +202,8 @@
      [
       {
        "who": "Thảo",
-       "text": "Anh nói gì tui không hiểu."
+       "text": "Anh nói gì tui không hiểu.",
+       "feel": "SUY_TU"
       }
      ],
      [
@@ -200,13 +216,15 @@
     "guard": [
      {
       "who": "Thảo",
-      "text": "Cái đó tui không dám nói."
+      "text": "Cái đó tui không dám nói.",
+      "feel": "SUY_TU"
      }
     ],
     "again": [
      {
       "who": "Thảo",
-      "text": "Tui nói hết rồi đó anh."
+      "text": "Tui nói hết rồi đó anh.",
+      "feel": "SUY_TU"
      }
     ],
     "restless": [
@@ -218,7 +236,8 @@
     "tired": [
      {
       "who": "Thảo",
-      "text": "Xe tui sắp chạy rồi."
+      "text": "Xe tui sắp chạy rồi.",
+      "feel": "DIU_DANG"
      }
     ]
    }
@@ -229,7 +248,8 @@
   },
   {
    "who": "Thảo",
-   "text": "Đem đi giùm. Tui để trong nhà không ngủ được."
+   "text": "Đem đi giùm. Tui để trong nhà không ngủ được.",
+   "feel": "SUY_TU"
   },
   {
    "who": "",

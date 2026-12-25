@@ -184,7 +184,8 @@ m.cut([-0.75, -0.75, 1.5], [0, 1.1, 0.95]).wait(2.4); // qua vai: tấm bia
 m.cut([1.5, 1.15, 1.2], [0, 0.28, 1.45]).face('K', 'NGHEN', 1).wait(1.3).say('K', 'Linh.', { pause: 1.1 }).say('K', 'Tui tới rồi.', { pause: 1.5 });
 m.cut([-2.6, 0.35, 0.8], [0.1, 0.55, 0.72]).pose('K', 'Kết quỳ xuống').wait(1.7).pose('K', 'Kết quỳ').wait(1.6);
 const LOW = [[1.25, 1.0, 0.72], [0.02, 0.36, 0.86]], TWO = [[-1.75, 1.05, 0.95], [-0.05, 0.12, 0.88]], GIRL = [[-0.95, 0.95, 0.95], [-0.2, -0.16, 0.98]], TOUCH = [[-1.1, 1.15, 1.05], [-0.05, 0.36, 0.86]];
-m.cut(...LOW).face('K', 'NGHEN', 1).say('K', 'Tui đi hỏi hết người ta. Ai làm bà ra vậy, ai cũng hỏi.', { pause: 0.8 }).cut(...LOW, { zoom: 1.45 }).face('K', 'TAI_NHOT', 0.9).say('K', 'Còn một đứa tui không dám hỏi.', { pause: 1.3 });
+const GAN = [[1.05, 1.0, 0.8], [0.12, 0.5, 0.9]];
+m.cut(...LOW).face('K', 'NGHEN', 1).say('K', 'Tui đi hỏi hết người ta. Ai làm bà ra vậy, ai cũng hỏi.', { pause: 0.8 }).cut(...GAN, { zoom: 1.2 }).face('K', 'TAI_NHOT', 0.9).say('K', 'Còn một đứa tui không dám hỏi.', { pause: 1.3 });
 m.face('K', 'KHOC_NAC', 1).pose('K', 'Kết quỳ gục').cut([-2.3, -0.5, 0.95], [0.1, 0.55, 0.55]).wait(1.4).say('K', 'Tui xin lỗi.', { pause: 0.9 }).say('K', 'Tui xin lỗi. Linh ơi, tui xin lỗi…', { pause: 1.4 });
 // An, Đức quay mặt đi
 m.cut([1.45, -1.25, 1.42], [0.78, -2.95, 1.42], { zoom: 1.05 }).face('A', 'NUOT_NUOC_MAT', 1).wait(2.6);
@@ -195,7 +196,7 @@ m.cut(...LOW).pose('K', 'Kết quỳ').face('K', 'SUNG_SO', 0.8).wait(1.6).pose(
 m.say('L', 'Coi bạn về tới nhà chưa.', { pause: 1.5 }).cut(...LOW).face('K', 'KHOC', 0.9).say('K', '…Chưa.', { pause: 0.6 }).say('K', 'Tui chưa về tới.', { pause: 0.9 });
 m.cut(...GIRL).face('L', 'BINH_THUONG', 0.8).say('L', 'Bạn đi lâu dữ vậy.', { pause: 0.8 }).cut(...TWO).say('K', 'Tui đi lạc.', { pause: 1.2 });
 m.cut(...GIRL, { zoom: 1.2 }).face('L', 'BUON', 0.7).say('L', 'Bữa đó tui đau lắm.', { pause: 1.6 });
-m.cut(...LOW).pose('K', 'Kết quỳ').face('K', 'NGHEN', 1).wait(1.4).say('K', 'Tui biết.', { pause: 0.9 }).cut(...LOW, { zoom: 1.45 }).face('K', 'KHOC_NAC', 1).say('K', 'Giờ tui mới dám biết.', { pause: 1.3 });
+m.cut(...LOW).pose('K', 'Kết quỳ').face('K', 'NGHEN', 1).wait(1.4).say('K', 'Tui biết.', { pause: 0.9 }).cut(...GAN, { zoom: 1.2 }).face('K', 'KHOC_NAC', 1).say('K', 'Giờ tui mới dám biết.', { pause: 1.3 });
 m.cut(...GIRL).face('L', 'NGHIEM_NGHI', 0.5).say('L', 'Bạn kể cho người ta nghe hết chưa?', { pause: 0.6 }).cut(...TWO).say('K', 'Chưa. Còn phải đi kể nữa.', { pause: 0.8 });
 m.face('L', 'DIU_DANG', 0.9).say('L', 'Vậy đi đi. Đừng có quên nữa.', { pause: 0.9 }).cut(...GIRL).say('L', 'Lần này tui không đi theo nữa nha.', { pause: 1.4 });
 m.cut(...LOW).face('K', 'CUOI_RUNG_RUNG', 1).say('K', '…Ừ.', { pause: 1.3 });

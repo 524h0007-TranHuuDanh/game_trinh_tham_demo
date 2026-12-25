@@ -7,7 +7,8 @@
   },
   {
    "who": "Thảo",
-   "text": "Dạ khô Thảo Cái Bè nghe."
+   "text": "Dạ khô Thảo Cái Bè nghe.",
+   "feel": "DIU_DANG"
   },
   {
    "choices": [
@@ -25,11 +26,13 @@
      "lines": [
       {
        "who": "Thảo",
-       "text": "Anh lấy loại nào… Mà giọng anh quen quen."
+       "text": "Anh lấy loại nào… Mà giọng anh quen quen.",
+       "feel": "DIU_DANG"
       },
       {
        "who": "Khải",
-       "text": "Tôi hỏi về Linh."
+       "text": "Tôi hỏi về Linh.",
+       "feel": "SUY_TU"
       }
      ]
     }
@@ -37,11 +40,13 @@
   },
   {
    "who": "Thảo",
-   "text": "Tui đợi có người hỏi. Lâu quá tui tưởng khỏi đợi rồi."
+   "text": "Tui đợi có người hỏi. Lâu quá tui tưởng khỏi đợi rồi.",
+   "feel": "BINH_THUONG"
   },
   {
    "who": "Thảo",
-   "text": "Thứ Bảy, bến xe miền Tây. Đừng gọi số này nữa."
+   "text": "Thứ Bảy, bến xe miền Tây. Đừng gọi số này nữa.",
+   "feel": "LO_LANG"
   }
  ]
 }
