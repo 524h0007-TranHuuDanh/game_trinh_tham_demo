@@ -1,0 +1,7 @@
+{
+  "TIN_DU": {"code":"SK01","name":"Nghe tin dữ","branches":[{"needs":["MUST_BE_QUIET"],"steps":[{"at":0,"act":"SUNG_SO","seconds":1.4},{"at":0.5,"act":"BIT_MIENG","seconds":5},{"at":1.4,"act":"RUNG_RUNG","seconds":5}]},{"steps":[{"at":0,"act":"SUNG_SO","seconds":1.5},{"at":0.5,"act":"BIT_MIENG","seconds":1.6},{"at":1.5,"act":"KHOC","seconds":7},{"at":2.1,"act":"OM_MAT_KHOC","seconds":5},{"at":7.1,"act":"LAU_NUOC_MAT","seconds":3.4}]}]},
+  "GAP_NGUOI_QUEN": {"code":"SK02","name":"Gặp người quen","branches":[{"needs":["FUNERAL"],"steps":[{"at":0,"act":"BUON","seconds":4},{"at":0.3,"act":"CUI_CHAO","seconds":3.3}]},{"steps":[{"at":0,"act":"NGAC_NHIEN","seconds":0.7},{"at":0.7,"act":"CUOI_TUOI","seconds":4},{"at":0.8,"act":"VAY_TAY","seconds":3}]}]},
+  "THAY_NGHI_PHAM": {"code":"SK03","name":"Thấy nghi phạm","branches":[{"needs":["DANGER"],"steps":[{"at":0,"act":"SO_HAI","seconds":5},{"at":0.3,"act":"BIT_MIENG","seconds":4}]},{"steps":[{"at":0,"act":"NGHI_NGO","seconds":2},{"at":2,"act":"GIAN","seconds":4},{"at":2.2,"act":"CHI_TAY","seconds":3.6}]}]},
+  "CUU_NGUOI": {"code":"SK04","name":"Có người ngất","branches":[{"steps":[{"at":0,"act":"HOANG_HOT","seconds":0.9},{"at":0.9,"act":"QUYET_TAM","seconds":6},{"at":1,"act":"QUY_SO_CUU","seconds":6}]}]},
+  "BI_CHIA_VU_KHI": {"code":"SK05","name":"Bị chĩa vũ khí","branches":[{"steps":[{"at":0,"act":"SUNG_SO","seconds":0.8},{"at":0.4,"act":"GIO_HAI_TAY","seconds":5},{"at":0.8,"act":"SO_HAI","seconds":5},{"at":2.4,"act":"LAC_DAU","seconds":1.9}]}]}
+}

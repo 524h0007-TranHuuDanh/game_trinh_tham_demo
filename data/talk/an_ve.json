@@ -1,0 +1,75 @@
+{
+ "mark": "an_ve",
+ "lines": [
+  {
+   "who": "",
+   "text": "Ba giờ sáng, điện thoại rung."
+  },
+  {
+   "who": "An",
+   "text": "Má tao đỡ rồi."
+  },
+  {
+   "who": "An",
+   "text": "Tao lục thùng đồ Tết năm đó kiếm cái thẻ bảo hiểm cho bả. Có cái điện thoại cũ của tao."
+  },
+  {
+   "who": "Ảnh chụp",
+   "text": "“Linh · 16/3/2019: An, chừng nào về coi chừng thằng Khải giùm tui. Tui coi không nổi nữa.”"
+  },
+  {
+   "who": "An",
+   "text": "Tao đọc lúc đang bốc hàng. Tao tưởng hai đứa mày giận nhau."
+  },
+  {
+   "who": "An",
+   "text": "Mày đúng. Nó không có tự đi."
+  },
+  {
+   "not": "di_trong_gian",
+   "who": "An",
+   "text": "Tao xin lỗi vụ bỏ về."
+  },
+  {
+   "need": "di_trong_gian",
+   "who": "An",
+   "text": "Gửi vậy thôi."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Mày qua đi.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Sáng tao qua."
+      }
+     ]
+    },
+    {
+     "text": "“Cảm ơn mày.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Khỏi. Trả nợ."
+      }
+     ]
+    },
+    {
+     "text": "“Mày đọc trễ bảy năm.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Đang nhập… Đang nhập…"
+      },
+      {
+       "who": "An",
+       "text": "Ừ.",
+       "mark": "gat_an"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "mark": "di_gio",
+ "lines": [
+  {
+   "who": "",
+   "text": "Mâm cơm nhỏ, bảy cái chén. Đức ngồi gần cửa nhất."
+  },
+  {
+   "who": "Bà Tư",
+   "text": "Thằng ốm tong teo tới rồi! Ngồi đây, phần con nè."
+  },
+  {
+   "who": "Một ông cậu",
+   "text": "Đứa này con ai?"
+  },
+  {
+   "who": "Bà Tư",
+   "text": "Con tui luôn chớ ai."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Con mời cả nhà ăn cơm.”",
+     "lines": [],
+     "instead": "Dì Tư, tháng Sáu bảy năm trước, dì có thấy con Linh ra chợ không?"
+    },
+    {
+     "text": "“Lát con rửa chén nghen dì.”",
+     "lines": [],
+     "instead": "Dì Tư, hồi đó Linh có nói gì với dì không?"
+    }
+   ],
+   "limit": 10,
+   "silence": [
+    {
+     "who": "Khải",
+     "text": "Dì Tư, hồi đó Linh có nói gì với dì không?",
+     "cam": {
+      "hit": 0.1
+     }
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "Cả mâm ngưng đũa.",
+   "cam": {
+    "push": 0.25,
+    "hit": 0.15
+   }
+  },
+  {
+   "who": "Bà Tư",
+   "text": "Bữa nay giỗ ngoại, con. Ăn đi đã."
+  },
+  {
+   "who": "",
+   "text": "Điện thoại Khải rung. Lúc nó để ý lại thì nó đã đứng ngoài hẻm rồi."
+  },
+  {
+   "who": "",
+   "text": "Bốn mươi phút."
+  },
+  {
+   "who": "",
+   "text": "Nó quay vô, mâm đã dọn. Phần cơm của nó đậy dưới cái lồng bàn."
+  },
+  {
+   "who": "An",
+   "text": "Má tao đậy đó. Tao thì tao đổ rồi."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "mark": "",
+ "lines": [
+  {
+   "who": "",
+   "text": "Khải nói hết một lượt, không ngừng. Minh nghe, tay vẫn lau cái quạt.",
+   "need": "buoc_minh_rieng"
+  },
+  {
+   "who": "Minh",
+   "text": "Tao treo tấm hình đó để khỏi phải nghe câu này.",
+   "need": "buoc_minh_rieng"
+  },
+  {
+   "who": "Minh",
+   "text": "Đi về đi.",
+   "need": "buoc_minh_rieng"
+  },
+  {
+   "who": "",
+   "text": "Khải nói giữa tiệm, có người đang đứng mua dây điện.",
+   "need": "buoc_minh_truocmat"
+  },
+  {
+   "who": "",
+   "text": "Người khách bỏ cuộn dây xuống, không mua nữa.",
+   "need": "buoc_minh_truocmat"
+  },
+  {
+   "who": "Minh",
+   "text": "…Ừ. Nói cho lớn vô. Cả phường nghe luôn đi.",
+   "need": "buoc_minh_truocmat"
+  },
+  {
+   "who": "",
+   "text": "Bài lên lúc chín giờ. Mười giờ đã hai ngàn người coi.",
+   "need": "buoc_minh_dang"
+  },
+  {
+   "who": "",
+   "text": "Nửa đêm có người gửi hình cửa tiệm Minh: sơn đỏ, chữ viết còn chảy.",
+   "need": "buoc_minh_dang"
+  },
+  {
+   "who": "",
+   "text": "Vy nhắn một dòng: “Ông làm cái gì vậy?”",
+   "need": "buoc_minh_dang"
+  }
+ ]
+}

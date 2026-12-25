@@ -1,0 +1,78 @@
+{
+  "base": "sau",
+  "id": "ns_thao",
+  "name": "Thảo",
+  "shape": {
+    "build": 0.88,
+    "belly": 0.87,
+    "waist": 0.9,
+    "height": 0.93,
+    "headSize": 1.08
+  },
+  "wear": {
+    "trouserEase": 1.5,
+    "trouserFlare": 1.1
+  },
+  "colors": {
+    "cloth": "#c98a6a",
+    "clothShade": "#9c674d",
+    "shirt": "#c98a6a",
+    "trousers": "#4a3a4a",
+    "trousersShade": "#322733",
+    "trim": "#9c674d"
+  },
+  "headMesh": {
+    "hair": {
+      "wig": {
+        "colour": "#1f1619",
+        "shade": "#140e10",
+        "shine": "#463840",
+        "art": false
+      }
+    },
+    "gear": [
+      {
+        "rings": [
+          [
+            14,
+            7.8,
+            8.2,
+            -1.2
+          ],
+          [
+            8.75,
+            8.9,
+            9,
+            -1.4
+          ],
+          [
+            2.4499999999999993,
+            8.7,
+            8.4,
+            -1.8
+          ],
+          [
+            -3.849999999999998,
+            8.1,
+            7,
+            -2.4
+          ],
+          [
+            -7,
+            6.6,
+            5.4,
+            -3
+          ]
+        ],
+        "span": 196,
+        "turn": 180,
+        "colour": "#1f1619",
+        "shade": "#140e10",
+        "ink": "#17100f",
+        "over": 0
+      }
+    ]
+  },
+  "act": "NAM_QUAI_TUI",
+  "lines": []
+}

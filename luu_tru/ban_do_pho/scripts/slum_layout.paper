@@ -1,0 +1,131 @@
+// Vị trí các vật trong khu ổ chuột, dùng chung cho bản hoàng hôn và bản đêm
+// Nền đường và thềm đá
+map.place street at=-0.5,-30,0
+map.place street at=-0.5,-19,0
+map.place street at=-0.5,-8,0
+map.place street at=-0.5,3,0
+map.place street at=-0.5,14,0
+map.place street at=-0.5,25,0
+map.place terrace at=9,-42,0
+map.place terrace at=9,-28,0
+map.place terrace at=9,-14,0
+map.place terrace at=9,0,0
+map.place terrace at=9,14,0
+map.place terrace at=9,28,0
+map.place terrace at=9,42,0
+map.place stairs at=4.5,5.5,0
+map.place stairs at=4.5,-12.5,0
+
+// Chợ
+map.place stall at=4,0.4,0
+map.place stall at=4.2,-5.2,0 scale=0.95
+map.place stall_small at=4.1,9.6,0
+map.place stall_small at=3.6,-8.6,0 yaw=4
+map.place fruit_crate at=3,2.2,0 yaw=-8
+map.place fruit_crate at=3.1,-3,0 yaw=10
+map.place crate at=3.4,-7.1,0 yaw=6
+map.place crate at=3.5,11.6,0
+map.place crate at=3.6,11.5,0.75 yaw=14 scale=0.8
+map.place barrel at=3.2,3.3,0
+map.place barrel at=3.5,12.6,0
+map.place cart at=-0.6,-6.4,0 yaw=-5
+map.place crate at=0.2,8.5,0 yaw=20
+map.place barrel at=0.6,9.6,0
+
+// Trạm xá và trường học
+map.place clinic at=4.6,-19,0
+map.place school at=4.6,18.5,0 clip=ring
+map.place crate at=3.4,-23.2,0
+map.place barrel at=3.3,-15.2,0
+map.place fence at=2.6,24.5,0
+map.place fence at=2.6,27.7,0
+
+// Nhà dưới phố
+map.place shack_b at=5,-27,0
+map.place shack_a at=5,-32.4,0
+map.place shack_tall at=5.2,26,0
+map.place shack_a at=5,31,0
+
+// Xóm trên thềm đá
+map.place shack_a at=13.00,-34,3
+map.place shack_tall at=13.70,-28.5,3
+map.place shack_b at=14.40,-23.5,3
+map.place shack_a at=13.35,-17,3
+map.place shack_b at=14.05,-8,3
+map.place shack_tall at=13.00,-3,3
+map.place shack_a at=13.70,1.4,3
+map.place shack_b at=14.40,10,3
+map.place shack_tall at=13.35,14.6,3
+map.place shack_a at=14.05,19.6,3
+map.place shack_b at=13.00,25,3
+map.place shack_tall at=13.70,30,3
+map.place crate at=11,7.6,3
+map.place barrel at=11.2,-10,3
+map.place fence at=9.4,10.5,3
+map.place fence at=9.4,-17,3
+
+// Đèn, cờ và dây phơi có chuyển động
+map.place lamp at=3.2,-13.9,0 clip=sway phase=0
+map.place lamp at=3,-10.9,0 clip=sway phase=0.7
+map.place lamp at=3.1,7.4,0 clip=sway phase=1.4
+map.place lamp at=3,14.0,0 clip=sway phase=2.0999999999999996
+map.place lamp at=2.8,22.8,0 clip=sway phase=2.8
+map.place lamp at=2.9,-24.8,0 clip=sway phase=3.5
+map.place lamp at=10.4,3.2,3 clip=sway phase=1
+map.place lamp at=10.4,-14.6,3 clip=sway phase=2
+map.place bunting at=2.6,4.2,4 clip=wind
+map.place bunting at=3,-4,4.2 clip=wind phase=1
+map.place bunting at=2.6,12.6,4.3 clip=wind phase=2
+map.place bunting at=2.8,-14,4.4 clip=wind phase=0.6
+map.place laundry at=11.4,6.2,5.6 clip=wind
+map.place laundry at=11.6,-12.6,5.6 clip=wind phase=1
+map.place laundry at=3.6,-29.7,2.9 clip=wind
+
+// Người dân
+map.place man at=5.1,0.2,0 clip=talk phase=0.00 scale=0.95
+map.place man at=5.2,-5,0 clip=talk phase=0.83 scale=1.04
+map.place porter at=2.9,6.9,0 clip=talk phase=1.66 scale=0.98
+map.place man at=2.7,-2,0 clip=talk phase=2.49 scale=1.07
+map.place porter at=2.4,-10.2,0 clip=talk phase=3.32 scale=1.01
+map.place nurse at=6.2,-18,0 clip=talk phase=4.15 scale=0.95
+map.place nurse at=3,-20.6,0 clip=talk phase=4.98 scale=1.04
+map.place child at=2.6,16.5,0 clip=talk phase=5.81 scale=0.98
+map.place child at=3,17.3,0 clip=talk phase=6.64 scale=1.07
+map.place child at=2.4,20.4,0 clip=talk phase=7.47 scale=1.01
+map.place man at=6.6,19.4,0 clip=talk phase=8.30 scale=0.95
+map.place man at=2.2,13.2,0 clip=talk phase=9.13 scale=1.04
+map.place porter at=2.6,28,0 clip=talk phase=9.96 scale=0.98
+map.place man at=11,1.5,3 clip=talk
+map.place porter at=10.8,-6,3 clip=talk phase=1
+map.place child at=10.6,12,3 clip=talk
+
+// Lớp giấy rách phía trước
+map.place bank at=-4.6,-34,0
+map.place bank at=-4.6,-24,0 scale=0.9
+map.place bank at=-4.6,-14,0
+map.place bank at=-4.6,-4,0 scale=0.9
+map.place bank at=-4.6,6,0
+map.place bank at=-4.6,16,0 scale=0.9
+map.place bank at=-4.6,26,0
+map.place bank at=-4.6,36,0 scale=0.9
+map.place gate at=-3.4,-29,0
+map.place gate at=-3.4,-11,0
+map.place gate at=-3.4,10,0
+map.place gate at=-3.4,27,0
+
+// Cảnh xa
+map.place houses_far at=23,-36,2.4
+map.place houses_far at=26,-18,2.4
+map.place houses_far at=23,0,2.4
+map.place houses_far at=26,18,2.4
+map.place houses_far at=23,36,2.4
+map.place bridge at=31,-7,2.5
+map.place bridge at=31,6,2.5
+map.place bridge at=33,24,2.5
+map.place castle at=58,9,3
+map.place castle at=64,-30,2 scale=0.8
+map.place cloud_a at=70,-20,13
+map.place cloud_a at=66,24,14 scale=1.2
+map.place cloud_a at=74,4,8 scale=0.9
+map.place cloud_a at=60,-42,12
+map.place cloud_a at=68,46,12

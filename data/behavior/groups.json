@@ -1,0 +1,156 @@
+{
+  "TRO_CHUYEN": {
+    "name": "Trò chuyện thường",
+    "when": [],
+    "hold": [
+      1.6,
+      3.6
+    ],
+    "faces": [
+      {
+        "face": "BINH_THUONG",
+        "weight": 3
+      },
+      {
+        "face": "MIM_CUOI",
+        "weight": 2
+      },
+      {
+        "face": "DIU_DANG",
+        "weight": 1.5
+      },
+      {
+        "face": "SUY_TU",
+        "weight": 1,
+        "talk": false
+      },
+      {
+        "face": "NGAC_NHIEN",
+        "weight": 0.5,
+        "talk": true
+      },
+      {
+        "face": "CUOI_TUOI",
+        "weight": 0.8,
+        "talk": true
+      }
+    ]
+  },
+  "DIEU_TRA": {
+    "name": "Đang điều tra",
+    "when": [],
+    "hold": [
+      2.5,
+      5
+    ],
+    "faces": [
+      {
+        "face": "NGHI_NGO",
+        "weight": 3
+      },
+      {
+        "face": "SUY_TU",
+        "weight": 3,
+        "talk": false
+      },
+      {
+        "face": "NGHIEM_NGHI",
+        "weight": 2
+      },
+      {
+        "face": "QUYET_TAM",
+        "weight": 1
+      }
+    ]
+  },
+  "CANG_THANG": {
+    "name": "Cãi vã, căng thẳng",
+    "when": [],
+    "hold": [
+      1.2,
+      2.8
+    ],
+    "faces": [
+      {
+        "face": "KHO_CHIU",
+        "weight": 3
+      },
+      {
+        "face": "GIAN",
+        "weight": 2,
+        "talk": true
+      },
+      {
+        "face": "NGHIEN_RANG",
+        "weight": 1,
+        "talk": false
+      },
+      {
+        "face": "KHINH_BI",
+        "weight": 1
+      }
+    ]
+  },
+  "NGUY_HIEM": {
+    "name": "Gặp nguy hiểm",
+    "when": [
+      "DANGER"
+    ],
+    "hold": [
+      1,
+      2.4
+    ],
+    "faces": [
+      {
+        "face": "SO_HAI",
+        "weight": 3
+      },
+      {
+        "face": "HOANG_HOT",
+        "weight": 1.5
+      },
+      {
+        "face": "SUNG_SO",
+        "weight": 1,
+        "talk": false
+      },
+      {
+        "face": "QUYET_TAM",
+        "weight": 0.8
+      }
+    ]
+  },
+  "TANG_LE": {
+    "name": "Trong tang lễ",
+    "when": [
+      "FUNERAL"
+    ],
+    "hold": [
+      4,
+      8
+    ],
+    "faces": [
+      {
+        "face": "BUON",
+        "weight": 3
+      },
+      {
+        "face": "RUNG_RUNG",
+        "weight": 1.5
+      },
+      {
+        "face": "HOAI_NIEM",
+        "weight": 1,
+        "talk": false
+      }
+    ]
+  },
+  "PHONG_NAM": {"name":"Một mình, nằm","when":[],"hold":[4,8],"faces":[{"face":"NHIN_TRAN","weight":3},{"face":"LIM_DIM","weight":3,"hold":[6,12]},{"face":"MET_MOI","weight":2},{"face":"HOAI_NIEM","weight":1},{"face":"BUON","weight":1},{"face":"THO_DAI","weight":1,"hold":[2,3]},{"face":"NGAP","weight":0.7,"hold":[2.4,2.8]}]},
+  "PHONG_NGOI": {"name":"Một mình, ngồi","when":[],"hold":[3,7],"faces":[{"face":"SUY_TU","weight":3},{"face":"MET_MOI","weight":2},{"face":"BUON","weight":1.5},{"face":"THO_DAI","weight":1,"hold":[2,3]},{"face":"LIM_DIM","weight":0.7}]},
+  "PHONG_DUNG": {"name":"Một mình, đi lại","when":[],"hold":[3,6],"faces":[{"face":"MET_MOI","weight":2},{"face":"SUY_TU","weight":2},{"face":"BINH_THUONG","weight":1}]},
+  "PHONG_XEM_ANH": {"name":"Nhìn ảnh cũ","when":[],"hold":[3,6],"faces":[{"face":"HOAI_NIEM","weight":3},{"face":"BUON","weight":3},{"face":"RUNG_RUNG","weight":1.5},{"face":"DIU_DANG","weight":1},{"face":"THO_DAI","weight":0.7,"hold":[2,3]}]},
+  "PHONG_LUOT": {"name":"Lướt điện thoại","when":[],"hold":[2.5,5],"faces":[{"face":"LUOT_MANG","weight":4},{"face":"CUOI_THAM","weight":2},{"face":"NHUONG_MAY","weight":1,"hold":[1.2,2.2]},{"face":"MET_MOI","weight":0.7},{"face":"KHO_CHIU","weight":0.7,"hold":[1.5,2.5]}]},
+  "PHONG_LAM_VIEC": {"name":"Làm việc với máy","when":[],"hold":[1.8,4],"faces":[{"face":"NGHIEM_NGHI","weight":3},{"face":"NGHI_NGO","weight":2},{"face":"SUY_TU","weight":2},{"face":"QUYET_TAM","weight":1}]},
+  "PHONG_HUT_THUOC": {"name":"Hút thuốc","when":[],"hold":[3,6],"faces":[{"face":"SUY_TU","weight":2},{"face":"LIM_DIM","weight":2},{"face":"MET_MOI","weight":2},{"face":"HOAI_NIEM","weight":1}]},
+  "PHONG_NGAM": {"name":"Trầm tư bên cửa sổ, uống cà phê","when":[],"hold":[4,9],"faces":[{"face":"SUY_TU","weight":3},{"face":"HOAI_NIEM","weight":2.5},{"face":"BUON","weight":1.2},{"face":"LIM_DIM","weight":0.8,"hold":[2,4]},{"face":"THO_DAI","weight":0.7,"hold":[2,3]}]}
+}

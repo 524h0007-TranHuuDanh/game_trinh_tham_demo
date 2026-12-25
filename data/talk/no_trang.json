@@ -1,0 +1,136 @@
+{
+ "mark": "no_trang",
+ "lines": [
+  {
+   "who": "",
+   "text": "Đêm, mưa bụi. Bên kia đường trước Quán Mưa, một cô gái cột nơ trắng đứng chờ đèn. Người đi ngang không né cô."
+  },
+  {
+   "who": "",
+   "text": "Khải đi theo. Đứng lại lâu thì cô quay lại chờ."
+  },
+  {
+   "who": "Cô gái",
+   "text": "Bạn đi theo tui chi?"
+  },
+  {
+   "choices": [
+    {
+     "text": "“Coi bạn về tới nhà chưa.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Cô đứng rất lâu."
+      },
+      {
+       "who": "Cô gái",
+       "text": "Câu đó của tui mà."
+      }
+     ]
+    },
+    {
+     "text": "“Linh?”",
+     "lines": [
+      {
+       "who": "Cô gái",
+       "text": "Bạn còn nhớ tên."
+      }
+     ]
+    },
+    {
+     "text": "“Tôi lộn người.”",
+     "lines": [
+      {
+       "who": "Cô gái",
+       "text": "Ừ. Bạn hay lộn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "Cột đèn sơn tróc đúng tầm vai. Đứng đây thấy trọn cái quầy."
+  },
+  {
+   "who": "Cô gái",
+   "text": "Đứng đây mỏi chân không?"
+  },
+  {
+   "who": "",
+   "text": "Khải đã dựa vai vô đúng chỗ tróc sơn."
+  },
+  {
+   "who": "",
+   "text": "Xe cà phê đã đậy bạt."
+  },
+  {
+   "who": "Cô gái",
+   "text": "Ảnh giữ cái bảng tên. Bạn hỏi ảnh đi. Hỏi cho đàng hoàng."
+  },
+  {
+   "who": "",
+   "text": "Đầu hẻm dãy trọ."
+  },
+  {
+   "who": "Cô gái",
+   "text": "Bạn ăn cơm chưa?"
+  },
+  {
+   "choices": [
+    {
+     "text": "“Ai gọi quán lúc mười một giờ đêm?”",
+     "lines": [
+      {
+       "who": "Cô gái",
+       "text": "Người đó biết giờ tui về. Biết hơn mẹ tui."
+      }
+     ]
+    },
+    {
+     "text": "“Sao bữa đó xin ngủ nhờ?”",
+     "lines": [
+      {
+       "who": "Cô gái",
+       "text": "Bữa đó tui đứng ngoài hành lang hoài, không dám mở cửa phòng mình."
+      }
+     ]
+    },
+    {
+     "text": "“Ai làm bạn ra vậy?”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Cô nhìn Khải rất lâu."
+      },
+      {
+       "who": "Cô gái",
+       "text": "Bạn muốn nghe thiệt hông?"
+      },
+      {
+       "who": "",
+       "text": "Đèn đổi xanh."
+      },
+      {
+       "who": "Cô gái",
+       "text": "Chừng nào muốn thiệt thì hỏi."
+      }
+     ]
+    },
+    {
+     "text": "Đưa máy lên chụp",
+     "lines": [
+      {
+       "who": "",
+       "text": "Trong ảnh chỉ có vỉa hè ướt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "Cô đi vô hẻm. Khải quẹo theo: hẻm trống. Chỉ còn mùi sữa."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "base": "nurse_aodai",
+  "id": "linh_quan",
+  "name": "Linh",
+  "wear": {
+    "aoDai": null,
+    "belt": false,
+    "longSleeves": false,
+    "sleeve": 24,
+    "sleeveBand": 1.2,
+    "ease": 1.04,
+    "hem": 100,
+    "waist": null,
+    "collar": true,
+    "roundCollar": false,
+    "buttons": true,
+    "neckFront": 137.6,
+    "neckBack": 141.3,
+    "trouserFlare": 1.2,
+    "lines": null,
+    "stitches": null
+  },
+  "colors": {
+    "cloth": "#ece6da",
+    "clothShade": "#b9ae9f",
+    "trousers": "#34323c",
+    "trousersShade": "#23212a"
+  }
+}

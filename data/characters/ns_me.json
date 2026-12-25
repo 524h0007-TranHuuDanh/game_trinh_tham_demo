@@ -1,0 +1,35 @@
+{
+  "base": "sau",
+  "id": "ns_me",
+  "name": "Mẹ",
+  "shape": {
+    "build": 0.96,
+    "belly": 0.95,
+    "waist": 0.98,
+    "height": 0.89
+  },
+  "wear": {
+    "trouserEase": 1.5,
+    "trouserFlare": 1.1
+  },
+  "colors": {
+    "cloth": "#6a7a8a",
+    "clothShade": "#4c5966",
+    "shirt": "#6a7a8a",
+    "trousers": "#2f2a30",
+    "trousersShade": "#1f1b20",
+    "trim": "#4c5966"
+  },
+  "headMesh": {
+    "hair": {
+      "wig": {
+        "colour": "#6f686a",
+        "shade": "#544d50",
+        "shine": "#a29b9d",
+        "art": false
+      }
+    }
+  },
+  "act": "NGONG_KHACH",
+  "lines": []
+}

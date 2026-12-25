@@ -1,0 +1,273 @@
+{
+ "mark": "ngoi_lai",
+ "lines": [
+  {
+   "who": "",
+   "text": "Tiệc tàn mà chưa đứa nào chịu về. Hai đứa theo lên phòng, ngồi bệt dưới sàn với mấy lon còn lại."
+  },
+  {
+   "who": "An",
+   "text": "Ngồi chút nữa. Mai đằng nào tao cũng mở tiệm trễ."
+  },
+  {
+   "ask": {
+    "patience": 14,
+    "topics": [
+     {
+      "id": "truong",
+      "words": [
+       "trường",
+       "lớp",
+       "hồi đó",
+       "đi học",
+       "cấp ba"
+      ],
+      "lines": [
+       {
+        "who": "An",
+        "text": "Ba thằng đứng phạt ngoài hành lang nhiều hơn ngồi trong lớp."
+       },
+       {
+        "who": "Đức",
+        "text": "Tại mày. Tao toàn đứng ké."
+       }
+      ]
+     },
+     {
+      "id": "chu_nhiem",
+      "words": [
+       "chủ nhiệm",
+       "cô giáo",
+       "thầy",
+       "cô Hồng"
+      ],
+      "lines": [
+       {
+        "who": "An",
+        "text": "Bả kêu tên tao trước khi bả biết ai làm. Mà lần nào cũng trúng."
+       },
+       {
+        "who": "Đức",
+        "text": "Vì lần nào cũng là mày."
+       }
+      ]
+     },
+     {
+      "id": "ve_sinh",
+      "words": [
+       "nhà vệ sinh",
+       "vệ sinh",
+       "cầu tiêu",
+       "trốn"
+      ],
+      "lines": [
+       {
+        "who": "An",
+        "text": "Cái nhà vệ sinh sau trường, tao khóa trong đó hai tiết."
+       },
+       {
+        "who": "Đức",
+        "text": "Mày khóa tao trong đó. Mày đứng ngoài."
+       },
+       {
+        "who": "An",
+        "text": "Ờ ha."
+       }
+      ]
+     },
+     {
+      "id": "kinh",
+      "words": [
+       "kính",
+       "mắt kiếng",
+       "băng keo",
+       "gọng"
+      ],
+      "lines": [
+       {
+        "who": "Đức",
+        "text": "Cái gọng quấn băng keo tao đeo hai năm."
+       },
+       {
+        "who": "An",
+        "text": "Tại thằng Khải ngồi trúng."
+       },
+       {
+        "who": "Đức",
+        "text": "Nó đền tao bằng cuộn băng keo mới."
+       }
+      ]
+     },
+     {
+      "id": "nghe",
+      "words": [
+       "nghề",
+       "làm gì",
+       "công việc",
+       "tiệm",
+       "sửa xe",
+       "viết báo",
+       "stream"
+      ],
+      "lines": [
+       {
+        "who": "An",
+        "text": "Tao sửa xe, nó viết bài giật gân, mày ngồi nói chuyện một mình kiếm tiền."
+       },
+       {
+        "who": "Đức",
+        "text": "Trong ba đứa, chỉ có thằng sửa xe là làm việc có thiệt."
+       }
+      ]
+     },
+     {
+      "id": "go",
+      "words": [
+       "ba tiếng gõ",
+       "gõ bàn",
+       "ám hiệu",
+       "luật cũ"
+      ],
+      "lines": [
+       {
+        "who": "An",
+        "text": "Gõ ba cái là “tao đang không ổn, đừng hỏi”. Luật lớp Bốn."
+       },
+       {
+        "who": "Đức",
+        "text": "Sai. Là “đừng bỏ tao ở đây”."
+       },
+       {
+        "who": "An",
+        "text": "Hồi nào?"
+       },
+       {
+        "who": "Đức",
+        "text": "Hồi tao đặt ra."
+       }
+      ]
+     },
+     {
+      "id": "linh",
+      "words": [
+       "linh",
+       "người yêu",
+       "bồ cũ",
+       "con nhỏ"
+      ],
+      "lines": [
+       {
+        "who": "",
+        "text": "An thôi nhai. Đức rót bia cho đầy ly của Khải dù ly còn nguyên."
+       },
+       {
+        "who": "Đức",
+        "text": "Bữa nay sinh nhật. Nói chuyện khác.",
+        "act": "LAC_DAU",
+        "feel": "KHO_CHIU"
+       }
+      ]
+     }
+    ],
+    "gestures": [
+     {
+      "id": "gap",
+      "text": "Gắp đồ ăn cho An",
+      "mood": 1,
+      "lines": [
+       {
+        "who": "An",
+        "text": "Trời, nay biết gắp cho người ta. Già thiệt rồi."
+       }
+      ]
+     },
+     {
+      "id": "rot",
+      "text": "Rót cho Đức",
+      "mood": 1,
+      "lines": [
+       {
+        "who": "",
+        "text": "Đức lấy hai ngón gõ nhẹ lên mặt sàn, như cảm ơn ở quán. Rồi nó uống cạn."
+       }
+      ]
+     },
+     {
+      "id": "cung",
+      "text": "Cụng lon",
+      "lines": [
+       {
+        "who": "",
+        "text": "Ba cái lon cụng nhau, một cái móp."
+       },
+       {
+        "who": "An",
+        "text": "Dzô!"
+       }
+      ]
+     },
+     {
+      "id": "go_ban",
+      "text": "Gõ sàn ba cái",
+      "lines": [
+       {
+        "who": "",
+        "text": "An ngó xuống tay Khải, không hiểu."
+       },
+       {
+        "who": "",
+        "text": "Đức thì ngừng hẳn. Nó gõ lại hai cái, rồi chờ."
+       },
+       {
+        "who": "",
+        "text": "Khải không nhớ phải làm gì tiếp."
+       }
+      ]
+     }
+    ],
+    "vague": [
+     [
+      {
+       "who": "An",
+       "text": "Hả? Say rồi hả mày?"
+      }
+     ],
+     [
+      {
+       "who": "Đức",
+       "text": "Câu đó tao không biết trả lời."
+      }
+     ]
+    ],
+    "guard": [
+     {
+      "who": "Đức",
+      "text": "Thôi. Chuyện đó để bữa khác."
+     }
+    ],
+    "again": [
+     {
+      "who": "An",
+      "text": "Nãy nói rồi mà. Mày lãng tai hay muốn nghe lại?"
+     }
+    ],
+    "restless": [
+     {
+      "who": "",
+      "text": "An ngáp. Đức coi đồng hồ."
+     }
+    ],
+    "tired": [
+     {
+      "who": "An",
+      "text": "Thôi về. Mai còn mở tiệm."
+     },
+     {
+      "who": "Đức",
+      "text": "Tới nhà nhớ nhắn."
+     }
+    ]
+   }
+  }
+ ]
+}

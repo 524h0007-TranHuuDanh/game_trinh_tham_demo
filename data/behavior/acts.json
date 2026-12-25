@@ -1,0 +1,5116 @@
+{
+ "ngoi_ghe": {
+  "note": "Kéo ghế ra bằng một tay, vòng vào, vịn tay ghế ngồi xuống rồi nhích ghế vào bàn",
+  "steps": [
+   {
+    "seconds": 0.6,
+    "face": -80,
+    "root": [
+     52,
+     0,
+     -36
+    ],
+    "with": {
+     "torso": [
+      4,
+      5,
+      0
+     ],
+     "head": [
+      10,
+      0,
+      0
+     ],
+     "grip": 0.5
+    },
+    "handRight": "lung",
+    "look": "lung",
+    "mood": "MET_MOI"
+   },
+   {
+    "seconds": 0.8,
+    "root": [
+     58,
+     0,
+     -66
+    ],
+    "push": [
+     0,
+     -34
+    ],
+    "with": {
+     "torso": [
+      -3,
+      4,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.75
+    },
+    "handRight": "lung",
+    "look": "lung"
+   },
+   {
+    "walk": [
+     49,
+     -6
+    ]
+   },
+   {
+    "walk": [
+     14,
+     4
+    ]
+   },
+   {
+    "seconds": 0.55,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     3
+    ],
+    "with": {
+     "torso": [
+      6,
+      8,
+      -14
+     ],
+     "head": [
+      16,
+      -24,
+      0
+     ]
+    },
+    "look": "dem",
+    "settle": 0.15,
+    "pull": 0.2
+   },
+   {
+    "seconds": 0.55,
+    "hips": [
+     0,
+     76,
+     -22
+    ],
+    "with": {
+     "hips": 0.8,
+     "torso": [
+      30,
+      14,
+      0
+     ],
+     "head": [
+      -6,
+      0,
+      0
+     ],
+     "grip": 0.4,
+     "knees": 14
+    },
+    "stay": true,
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai",
+    "settle": 0.6,
+    "pull": 0.4
+   },
+   {
+    "seconds": 0.6,
+    "hips": "dem",
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      16,
+      12,
+      0
+     ],
+     "head": [
+      4,
+      0,
+      0
+     ],
+     "grip": 0.5
+    },
+    "stay": true,
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai",
+    "settle": 1,
+    "pull": 0.52
+   },
+   {
+    "seconds": 0.35,
+    "hips": "dem",
+    "with": {
+     "hips": 0.56,
+     "shift": -13,
+     "torso": [
+      2,
+      4,
+      0
+     ],
+     "head": [
+      6,
+      0,
+      0
+     ],
+     "grip": 0.5,
+     "knees": 26
+    },
+    "stay": true,
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai"
+   },
+   {
+    "seconds": 0.42,
+    "hips": "dem",
+    "push": [
+     0,
+     -16
+    ],
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      9,
+      6,
+      0
+     ],
+     "grip": 0.6
+    },
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai"
+   },
+   {
+    "seconds": 0.5,
+    "hips": "dem",
+    "push": [
+     0,
+     0
+    ],
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      5,
+      6,
+      0
+     ],
+     "grip": 0.5,
+     "handRight": "KNEE",
+     "handLeft": "KNEE"
+    },
+    "handRight": "tay_phai",
+    "handLeft": {
+     "at": [
+      23,
+      84,
+      12
+     ]
+    }
+   },
+   {
+    "seconds": 0.45,
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      5,
+      4,
+      0
+     ],
+     "handRight": "KNEE",
+     "handLeft": "KNEE"
+    },
+    "mood": "THO_DAI"
+   }
+  ]
+ },
+ "dung_ghe": {
+  "note": "Nhích ghế lùi, chống tay ghế đứng lên, vòng ra sau rồi hất ghế vào bằng một tay, ghế tự trôi nốt",
+  "steps": [
+   {
+    "seconds": 0.4,
+    "hips": "dem",
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      8,
+      10,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.5
+    },
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai",
+    "mood": "GANG_SUC"
+   },
+   {
+    "seconds": 0.3,
+    "hips": "dem",
+    "with": {
+     "hips": 0.56,
+     "shift": -13,
+     "torso": [
+      8,
+      10,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.6,
+     "knees": 30
+    },
+    "stay": true,
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai"
+   },
+   {
+    "seconds": 0.55,
+    "hips": "dem",
+    "push": [
+     0,
+     -34
+    ],
+    "with": {
+     "hips": 0.56,
+     "shift": -13,
+     "torso": [
+      2,
+      6,
+      0
+     ],
+     "grip": 0.6,
+     "knees": 28
+    },
+    "stay": true,
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai"
+   },
+   {
+    "seconds": 0.4,
+    "hips": "dem",
+    "with": {
+     "hips": 0.56,
+     "shift": -13,
+     "torso": [
+      26,
+      18,
+      0
+     ],
+     "head": [
+      -6,
+      0,
+      0
+     ],
+     "grip": 0.6,
+     "knees": 24
+    },
+    "footRight": [
+     -14,
+     9,
+     -10
+    ],
+    "footLeft": [
+     13,
+     9,
+     -5
+    ],
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai"
+   },
+   {
+    "seconds": 0.45,
+    "hips": [
+     0,
+     77,
+     -22
+    ],
+    "with": {
+     "hips": 0.8,
+     "torso": [
+      30,
+      14,
+      0
+     ],
+     "head": [
+      -10,
+      0,
+      0
+     ],
+     "grip": 0.4,
+     "knees": 14
+    },
+    "footRight": [
+     -14,
+     9,
+     -10
+    ],
+    "footLeft": [
+     13,
+     9,
+     -5
+    ],
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai",
+    "settle": 0.6,
+    "pull": 0.3
+   },
+   {
+    "seconds": 0.5,
+    "root": [
+     0,
+     0,
+     -4
+    ],
+    "face": 0,
+    "with": {
+     "torso": [
+      3,
+      2,
+      0
+     ]
+    },
+    "settle": 0.1,
+    "pull": 0.14,
+    "mood": "MET_MOI"
+   },
+   {
+    "walk": [
+     46,
+     -2
+    ]
+   },
+   {
+    "walk": [
+     60,
+     -58
+    ]
+   },
+   {
+    "walk": [
+     42,
+     -100
+    ]
+   },
+   {
+    "seconds": 0.42,
+    "face": -14,
+    "root": [
+     38,
+     0,
+     -104
+    ],
+    "with": {
+     "torso": [
+      3,
+      6,
+      0
+     ],
+     "head": [
+      14,
+      0,
+      0
+     ],
+     "grip": 0.4
+    },
+    "handRight": "lung",
+    "look": "lung",
+    "settle": 0,
+    "pull": 0.12
+   },
+   {
+    "seconds": 0.34,
+    "push": [
+     0,
+     -11
+    ],
+    "with": {
+     "torso": [
+      13,
+      7,
+      -12
+     ],
+     "head": [
+      12,
+      0,
+      0
+     ],
+     "grip": 0.3
+    },
+    "handRight": "lung",
+    "look": "lung"
+   },
+   {
+    "seconds": 0.6,
+    "push": [
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      2,
+      3,
+      0
+     ],
+     "head": [
+      10,
+      8,
+      0
+     ],
+     "handRight": [
+      0.1,
+      -0.8,
+      0.4
+     ],
+     "shoulders": -2
+    }
+   },
+   {
+    "seconds": 0.4,
+    "with": {}
+   }
+  ]
+ },
+ "dung_ghe_dap": {
+  "note": "Đứng lên, tay buông thõng nắm hờ, cúi nhìn cái ghế rồi hất chân đạp cho nó trôi vào bàn",
+  "steps": [
+   {
+    "seconds": 0.4,
+    "hips": "dem",
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      8,
+      10,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.5
+    },
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai",
+    "mood": "KHO_CHIU"
+   },
+   {
+    "seconds": 0.3,
+    "hips": "dem",
+    "with": {
+     "hips": 0.56,
+     "shift": -13,
+     "torso": [
+      8,
+      10,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.6,
+     "knees": 30
+    },
+    "stay": true,
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai"
+   },
+   {
+    "seconds": 0.55,
+    "hips": "dem",
+    "push": [
+     0,
+     -34
+    ],
+    "with": {
+     "hips": 0.56,
+     "shift": -13,
+     "torso": [
+      2,
+      6,
+      0
+     ],
+     "grip": 0.6,
+     "knees": 28
+    },
+    "stay": true,
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai"
+   },
+   {
+    "seconds": 0.4,
+    "hips": "dem",
+    "with": {
+     "hips": 0.56,
+     "shift": -13,
+     "torso": [
+      26,
+      18,
+      0
+     ],
+     "head": [
+      -6,
+      0,
+      0
+     ],
+     "grip": 0.6,
+     "knees": 24
+    },
+    "footRight": [
+     -14,
+     9,
+     -10
+    ],
+    "footLeft": [
+     13,
+     9,
+     -5
+    ],
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai"
+   },
+   {
+    "seconds": 0.45,
+    "hips": [
+     0,
+     77,
+     -22
+    ],
+    "with": {
+     "hips": 0.8,
+     "torso": [
+      30,
+      14,
+      0
+     ],
+     "head": [
+      -10,
+      0,
+      0
+     ],
+     "grip": 0.4,
+     "knees": 14
+    },
+    "footRight": [
+     -14,
+     9,
+     -10
+    ],
+    "footLeft": [
+     13,
+     9,
+     -5
+    ],
+    "handRight": "tay_phai",
+    "handLeft": "tay_trai",
+    "settle": 0.6,
+    "pull": 0.3
+   },
+   {
+    "seconds": 0.5,
+    "root": [
+     0,
+     0,
+     -4
+    ],
+    "face": 0,
+    "with": {
+     "torso": [
+      3,
+      2,
+      0
+     ]
+    },
+    "settle": 0.1,
+    "pull": 0.14
+   },
+   {
+    "walk": [
+     46,
+     -2
+    ]
+   },
+   {
+    "walk": [
+     60,
+     -58
+    ]
+   },
+   {
+    "walk": [
+     24,
+     -102
+    ]
+   },
+   {
+    "seconds": 0.45,
+    "face": 4,
+    "root": [
+     10,
+     0,
+     -104
+    ],
+    "with": {
+     "torso": [
+      2,
+      7,
+      0
+     ],
+     "head": [
+      18,
+      0,
+      0
+     ],
+     "handRight": [
+      0.17,
+      -0.94,
+      0.06
+     ],
+     "handLeft": [
+      0.17,
+      -0.94,
+      0.04
+     ],
+     "shoulders": -5,
+     "grip": 0.55
+    },
+    "settle": 0,
+    "pull": 0.45,
+    "mood": "BUC_BOI"
+   },
+   {
+    "seconds": 0.4,
+    "footRight": [
+     5,
+     21,
+     -85
+    ],
+    "with": {
+     "torso": [
+      -3,
+      7,
+      0
+     ],
+     "head": [
+      18,
+      0,
+      0
+     ],
+     "handRight": [
+      0.2,
+      -0.91,
+      0.16
+     ],
+     "handLeft": [
+      0.22,
+      -0.91,
+      -0.1
+     ],
+     "shoulders": -5,
+     "grip": 0.65,
+     "toeRight": -16,
+     "kneeRight": 8
+    },
+    "pull": 0.5
+   },
+   {
+    "seconds": 0.3,
+    "push": [
+     0,
+     -10
+    ],
+    "footRight": [
+     5,
+     19,
+     -59
+    ],
+    "with": {
+     "torso": [
+      -8,
+      8,
+      0
+     ],
+     "head": [
+      18,
+      0,
+      0
+     ],
+     "handRight": [
+      0.27,
+      -0.88,
+      -0.2
+     ],
+     "handLeft": [
+      0.24,
+      -0.86,
+      0.26
+     ],
+     "shoulders": -3,
+     "grip": 0.7,
+     "toeRight": -20
+    }
+   },
+   {
+    "seconds": 0.6,
+    "push": [
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      2,
+      5,
+      0
+     ],
+     "head": [
+      16,
+      -20,
+      0
+     ],
+     "handRight": [
+      0.17,
+      -0.94,
+      0
+     ],
+     "handLeft": [
+      0.17,
+      -0.94,
+      0.06
+     ],
+     "shoulders": -7,
+     "grip": 0.45
+    },
+    "pull": 0.12
+   },
+   {
+    "seconds": 0.5,
+    "with": {}
+   }
+  ],
+  "linger": 5
+ },
+ "len_giuong": {
+  "note": "Quay lưng, với tay tìm mép rồi ngồi xuống, thở một nhịp, chống tay nhấc từng chân lên, chống hai tay nhích mông vào giữa hai nhịp, hạ người qua khuỷu tay rồi mới duỗi chân",
+  "steps": [
+   {
+    "seconds": 0.7,
+    "face": 90,
+    "root": [
+     90,
+     0,
+     -14
+    ],
+    "with": {
+     "torso": [
+      5,
+      5,
+      -8
+     ],
+     "head": [
+      14,
+      24,
+      0
+     ]
+    },
+    "look": "mep",
+    "mood": "MET_MOI"
+   },
+   {
+    "seconds": 0.65,
+    "hips": [
+     72,
+     80,
+     -14
+    ],
+    "with": {
+     "hips": 0.8,
+     "torso": [
+      30,
+      12,
+      6
+     ],
+     "head": [
+      -6,
+      14,
+      0
+     ],
+     "grip": 0.1,
+     "knees": 12,
+     "handRight": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.2,
+       0.6
+      ]
+     }
+    },
+    "handLeft": {
+     "at": [
+      56,
+      52,
+      -50
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.45,
+      0,
+      -0.9
+     ]
+    },
+    "stay": true,
+    "settle": 0.6,
+    "pull": 0.3
+   },
+   {
+    "seconds": 0.45,
+    "root": [
+     63,
+     0,
+     -14
+    ],
+    "hips": [
+     51,
+     58.5,
+     -14
+    ],
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      15,
+      14,
+      0
+     ],
+     "head": [
+      4,
+      0,
+      0
+     ],
+     "grip": 0.1,
+     "handRight": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.2,
+       0.6
+      ]
+     }
+    },
+    "handLeft": {
+     "at": [
+      56,
+      52,
+      -50
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.45,
+      0,
+      -0.9
+     ]
+    },
+    "settle": 1,
+    "pull": 0.5
+   },
+   {
+    "seconds": 0.3,
+    "hips": [
+     51,
+     62.5,
+     -14
+    ],
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      10,
+      12,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.1,
+     "handRight": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.2,
+       0.6
+      ]
+     }
+    },
+    "handLeft": {
+     "at": [
+      56,
+      52,
+      -50
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.45,
+      0,
+      -0.9
+     ]
+    }
+   },
+   {
+    "seconds": 0.4,
+    "hips": [
+     51,
+     61.8,
+     -14
+    ],
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      11,
+      18,
+      0
+     ],
+     "head": [
+      14,
+      0,
+      0
+     ],
+     "handRight": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.2,
+       0.6
+      ]
+     },
+     "handLeft": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.2,
+       0.6
+      ]
+     },
+     "shoulders": -2
+    },
+    "handLeft": {
+     "at": [
+      64,
+      83,
+      -53
+     ]
+    }
+   },
+   {
+    "seconds": 0.65,
+    "hips": [
+     51,
+     61.5,
+     -14
+    ],
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      13,
+      24,
+      0
+     ],
+     "head": [
+      20,
+      0,
+      0
+     ],
+     "handRight": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.2,
+       0.6
+      ]
+     },
+     "handLeft": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.2,
+       0.6
+      ]
+     },
+     "shoulders": -4
+    },
+    "mood": "THO_DAI"
+   },
+   {
+    "seconds": 0.5,
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      12,
+      22,
+      0
+     ],
+     "head": [
+      17,
+      0,
+      0
+     ],
+     "handRight": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.2,
+       0.6
+      ]
+     },
+     "handLeft": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.2,
+       0.6
+      ]
+     },
+     "shoulders": -4
+    }
+   },
+   {
+    "seconds": 0.55,
+    "hips": [
+     50,
+     61.5,
+     -15
+    ],
+    "with": {
+     "hips": 0.56,
+     "back": 14,
+     "lie": -12,
+     "torso": [
+      6,
+      8,
+      -6
+     ],
+     "head": [
+      10,
+      -8,
+      8
+     ],
+     "grip": 0.1,
+     "knees": 14,
+     "handRight": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.2,
+       0.6
+      ]
+     }
+    },
+    "handLeft": {
+     "at": [
+      56,
+      52,
+      -50
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.45,
+      0,
+      -0.9
+     ]
+    },
+    "footRight": [
+     84,
+     34,
+     2
+    ],
+    "footLeft": [
+     83,
+     9,
+     -22
+    ],
+    "lift": 4
+   },
+   {
+    "seconds": 0.5,
+    "face": 56,
+    "hips": [
+     48,
+     62,
+     -16
+    ],
+    "root": [
+     46,
+     20,
+     -10
+    ],
+    "with": {
+     "hips": 0.6,
+     "back": 22,
+     "lie": -13,
+     "torso": [
+      6,
+      10,
+      -4
+     ],
+     "head": [
+      14,
+      -6,
+      9
+     ],
+     "grip": 0.1,
+     "knees": 14,
+     "handRight": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.2,
+       0.6
+      ]
+     }
+    },
+    "handLeft": {
+     "at": [
+      56,
+      52,
+      -50
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.45,
+      0,
+      -0.9
+     ]
+    },
+    "footRight": [
+     76,
+     63,
+     28
+    ],
+    "footLeft": [
+     86,
+     16,
+     -10
+    ],
+    "lift": 9,
+    "pull": 1
+   },
+   {
+    "seconds": 0.65,
+    "face": 22,
+    "hips": [
+     45,
+     61.5,
+     -17
+    ],
+    "root": [
+     42,
+     40,
+     -6
+    ],
+    "with": {
+     "hips": 0.6,
+     "back": 20,
+     "lie": -6,
+     "torso": [
+      8,
+      12,
+      0
+     ],
+     "head": [
+      14,
+      0,
+      4
+     ],
+     "grip": 0.1,
+     "knees": 12
+    },
+    "handRight": {
+     "at": [
+      16,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      56,
+      52,
+      -50
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.45,
+      0,
+      -0.9
+     ]
+    },
+    "footRight": [
+     50,
+     63,
+     44
+    ],
+    "footLeft": [
+     74,
+     64,
+     24
+    ],
+    "lift": 12,
+    "pull": 1.5
+   },
+   {
+    "seconds": 0.45,
+    "face": 10,
+    "hips": [
+     44,
+     61,
+     -17
+    ],
+    "root": [
+     40,
+     50,
+     -4
+    ],
+    "with": {
+     "hips": 0.6,
+     "back": 18,
+     "torso": [
+      8,
+      14,
+      0
+     ],
+     "head": [
+      14,
+      0,
+      0
+     ],
+     "grip": 0.1,
+     "knees": 12
+    },
+    "handRight": {
+     "at": [
+      16,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      58,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.5,
+      0,
+      -0.86
+     ]
+    },
+    "footRight": [
+     36,
+     63,
+     46
+    ],
+    "footLeft": [
+     58,
+     63,
+     40
+    ],
+    "lift": 7,
+    "pull": 1.8
+   },
+   {
+    "seconds": 0.32,
+    "face": 6,
+    "hips": [
+     33,
+     68,
+     -16
+    ],
+    "with": {
+     "hips": 0.7,
+     "back": 13,
+     "torso": [
+      14,
+      12,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.05,
+     "knees": 10,
+     "shoulders": 7
+    },
+    "handRight": {
+     "at": [
+      16,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      58,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.5,
+      0,
+      -0.86
+     ]
+    },
+    "mood": "GANG_SUC"
+   },
+   {
+    "seconds": 0.3,
+    "face": 4,
+    "hips": [
+     23,
+     60,
+     -16
+    ],
+    "root": [
+     20,
+     50,
+     -2
+    ],
+    "with": {
+     "hips": 0.65,
+     "back": 20,
+     "torso": [
+      9,
+      14,
+      0
+     ],
+     "head": [
+      14,
+      0,
+      0
+     ],
+     "grip": 0.1,
+     "knees": 11
+    },
+    "handRight": {
+     "at": [
+      16,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      58,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.5,
+      0,
+      -0.86
+     ]
+    }
+   },
+   {
+    "seconds": 0.45,
+    "hips": [
+     22,
+     61,
+     -16
+    ],
+    "with": {
+     "hips": 0.65,
+     "back": 20,
+     "torso": [
+      9,
+      14,
+      0
+     ],
+     "head": [
+      12,
+      0,
+      0
+     ],
+     "grip": 0.1,
+     "knees": 11
+    },
+    "handRight": {
+     "at": [
+      -26,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      33,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.5,
+      0,
+      -0.86
+     ]
+    },
+    "footRight": [
+     2,
+     62,
+     46
+    ],
+    "footLeft": [
+     26,
+     62,
+     42
+    ],
+    "lift": 7,
+    "pull": 1.9
+   },
+   {
+    "seconds": 0.32,
+    "face": 0,
+    "hips": [
+     12,
+     67.5,
+     -15
+    ],
+    "with": {
+     "hips": 0.7,
+     "back": 14,
+     "torso": [
+      14,
+      12,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.05,
+     "knees": 10,
+     "shoulders": 7
+    },
+    "handRight": {
+     "at": [
+      -26,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      33,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.5,
+      0,
+      -0.86
+     ]
+    },
+    "pull": 2
+   },
+   {
+    "seconds": 0.32,
+    "hips": [
+     4,
+     60,
+     -14
+    ],
+    "root": [
+     2,
+     50,
+     0
+    ],
+    "with": {
+     "hips": 0.65,
+     "back": 24,
+     "torso": [
+      8,
+      14,
+      0
+     ],
+     "head": [
+      14,
+      0,
+      0
+     ],
+     "grip": 0.1,
+     "knees": 11
+    },
+    "handRight": {
+     "at": [
+      -26,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      33,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.5,
+      0,
+      -0.86
+     ]
+    },
+    "mood": "THO_DAI",
+    "pull": 2
+   },
+   {
+    "seconds": 0.75,
+    "hips": [
+     2,
+     61,
+     -13
+    ],
+    "with": {
+     "hips": 0.8,
+     "back": 52,
+     "torso": [
+      8,
+      16,
+      0
+     ],
+     "head": [
+      26,
+      0,
+      0
+     ],
+     "grip": 0.15,
+     "knees": 12,
+     "shoulders": 6,
+     "handRight": {
+      "at": [
+       0.3,
+       -0.6,
+       0.3
+      ],
+      "elbow": [
+       0.5,
+       -0.3,
+       -1
+      ]
+     },
+     "handLeft": {
+      "at": [
+       0.3,
+       -0.6,
+       0.3
+      ],
+      "elbow": [
+       0.5,
+       -0.3,
+       -1
+      ]
+     }
+    },
+    "handRight": {
+     "at": [
+      -28,
+      51,
+      -34
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.3,
+      0,
+      0.95
+     ]
+    },
+    "handLeft": {
+     "at": [
+      32,
+      51,
+      -34
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.3,
+      0,
+      0.95
+     ]
+    },
+    "footRight": [
+     -9,
+     60.5,
+     48
+    ],
+    "footLeft": [
+     17,
+     61,
+     42
+    ],
+    "lift": 3,
+    "pull": 2
+   },
+   {
+    "seconds": 0.75,
+    "hips": [
+     0,
+     61,
+     -11
+    ],
+    "with": {
+     "hips": 0.95,
+     "back": 80,
+     "torso": [
+      2,
+      16,
+      0
+     ],
+     "head": [
+      20,
+      0,
+      0
+     ],
+     "grip": 0.2,
+     "knees": 14,
+     "handRight": {
+      "on": "BELLY",
+      "by": [
+       13,
+       13,
+       6
+      ]
+     },
+     "handLeft": {
+      "at": [
+       0.35,
+       -0.75,
+       0.1
+      ],
+      "elbow": [
+       0.7,
+       -0.4,
+       -0.6
+      ]
+     }
+    },
+    "handLeft": {
+     "at": [
+      32,
+      51,
+      -30
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.3,
+      0,
+      0.95
+     ]
+    },
+    "footRight": [
+     -11,
+     60.5,
+     62
+    ],
+    "footLeft": [
+     16,
+     61,
+     44
+    ]
+   },
+   {
+    "seconds": 0.7,
+    "root": [
+     0,
+     50,
+     0
+    ],
+    "pose": "Nằm tay trên bụng",
+    "with": {
+     "footLeft": [
+      3,
+      8,
+      1
+     ],
+     "head": [
+      8,
+      5,
+      0
+     ],
+     "handLeft": {
+      "on": "BELLY",
+      "by": [
+       0,
+       9,
+       6
+      ]
+     }
+    },
+    "mood": "THO_DAI"
+   },
+   {
+    "seconds": 0.7,
+    "pose": "Nằm tay trên bụng",
+    "with": {
+     "head": [
+      11,
+      -3,
+      0
+     ]
+    }
+   },
+   {
+    "seconds": 0.5,
+    "pose": "Nằm tay trên bụng"
+   }
+  ]
+ },
+ "xuong_giuong": {
+  "note": "Ngóc đầu, chống hai khuỷu ngồi dậy, thở một nhịp, chống tay nhích mông ra mép, thả từng chân xuống sàn, ngồi một nhịp rồi đổ người ra trước mà đứng",
+  "steps": [
+   {
+    "seconds": 0.45,
+    "pose": "Nằm tay trên bụng",
+    "with": {
+     "head": [
+      20,
+      0,
+      0
+     ],
+     "footRight": [
+      2,
+      11,
+      2
+     ],
+     "footLeft": [
+      3,
+      4,
+      0
+     ],
+     "handRight": {
+      "on": "BELLY",
+      "by": [
+       15,
+       8,
+       5
+      ]
+     }
+    },
+    "mood": "MET_MOI"
+   },
+   {
+    "seconds": 0.5,
+    "hips": [
+     0,
+     61,
+     -11
+    ],
+    "root": [
+     0,
+     50,
+     0
+    ],
+    "with": {
+     "hips": 0.95,
+     "back": 78,
+     "torso": [
+      6,
+      16,
+      0
+     ],
+     "head": [
+      28,
+      0,
+      0
+     ],
+     "grip": 0.2,
+     "knees": 14,
+     "handRight": {
+      "at": [
+       0.3,
+       -0.6,
+       0.3
+      ],
+      "elbow": [
+       0.5,
+       -0.3,
+       -1
+      ]
+     },
+     "handLeft": {
+      "at": [
+       0.3,
+       -0.6,
+       0.3
+      ],
+      "elbow": [
+       0.5,
+       -0.3,
+       -1
+      ]
+     }
+    },
+    "handRight": {
+     "at": [
+      -28,
+      51,
+      -34
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.3,
+      0,
+      0.95
+     ]
+    },
+    "handLeft": {
+     "at": [
+      32,
+      51,
+      -34
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.3,
+      0,
+      0.95
+     ]
+    },
+    "footRight": [
+     -9,
+     60.5,
+     50
+    ],
+    "footLeft": [
+     16,
+     61,
+     60
+    ],
+    "lift": 4
+   },
+   {
+    "seconds": 0.5,
+    "hips": [
+     1,
+     61,
+     -12
+    ],
+    "with": {
+     "hips": 0.8,
+     "back": 52,
+     "torso": [
+      14,
+      18,
+      0
+     ],
+     "head": [
+      26,
+      0,
+      0
+     ],
+     "grip": 0.15,
+     "knees": 12,
+     "shoulders": 7,
+     "handRight": {
+      "at": [
+       0.3,
+       -0.6,
+       0.3
+      ],
+      "elbow": [
+       0.5,
+       -0.3,
+       -1
+      ]
+     },
+     "handLeft": {
+      "at": [
+       0.3,
+       -0.6,
+       0.3
+      ],
+      "elbow": [
+       0.5,
+       -0.3,
+       -1
+      ]
+     }
+    },
+    "handRight": {
+     "at": [
+      -28,
+      51,
+      -34
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.3,
+      0,
+      0.95
+     ]
+    },
+    "handLeft": {
+     "at": [
+      32,
+      51,
+      -34
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.3,
+      0,
+      0.95
+     ]
+    },
+    "footRight": [
+     -8,
+     60.5,
+     46
+    ],
+    "footLeft": [
+     17,
+     61,
+     44
+    ],
+    "lift": 4,
+    "mood": "GANG_SUC",
+    "pull": 1.9
+   },
+   {
+    "seconds": 0.55,
+    "hips": [
+     2,
+     61,
+     -13
+    ],
+    "with": {
+     "hips": 0.65,
+     "back": 18,
+     "torso": [
+      14,
+      18,
+      0
+     ],
+     "head": [
+      18,
+      0,
+      0
+     ],
+     "grip": 0.1,
+     "knees": 12
+    },
+    "handRight": {
+     "at": [
+      -26,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      33,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.5,
+      0,
+      -0.86
+     ]
+    },
+    "footRight": [
+     -7,
+     62,
+     48
+    ],
+    "footLeft": [
+     20,
+     62,
+     44
+    ],
+    "lift": 5,
+    "pull": 2
+   },
+   {
+    "seconds": 0.35,
+    "hips": [
+     2,
+     61,
+     -13
+    ],
+    "with": {
+     "hips": 0.65,
+     "back": 16,
+     "torso": [
+      12,
+      22,
+      0
+     ],
+     "head": [
+      22,
+      0,
+      0
+     ],
+     "grip": 0.1,
+     "knees": 12,
+     "shoulders": -3
+    },
+    "handRight": {
+     "at": [
+      -26,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      33,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.5,
+      0,
+      -0.86
+     ]
+    },
+    "mood": "THO_DAI"
+   },
+   {
+    "seconds": 0.5,
+    "face": 12,
+    "hips": [
+     4,
+     61,
+     -14
+    ],
+    "with": {
+     "hips": 0.65,
+     "back": 18,
+     "torso": [
+      10,
+      14,
+      0
+     ],
+     "head": [
+      10,
+      14,
+      0
+     ],
+     "grip": 0.1,
+     "knees": 12
+    },
+    "handRight": {
+     "at": [
+      -26,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      48,
+      51,
+      -38
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.5,
+      0,
+      -0.86
+     ]
+    },
+    "footRight": [
+     -4,
+     62,
+     48
+    ],
+    "footLeft": [
+     46,
+     63,
+     42
+    ],
+    "lift": 8
+   },
+   {
+    "seconds": 0.32,
+    "face": 22,
+    "hips": [
+     17,
+     68,
+     -15
+    ],
+    "root": [
+     18,
+     50,
+     -3
+    ],
+    "with": {
+     "hips": 0.7,
+     "back": 12,
+     "torso": [
+      15,
+      12,
+      0
+     ],
+     "head": [
+      6,
+      10,
+      0
+     ],
+     "grip": 0.05,
+     "knees": 10,
+     "shoulders": 7
+    },
+    "handRight": {
+     "at": [
+      -26,
+      51,
+      -40
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      48,
+      51,
+      -38
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.5,
+      0,
+      -0.86
+     ]
+    },
+    "footRight": [
+     4,
+     62,
+     48
+    ],
+    "lift": 0,
+    "pull": 2,
+    "mood": "GANG_SUC"
+   },
+   {
+    "seconds": 0.3,
+    "face": 30,
+    "hips": [
+     29,
+     60,
+     -16
+    ],
+    "root": [
+     30,
+     46,
+     -5
+    ],
+    "with": {
+     "hips": 0.65,
+     "back": 18,
+     "torso": [
+      9,
+      14,
+      0
+     ],
+     "head": [
+      10,
+      6,
+      0
+     ],
+     "grip": 0.1,
+     "knees": 12
+    },
+    "handRight": {
+     "at": [
+      3,
+      51.4,
+      -42.5
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      48,
+      51,
+      -38
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.5,
+      0,
+      -0.86
+     ]
+    },
+    "footRight": [
+     30,
+     63,
+     46
+    ],
+    "footLeft": [
+     62,
+     63,
+     38
+    ],
+    "lift": 7,
+    "pull": 1.8
+   },
+   {
+    "seconds": 0.5,
+    "face": 55,
+    "hips": [
+     38,
+     63,
+     -16
+    ],
+    "root": [
+     44,
+     24,
+     -9
+    ],
+    "with": {
+     "hips": 0.62,
+     "back": 18,
+     "lie": 4,
+     "torso": [
+      8,
+      12,
+      0
+     ],
+     "head": [
+      12,
+      4,
+      0
+     ],
+     "grip": 0.1,
+     "knees": 13
+    },
+    "handRight": {
+     "at": [
+      3,
+      51.4,
+      -42.5
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "handLeft": {
+     "at": [
+      48,
+      51,
+      -38
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      0.5,
+      0,
+      -0.86
+     ]
+    },
+    "footRight": [
+     68,
+     63,
+     32
+    ],
+    "footLeft": [
+     88,
+     40,
+     2
+    ],
+    "lift": 7,
+    "pull": 1.3
+   },
+   {
+    "seconds": 0.5,
+    "face": 84,
+    "hips": [
+     48,
+     61,
+     -15
+    ],
+    "root": [
+     58,
+     8,
+     -12
+    ],
+    "with": {
+     "hips": 0.58,
+     "back": 12,
+     "lie": 3,
+     "torso": [
+      8,
+      12,
+      0
+     ],
+     "head": [
+      12,
+      0,
+      0
+     ],
+     "grip": 0.1,
+     "knees": 14,
+     "handLeft": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.6,
+       0.6
+      ]
+     }
+    },
+    "handRight": {
+     "at": [
+      3,
+      51.4,
+      -42.5
+     ],
+     "into": [
+      0,
+      -1,
+      0
+     ],
+     "fingers": [
+      -0.5,
+      0,
+      -0.86
+     ]
+    },
+    "footRight": [
+     84,
+     34,
+     8
+    ],
+    "footLeft": [
+     83,
+     9,
+     -22
+    ],
+    "lift": 6,
+    "pull": 0.8
+   },
+   {
+    "seconds": 0.5,
+    "face": 90,
+    "root": [
+     63,
+     0,
+     -14
+    ],
+    "hips": [
+     51,
+     60,
+     -14
+    ],
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      11,
+      20,
+      0
+     ],
+     "head": [
+      16,
+      0,
+      0
+     ],
+     "handLeft": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.6,
+       0.6
+      ]
+     },
+     "handRight": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.6,
+       0.6
+      ]
+     },
+     "shoulders": -3
+    },
+    "pull": 0.5,
+    "mood": "THO_DAI"
+   },
+   {
+    "seconds": 0.6,
+    "hips": [
+     51,
+     61.5,
+     -14
+    ],
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      12,
+      24,
+      0
+     ],
+     "head": [
+      20,
+      0,
+      0
+     ],
+     "handRight": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.6,
+       0.6
+      ]
+     },
+     "handLeft": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.6,
+       0.6
+      ]
+     },
+     "shoulders": -4
+    }
+   },
+   {
+    "seconds": 0.45,
+    "hips": [
+     54,
+     61.5,
+     -14
+    ],
+    "with": {
+     "hips": 0.56,
+     "shift": -13,
+     "torso": [
+      32,
+      16,
+      0
+     ],
+     "head": [
+      -10,
+      0,
+      0
+     ],
+     "grip": 0.1,
+     "knees": 20,
+     "handRight": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.6,
+       0.6
+      ]
+     },
+     "handLeft": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.6,
+       0.6
+      ]
+     }
+    },
+    "footRight": [
+     80,
+     9,
+     -6
+    ],
+    "footLeft": [
+     83,
+     9,
+     -22
+    ]
+   },
+   {
+    "seconds": 0.5,
+    "hips": [
+     70,
+     78,
+     -14
+    ],
+    "with": {
+     "hips": 0.8,
+     "torso": [
+      30,
+      14,
+      0
+     ],
+     "head": [
+      -10,
+      0,
+      0
+     ],
+     "knees": 12,
+     "handRight": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.6,
+       0.6
+      ]
+     },
+     "handLeft": {
+      "on": "KNEE",
+      "by": [
+       0,
+       1.6,
+       0.6
+      ]
+     }
+    },
+    "stay": true,
+    "settle": 0.6,
+    "pull": 0.3,
+    "mood": "GANG_SUC"
+   },
+   {
+    "seconds": 0.6,
+    "root": [
+     89,
+     0,
+     -14
+    ],
+    "face": 90,
+    "with": {
+     "torso": [
+      4,
+      3,
+      0
+     ],
+     "handRight": [
+      0.13,
+      -0.84,
+      0.47
+     ],
+     "handLeft": [
+      0.13,
+      -0.84,
+      0.45
+     ]
+    },
+    "settle": 0,
+    "pull": 0.12,
+    "mood": "MET_MOI"
+   },
+   {
+    "seconds": 0.45,
+    "with": {}
+   }
+  ]
+ },
+ "cham": {
+  "note": "Với tay bấm vào một chỗ",
+  "steps": [
+   {
+    "seconds": 0.5,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      3,
+      2,
+      0
+     ],
+     "pointRight": 0.8,
+     "grip": 0.4
+    },
+    "handRight": "tay",
+    "look": "tay"
+   },
+   {
+    "seconds": 0.22,
+    "with": {
+     "torso": [
+      4,
+      3,
+      0
+     ],
+     "pointRight": 0.95,
+     "grip": 0.5
+    },
+    "handRight": "tay",
+    "look": "tay",
+    "use": true,
+    "when": 0.5
+   },
+   {
+    "seconds": 0.4,
+    "with": {}
+   }
+  ]
+ },
+ "keo_rem": {
+  "note": "Nắm mép rèm kéo ngang",
+  "steps": [
+   {
+    "seconds": 0.55,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      2,
+      2,
+      0
+     ],
+     "grip": 0.3
+    },
+    "handRight": "tay",
+    "look": "tay"
+   },
+   {
+    "seconds": 0.15,
+    "with": {
+     "torso": [
+      2,
+      2,
+      0
+     ],
+     "grip": 0.9
+    },
+    "handRight": "tay",
+    "look": "tay"
+   },
+   {
+    "seconds": 0.7,
+    "with": {
+     "torso": [
+      2,
+      2,
+      8
+     ],
+     "grip": 0.9
+    },
+    "handRight": "tay_2",
+    "look": "tay_2",
+    "use": true,
+    "when": 0.55
+   },
+   {
+    "seconds": 0.45,
+    "with": {}
+   }
+  ]
+ },
+ "lay_sach": {
+  "note": "Rút một cuốn khỏi kệ rồi đưa lại gần xem",
+  "steps": [
+   {
+    "seconds": 0.65,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      6,
+      8,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.2
+    },
+    "handRight": "tay",
+    "look": "tay"
+   },
+   {
+    "seconds": 0.2,
+    "with": {
+     "torso": [
+      6,
+      8,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.6
+    },
+    "handRight": "tay",
+    "look": "tay",
+    "take": "right",
+    "when": 0.6
+   },
+   {
+    "seconds": 0.7,
+    "with": {
+     "torso": [
+      2,
+      8,
+      0
+     ],
+     "head": [
+      20,
+      0,
+      0
+     ],
+     "handRight": [
+      0.02,
+      -0.38,
+      0.55
+     ],
+     "handLeft": [
+      -0.12,
+      -0.42,
+      0.55
+     ],
+     "grip": 0.55
+    },
+    "use": true
+   },
+   {
+    "seconds": 0.3,
+    "with": {
+     "torso": [
+      2,
+      8,
+      0
+     ],
+     "head": [
+      20,
+      0,
+      0
+     ],
+     "handRight": [
+      0.02,
+      -0.38,
+      0.55
+     ],
+     "handLeft": [
+      -0.12,
+      -0.42,
+      0.55
+     ],
+     "grip": 0.55
+    }
+   }
+  ]
+ },
+ "nhin": {
+  "note": "Quay về phía một vật và ngước nhìn",
+  "steps": [
+   {
+    "seconds": 0.55,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      1,
+      0,
+      0
+     ],
+     "handRight": "CHIN",
+     "handLeft": "BELLY"
+    },
+    "look": "tay"
+   },
+   {
+    "seconds": 0.35,
+    "with": {
+     "torso": [
+      2,
+      2,
+      0
+     ],
+     "handRight": "CHIN",
+     "handLeft": "BELLY"
+    },
+    "look": "tay",
+    "use": true
+   },
+   {
+    "seconds": 0.4,
+    "with": {}
+   }
+  ]
+ },
+ "cam_len": {
+  "note": "Với tay nhấc món đồ lên",
+  "parts": [
+   "HAND_RIGHT",
+   "TORSO",
+   "HEAD"
+  ],
+  "steps": [
+   {
+    "seconds": 0.6,
+    "with": {
+     "torso": [
+      12,
+      12,
+      0
+     ],
+     "head": [
+      10,
+      0,
+      0
+     ],
+     "grip": 0.15
+    },
+    "handRight": "vat",
+    "look": "vat"
+   },
+   {
+    "seconds": 0.22,
+    "with": {
+     "torso": [
+      12,
+      12,
+      0
+     ],
+     "head": [
+      10,
+      0,
+      0
+     ],
+     "grip": 0.5
+    },
+    "handRight": "vat",
+    "look": "vat",
+    "take": "right",
+    "when": 0.7
+   },
+   {
+    "seconds": 0.55,
+    "with": {
+     "torso": [
+      8,
+      20,
+      0
+     ],
+     "head": [
+      22,
+      3,
+      0
+     ],
+     "handRight": [
+      0.02,
+      -0.36,
+      0.6
+     ],
+     "grip": 0.45
+    }
+   }
+  ]
+ },
+ "ngam_anh": {
+  "note": "Đưa ảnh đang cầm lên trước mặt, nhìn một lúc",
+  "parts": [
+   "HAND_RIGHT",
+   "TORSO",
+   "HEAD"
+  ],
+  "steps": [
+   {
+    "seconds": 0.8,
+    "with": {
+     "torso": [
+      2,
+      6,
+      0
+     ],
+     "head": [
+      15,
+      -4,
+      0
+     ],
+     "handRight": {
+      "at": [
+       -0.04,
+       0.04,
+       0.5
+      ],
+      "facing": "EYES"
+     },
+     "grip": 0.5
+    }
+   },
+   {
+    "seconds": 1.8,
+    "with": {
+     "torso": [
+      2,
+      7,
+      0
+     ],
+     "head": [
+      17,
+      -6,
+      0
+     ],
+     "handRight": {
+      "at": [
+       -0.04,
+       0.03,
+       0.49
+      ],
+      "facing": "EYES"
+     },
+     "grip": 0.5
+    }
+   }
+  ]
+ },
+ "dat_xuong": {
+  "note": "Đặt món đồ về chỗ cũ",
+  "parts": [
+   "HAND_RIGHT",
+   "TORSO",
+   "HEAD"
+  ],
+  "steps": [
+   {
+    "seconds": 0.6,
+    "with": {
+     "torso": [
+      12,
+      12,
+      0
+     ],
+     "head": [
+      12,
+      0,
+      0
+     ],
+     "grip": 0.45
+    },
+    "handRight": "vat",
+    "look": "vat"
+   },
+   {
+    "seconds": 0.22,
+    "with": {
+     "torso": [
+      12,
+      12,
+      0
+     ],
+     "head": [
+      12,
+      0,
+      0
+     ],
+     "grip": 0.15
+    },
+    "handRight": "vat",
+    "look": "vat",
+    "put": "right",
+    "when": 0.6
+   },
+   {
+    "seconds": 0.4,
+    "with": {
+     "torso": [
+      4,
+      6,
+      0
+     ],
+     "grip": 0.2
+    }
+   }
+  ]
+ },
+ "moc_tui": {
+  "note": "Móc món đồ trong túi quần ra",
+  "parts": [
+   "HAND_RIGHT",
+   "HEAD"
+  ],
+  "steps": [
+   {
+    "seconds": 0.45,
+    "with": {
+     "handRight": "POCKET",
+     "head": [
+      14,
+      -10,
+      0
+     ],
+     "grip": 0.3
+    }
+   },
+   {
+    "seconds": 0.25,
+    "with": {
+     "handRight": "POCKET",
+     "head": [
+      14,
+      -10,
+      0
+     ],
+     "grip": 0.6
+    },
+    "take": "right"
+   },
+   {
+    "seconds": 0.5,
+    "with": {
+     "handRight": [
+      0.02,
+      -0.36,
+      0.58
+     ],
+     "head": [
+      20,
+      0,
+      0
+     ],
+     "grip": 0.5
+    }
+   }
+  ]
+ },
+ "cat_tui": {
+  "note": "Cất món đồ vào túi quần",
+  "parts": [
+   "HAND_RIGHT",
+   "HEAD"
+  ],
+  "steps": [
+   {
+    "seconds": 0.5,
+    "with": {
+     "handRight": "POCKET",
+     "head": [
+      12,
+      -10,
+      0
+     ],
+     "grip": 0.55
+    }
+   },
+   {
+    "seconds": 0.2,
+    "with": {
+     "handRight": "POCKET",
+     "head": [
+      12,
+      -10,
+      0
+     ],
+     "grip": 0.3
+    },
+    "put": "right",
+    "when": 0.5
+   },
+   {
+    "seconds": 0.35,
+    "with": {}
+   }
+  ]
+ },
+ "cham_thuoc": {
+  "note": "Móc điếu thuốc, ngậm vào môi, che tay bật lửa",
+  "parts": [
+   "HAND_RIGHT",
+   "HAND_LEFT",
+   "HEAD"
+  ],
+  "steps": [
+   {
+    "seconds": 0.45,
+    "with": {
+     "handRight": "POCKET",
+     "handLeft": "POCKET",
+     "head": [
+      14,
+      0,
+      0
+     ],
+     "grip": 0.4
+    }
+   },
+   {
+    "seconds": 0.2,
+    "with": {
+     "handRight": "POCKET",
+     "handLeft": "POCKET",
+     "head": [
+      14,
+      0,
+      0
+     ],
+     "point": 0.8,
+     "grip": 0.6
+    },
+    "take": "right"
+   },
+   {
+    "seconds": 0.6,
+    "with": {
+     "handRight": "MOUTH",
+     "handLeft": "POCKET",
+     "head": [
+      10,
+      0,
+      0
+     ],
+     "point": 0.8,
+     "grip": 0.6
+    },
+    "take": "left:bat_lua",
+    "when": 0.1
+   },
+   {
+    "seconds": 0.45,
+    "with": {
+     "handRight": "MOUTH",
+     "handLeft": "CHIN",
+     "head": [
+      16,
+      4,
+      0
+     ],
+     "point": 0.8,
+     "grip": 0.6
+    }
+   },
+   {
+    "seconds": 0.55,
+    "with": {
+     "handRight": "MOUTH",
+     "handLeft": "CHIN",
+     "head": [
+      17,
+      4,
+      0
+     ],
+     "point": 0.8,
+     "grip": 0.6
+    }
+   },
+   {
+    "seconds": 0.5,
+    "with": {
+     "handRight": "MOUTH",
+     "handLeft": "POCKET",
+     "head": [
+      2,
+      0,
+      0
+     ],
+     "point": 0.8,
+     "grip": 0.6
+    },
+    "put": "left",
+    "when": 0.9
+   }
+  ]
+ },
+ "dap_tan": {
+  "note": "Với tay dụi thuốc vào gạt tàn",
+  "parts": [
+   "HAND_RIGHT",
+   "TORSO",
+   "HEAD"
+  ],
+  "steps": [
+   {
+    "seconds": 0.65,
+    "with": {
+     "torso": [
+      12,
+      12,
+      0
+     ],
+     "head": [
+      12,
+      0,
+      0
+     ],
+     "point": 0.8,
+     "grip": 0.6
+    },
+    "handRight": "vat",
+    "look": "vat"
+   },
+   {
+    "seconds": 0.45,
+    "with": {
+     "torso": [
+      13,
+      13,
+      0
+     ],
+     "head": [
+      13,
+      0,
+      0
+     ],
+     "point": 0.8,
+     "grip": 0.7
+    },
+    "handRight": "vat",
+    "look": "vat",
+    "put": "right"
+   },
+   {
+    "seconds": 0.4,
+    "with": {
+     "torso": [
+      4,
+      6,
+      0
+     ]
+    }
+   }
+  ]
+ },
+ "quay_ve": {
+  "note": "Quay người về phía món đồ sắp cầm hay đặt",
+  "steps": [
+   {
+    "seconds": 0.5,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      2,
+      0,
+      0
+     ]
+    }
+   }
+  ]
+ },
+ "nhac_ly": {
+  "note": "Nắm thân ly nhấc lên, giữ cho ly đứng thẳng",
+  "parts": [
+   "HAND_RIGHT",
+   "TORSO",
+   "HEAD"
+  ],
+  "steps": [
+   {
+    "seconds": 0.65,
+    "with": {
+     "torso": [
+      12,
+      10,
+      0
+     ],
+     "head": [
+      12,
+      0,
+      0
+     ],
+     "grip": 0.15
+    },
+    "handRight": "vat",
+    "look": "vat"
+   },
+   {
+    "seconds": 0.28,
+    "with": {
+     "torso": [
+      12,
+      10,
+      0
+     ],
+     "head": [
+      12,
+      0,
+      0
+     ],
+     "grip": 0.55
+    },
+    "handRight": "vat",
+    "look": "vat",
+    "take": "right",
+    "when": 0.75
+   },
+   {
+    "seconds": 0.75,
+    "with": {
+     "torso": [
+      2,
+      4,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "handRight": {
+      "at": [
+       -0.02,
+       -0.5,
+       0.42
+      ],
+      "level": 0
+     },
+     "grip": 0.55
+    }
+   }
+  ]
+ },
+ "dat_ly": {
+  "note": "Đặt ly xuống, buông nhẹ",
+  "parts": [
+   "HAND_RIGHT",
+   "TORSO",
+   "HEAD"
+  ],
+  "steps": [
+   {
+    "seconds": 0.75,
+    "with": {
+     "torso": [
+      12,
+      10,
+      0
+     ],
+     "head": [
+      12,
+      0,
+      0
+     ],
+     "grip": 0.55
+    },
+    "handRight": "vat",
+    "look": "vat"
+   },
+   {
+    "seconds": 0.3,
+    "with": {
+     "torso": [
+      12,
+      10,
+      0
+     ],
+     "head": [
+      12,
+      0,
+      0
+     ],
+     "grip": 0.15
+    },
+    "handRight": "vat",
+    "look": "vat",
+    "put": "right",
+    "when": 0.4
+   },
+   {
+    "seconds": 0.45,
+    "with": {
+     "torso": [
+      3,
+      3,
+      0
+     ],
+     "grip": 0.2
+    }
+   }
+  ]
+ },
+ "ra_cua_so": {
+  "note": "Đứng nép bên cửa sổ, nhìn ra ngoài",
+  "steps": [
+   {
+    "seconds": 0.9,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "pose": "Cầm ly",
+    "with": {
+     "hips": 1,
+     "torso": [
+      2,
+      0,
+      0
+     ],
+     "head": [
+      5,
+      -4,
+      2
+     ],
+     "footRight": [
+      -1,
+      0,
+      3
+     ],
+     "footLeft": [
+      -1,
+      0,
+      -3
+     ]
+    },
+    "mood": "SUY_TU"
+   }
+  ]
+ },
+ "roi_cua_so": {
+  "note": "Thôi ngắm, quay vào phòng",
+  "steps": [
+   {
+    "seconds": 0.5,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      3,
+      0,
+      0
+     ],
+     "head": [
+      10,
+      0,
+      0
+     ]
+    },
+    "mood": "THO_DAI"
+   },
+   {
+    "seconds": 0.4,
+    "face": -40,
+    "with": {}
+   }
+  ],
+  "linger": 2
+ },
+ "nhac_thu": {
+  "note": "Cúi xuống nhấc thú bông trên giường lên",
+  "parts": [
+   "HAND_RIGHT",
+   "TORSO",
+   "HEAD"
+  ],
+  "steps": [
+   {
+    "seconds": 0.7,
+    "with": {
+     "torso": [
+      52,
+      8,
+      0
+     ],
+     "head": [
+      4,
+      0,
+      0
+     ],
+     "hips": 0.82,
+     "kneeRight": 34,
+     "kneeLeft": 34,
+     "grip": 0.15
+    },
+    "handRight": "vat",
+    "look": "vat"
+   },
+   {
+    "seconds": 0.3,
+    "with": {
+     "torso": [
+      52,
+      8,
+      0
+     ],
+     "head": [
+      4,
+      0,
+      0
+     ],
+     "hips": 0.82,
+     "kneeRight": 34,
+     "kneeLeft": 34,
+     "grip": 0.5
+    },
+    "handRight": "vat",
+    "look": "vat",
+    "take": "right",
+    "when": 0.7
+   },
+   {
+    "seconds": 0.8,
+    "with": {
+     "torso": [
+      2,
+      5,
+      0
+     ],
+     "head": [
+      16,
+      -4,
+      0
+     ],
+     "handRight": {
+      "at": [
+       -0.06,
+       -0.16,
+       0.46
+      ],
+      "facing": "EYES"
+     },
+     "grip": 0.5
+    }
+   }
+  ]
+ },
+ "ngam_thu": {
+  "note": "Cầm thú bông xoay qua xoay lại ngắm",
+  "parts": [
+   "HAND_RIGHT",
+   "TORSO",
+   "HEAD"
+  ],
+  "steps": [
+   {
+    "seconds": 1.6,
+    "with": {
+     "torso": [
+      2,
+      5,
+      0
+     ],
+     "head": [
+      16,
+      -4,
+      0
+     ],
+     "handRight": {
+      "at": [
+       -0.06,
+       -0.1,
+       0.46
+      ],
+      "facing": "EYES"
+     },
+     "grip": 0.5
+    }
+   },
+   {
+    "seconds": 1.1,
+    "with": {
+     "torso": [
+      2,
+      5,
+      0
+     ],
+     "head": [
+      12,
+      -14,
+      6
+     ],
+     "handRight": {
+      "at": [
+       -0.24,
+       -0.12,
+       0.44
+      ],
+      "facing": "EYES"
+     },
+     "grip": 0.5
+    }
+   },
+   {
+    "seconds": 1.4,
+    "with": {
+     "torso": [
+      2,
+      5,
+      0
+     ],
+     "head": [
+      14,
+      8,
+      -9
+     ],
+     "handRight": {
+      "at": [
+       0.1,
+       -0.12,
+       0.44
+      ],
+      "facing": "EYES"
+     },
+     "grip": 0.5
+    }
+   },
+   {
+    "seconds": 1.6,
+    "with": {
+     "torso": [
+      2,
+      5,
+      0
+     ],
+     "head": [
+      20,
+      -3,
+      4
+     ],
+     "handRight": {
+      "at": [
+       -0.04,
+       -0.02,
+       0.34
+      ],
+      "facing": "EYES"
+     },
+     "grip": 0.5
+    }
+   },
+   {
+    "seconds": 1.8,
+    "with": {
+     "torso": [
+      2,
+      5,
+      0
+     ],
+     "head": [
+      16,
+      -4,
+      0
+     ],
+     "handRight": {
+      "at": [
+       -0.06,
+       -0.14,
+       0.46
+      ],
+      "facing": "EYES"
+     },
+     "grip": 0.5
+    }
+   }
+  ]
+ },
+ "dat_thu": {
+  "note": "Đặt thú bông về lại giường",
+  "parts": [
+   "HAND_RIGHT",
+   "TORSO",
+   "HEAD"
+  ],
+  "steps": [
+   {
+    "seconds": 0.8,
+    "with": {
+     "torso": [
+      52,
+      8,
+      0
+     ],
+     "head": [
+      4,
+      0,
+      0
+     ],
+     "hips": 0.82,
+     "kneeRight": 34,
+     "kneeLeft": 34,
+     "grip": 0.5
+    },
+    "handRight": "vat",
+    "look": "vat"
+   },
+   {
+    "seconds": 0.3,
+    "with": {
+     "torso": [
+      52,
+      8,
+      0
+     ],
+     "head": [
+      4,
+      0,
+      0
+     ],
+     "hips": 0.82,
+     "kneeRight": 34,
+     "kneeLeft": 34,
+     "grip": 0.15
+    },
+    "handRight": "vat",
+    "look": "vat",
+    "put": "right",
+    "when": 0.6
+   },
+   {
+    "seconds": 0.5,
+    "with": {
+     "torso": [
+      4,
+      4,
+      0
+     ],
+     "grip": 0.2
+    }
+   }
+  ]
+ },
+ "ngoi_sofa": {
+  "note": "Đứng quay lưng vào sofa rồi ngồi xuống đệm",
+  "steps": [
+   {
+    "seconds": 0.5,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     56
+    ],
+    "with": {
+     "torso": [
+      3,
+      4,
+      0
+     ],
+     "head": [
+      6,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "seconds": 0.7,
+    "hips": [
+     0,
+     70,
+     4
+    ],
+    "root": [
+     0,
+     0,
+     30
+    ],
+    "with": {
+     "hips": 0.8,
+     "torso": [
+      30,
+      14,
+      0
+     ],
+     "head": [
+      -6,
+      0,
+      0
+     ],
+     "grip": 0.4,
+     "knees": 14
+    },
+    "settle": 0.6,
+    "pull": 0.4
+   },
+   {
+    "seconds": 0.7,
+    "hips": "dem",
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      6,
+      6,
+      0
+     ],
+     "grip": 0.5,
+     "handRight": "KNEE",
+     "handLeft": "KNEE"
+    },
+    "settle": 1,
+    "pull": 0.5,
+    "mood": "THO_DAI"
+   }
+  ]
+ },
+ "dung_sofa": {
+  "note": "Chồm người tới rồi đứng dậy khỏi sofa",
+  "steps": [
+   {
+    "seconds": 0.5,
+    "hips": "dem",
+    "pose": "Ngồi ghế",
+    "with": {
+     "torso": [
+      26,
+      16,
+      0
+     ],
+     "head": [
+      -6,
+      0,
+      0
+     ],
+     "handRight": "KNEE",
+     "handLeft": "KNEE"
+    }
+   },
+   {
+    "seconds": 0.6,
+    "hips": [
+     0,
+     76,
+     30
+    ],
+    "root": [
+     0,
+     0,
+     40
+    ],
+    "with": {
+     "hips": 0.85,
+     "torso": [
+      24,
+      12,
+      0
+     ],
+     "knees": 14
+    },
+    "settle": 0.3,
+    "pull": 0.25
+   },
+   {
+    "seconds": 0.5,
+    "root": [
+     0,
+     0,
+     56
+    ],
+    "with": {
+     "torso": [
+      3,
+      2,
+      0
+     ]
+    },
+    "settle": 0,
+    "pull": 0.12
+   }
+  ]
+ },
+ "mo_cua": {
+  "note": "Nắm tay cửa, xoay, đẩy cửa mở",
+  "steps": [
+   {
+    "seconds": 0.5,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      4,
+      3,
+      0
+     ],
+     "grip": 0.3
+    },
+    "handRight": "tay",
+    "look": "tay"
+   },
+   {
+    "seconds": 0.24,
+    "with": {
+     "torso": [
+      5,
+      4,
+      0
+     ],
+     "grip": 0.9
+    },
+    "handRight": "tay",
+    "look": "tay"
+   },
+   {
+    "seconds": 0.55,
+    "with": {
+     "torso": [
+      7,
+      6,
+      0
+     ],
+     "head": [
+      3,
+      0,
+      0
+     ],
+     "grip": 0.9
+    },
+    "handRight": "tay_2",
+    "look": "tay_2",
+    "use": true,
+    "when": 0.05
+   },
+   {
+    "seconds": 0.2,
+    "with": {
+     "torso": [
+      4,
+      3,
+      0
+     ],
+     "grip": 0.3
+    }
+   }
+  ]
+ },
+ "mo_cua_trai": {
+  "note": "Nắm tay cửa, xoay, đẩy cửa mở bằng tay trái",
+  "steps": [
+   {
+    "seconds": 0.5,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      4,
+      3,
+      0
+     ],
+     "grip": 0.3
+    },
+    "handLeft": "tay",
+    "look": "tay"
+   },
+   {
+    "seconds": 0.24,
+    "with": {
+     "torso": [
+      5,
+      4,
+      0
+     ],
+     "grip": 0.9
+    },
+    "handLeft": "tay",
+    "look": "tay"
+   },
+   {
+    "seconds": 0.55,
+    "with": {
+     "torso": [
+      7,
+      6,
+      0
+     ],
+     "head": [
+      3,
+      0,
+      0
+     ],
+     "grip": 0.9
+    },
+    "handLeft": "tay_2",
+    "look": "tay_2",
+    "use": true,
+    "when": 0.05
+   },
+   {
+    "seconds": 0.2,
+    "with": {
+     "torso": [
+      4,
+      3,
+      0
+     ],
+     "grip": 0.3
+    }
+   }
+  ]
+ },
+ "nhin_loi": {
+  "note": "Cúi nhìn lối đi rồi bước",
+  "steps": [
+   {
+    "seconds": 0.4,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      7,
+      3,
+      0
+     ],
+     "head": [
+      14,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "seconds": 0.25,
+    "with": {
+     "torso": [
+      4,
+      2,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ]
+    },
+    "use": true,
+    "when": 0.1
+   }
+  ]
+ },
+ "thap_nhang": {
+  "note": "Rút ba cây nhang, mồi lửa, chắp tay xá ba xá rồi cắm vào lư",
+  "linger": 3,
+  "steps": [
+   {
+    "seconds": 0.7,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      5,
+      6,
+      0
+     ],
+     "head": [
+      6,
+      0,
+      0
+     ],
+     "grip": 0.15
+    },
+    "handRight": "tay",
+    "look": "tay",
+    "mood": "BUON"
+   },
+   {
+    "seconds": 0.3,
+    "with": {
+     "torso": [
+      5,
+      6,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.75
+    },
+    "handRight": "tay",
+    "look": "tay",
+    "take": "right",
+    "when": 0.7
+   },
+   {
+    "seconds": 0.8,
+    "with": {
+     "torso": [
+      4,
+      8,
+      0
+     ],
+     "head": [
+      6,
+      0,
+      0
+     ],
+     "grip": 0.75
+    },
+    "handRight": "lua",
+    "look": "lua"
+   },
+   {
+    "seconds": 1.1,
+    "with": {
+     "torso": [
+      4,
+      8,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.75
+    },
+    "handRight": "lua",
+    "look": "lua"
+   },
+   {
+    "seconds": 0.9,
+    "with": {
+     "torso": [
+      2,
+      0,
+      0
+     ],
+     "head": [
+      12,
+      0,
+      0
+     ],
+     "grip": 0.45
+    },
+    "handRight": {
+     "at": [
+      -2,
+      122,
+      27
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "handLeft": {
+     "at": [
+      2,
+      122,
+      27
+     ],
+     "into": [
+      -1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    }
+   },
+   {
+    "seconds": 0.7,
+    "with": {
+     "torso": [
+      1,
+      0,
+      0
+     ],
+     "head": [
+      -2,
+      0,
+      0
+     ],
+     "grip": 0.45
+    },
+    "handRight": {
+     "at": [
+      -2,
+      134,
+      25
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "handLeft": {
+     "at": [
+      2,
+      134,
+      25
+     ],
+     "into": [
+      -1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "look": "hinh"
+   },
+   {
+    "seconds": 1.2,
+    "with": {
+     "torso": [
+      1,
+      0,
+      0
+     ],
+     "head": [
+      -2,
+      0,
+      0
+     ],
+     "grip": 0.45
+    },
+    "handRight": {
+     "at": [
+      -2,
+      134,
+      25
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "handLeft": {
+     "at": [
+      2,
+      134,
+      25
+     ],
+     "into": [
+      -1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "look": "hinh"
+   },
+   {
+    "seconds": 0.75,
+    "with": {
+     "torso": [
+      24,
+      0,
+      0
+     ],
+     "head": [
+      12,
+      0,
+      0
+     ],
+     "grip": 0.45
+    },
+    "handRight": {
+     "at": [
+      -2,
+      112,
+      46
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "handLeft": {
+     "at": [
+      2,
+      112,
+      46
+     ],
+     "into": [
+      -1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "mood": "NUOT_NUOC_MAT"
+   },
+   {
+    "seconds": 0.6,
+    "with": {
+     "torso": [
+      4,
+      0,
+      0
+     ],
+     "head": [
+      2,
+      0,
+      0
+     ],
+     "grip": 0.45
+    },
+    "handRight": {
+     "at": [
+      -2,
+      132,
+      28
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "handLeft": {
+     "at": [
+      2,
+      132,
+      28
+     ],
+     "into": [
+      -1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    }
+   },
+   {
+    "seconds": 0.7,
+    "with": {
+     "torso": [
+      22,
+      0,
+      0
+     ],
+     "head": [
+      11,
+      0,
+      0
+     ],
+     "grip": 0.45
+    },
+    "handRight": {
+     "at": [
+      -2,
+      113,
+      45
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "handLeft": {
+     "at": [
+      2,
+      113,
+      45
+     ],
+     "into": [
+      -1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    }
+   },
+   {
+    "seconds": 0.6,
+    "with": {
+     "torso": [
+      4,
+      0,
+      0
+     ],
+     "head": [
+      2,
+      0,
+      0
+     ],
+     "grip": 0.45
+    },
+    "handRight": {
+     "at": [
+      -2,
+      132,
+      28
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "handLeft": {
+     "at": [
+      2,
+      132,
+      28
+     ],
+     "into": [
+      -1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    }
+   },
+   {
+    "seconds": 0.9,
+    "with": {
+     "torso": [
+      30,
+      0,
+      0
+     ],
+     "head": [
+      15,
+      0,
+      0
+     ],
+     "grip": 0.45
+    },
+    "handRight": {
+     "at": [
+      -2,
+      104,
+      50
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "handLeft": {
+     "at": [
+      2,
+      104,
+      50
+     ],
+     "into": [
+      -1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    }
+   },
+   {
+    "seconds": 0.7,
+    "with": {
+     "torso": [
+      30,
+      0,
+      0
+     ],
+     "head": [
+      15,
+      0,
+      0
+     ],
+     "grip": 0.45
+    },
+    "handRight": {
+     "at": [
+      -2,
+      104,
+      50
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "handLeft": {
+     "at": [
+      2,
+      104,
+      50
+     ],
+     "into": [
+      -1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    }
+   },
+   {
+    "seconds": 0.9,
+    "with": {
+     "torso": [
+      3,
+      0,
+      0
+     ],
+     "head": [
+      1.5,
+      0,
+      0
+     ],
+     "grip": 0.45
+    },
+    "handRight": {
+     "at": [
+      -2,
+      128,
+      27
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    },
+    "handLeft": {
+     "at": [
+      2,
+      128,
+      27
+     ],
+     "into": [
+      -1,
+      0,
+      0
+     ],
+     "fingers": [
+      0,
+      1,
+      0.15
+     ]
+    }
+   },
+   {
+    "seconds": 0.8,
+    "with": {
+     "torso": [
+      8,
+      3,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.7
+    },
+    "handRight": "lu",
+    "look": "lu"
+   },
+   {
+    "seconds": 0.35,
+    "with": {
+     "torso": [
+      8,
+      3,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.3
+    },
+    "handRight": "lu",
+    "look": "lu",
+    "put": "right",
+    "when": 0.5,
+    "use": true
+   },
+   {
+    "seconds": 0.8,
+    "with": {
+     "torso": [
+      1,
+      0,
+      0
+     ],
+     "head": [
+      -2,
+      0,
+      0
+     ]
+    },
+    "look": "hinh"
+   },
+   {
+    "seconds": 1.4,
+    "with": {
+     "torso": [
+      1,
+      0,
+      0
+     ],
+     "head": [
+      -2,
+      0,
+      0
+     ]
+    },
+    "look": "hinh"
+   }
+  ]
+ },
+ "xoay_ghe": {
+  "note": "Đặt hai tay lên lưng ghế, xoay ghế về ngay chỗ rồi đứng yên một nhịp",
+  "linger": 2,
+  "steps": [
+   {
+    "seconds": 0.55,
+    "face": 0,
+    "root": [
+     0,
+     0,
+     0
+    ],
+    "with": {
+     "torso": [
+      10,
+      0,
+      0
+     ],
+     "head": [
+      10,
+      0,
+      0
+     ],
+     "grip": 0.2
+    },
+    "handRight": "phai",
+    "handLeft": "trai",
+    "look": "tam"
+   },
+   {
+    "seconds": 0.2,
+    "with": {
+     "torso": [
+      11,
+      0,
+      0
+     ],
+     "head": [
+      10,
+      0,
+      0
+     ],
+     "grip": 0.7
+    },
+    "handRight": "phai",
+    "handLeft": "trai",
+    "look": "tam",
+    "use": true,
+    "when": 1
+   },
+   {
+    "seconds": 1.15,
+    "with": {
+     "torso": [
+      11,
+      0,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      0
+     ],
+     "grip": 0.7
+    },
+    "handRight": "phai_2",
+    "handLeft": "trai_2"
+   },
+   {
+    "seconds": 0.7,
+    "with": {
+     "torso": [
+      11,
+      0,
+      0
+     ],
+     "head": [
+      14,
+      0,
+      0
+     ],
+     "grip": 0.55
+    },
+    "handRight": "phai_2",
+    "handLeft": "trai_2",
+    "look": "chan",
+    "mood": "NHIN_TRAN"
+   },
+   {
+    "seconds": 0.6,
+    "with": {
+     "torso": [
+      2,
+      0,
+      0
+     ],
+     "head": [
+      10,
+      0,
+      0
+     ]
+    },
+    "look": "chan"
+   }
+  ]
+ }
+}

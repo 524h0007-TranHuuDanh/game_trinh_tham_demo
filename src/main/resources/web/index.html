@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PaperStage</title>
+<link rel="icon" href="data:,">
+<style>
+/* Màn hình chờ nằm ngay trong trang để hiện trước mọi file khác. */
+#loading { position: fixed; inset: 0; z-index: 100; display: grid; place-content: center; justify-items: center; gap: 18px; padding: 24px; background: radial-gradient(ellipse at 50% 38%, #2c2633 0, #17141b 58%, #0c0a0f 100%); color: #ebe7e0; font: 15px/1.5 "Segoe UI", system-ui, sans-serif; text-align: center; transition: opacity .4s; }
+#loading.gone { opacity: 0; pointer-events: none; }
+#loading[hidden], #loading [hidden] { display: none; }
+#loading .lamp { width: 132px; height: 132px; border-radius: 50%; background: radial-gradient(circle, #ffd9a0 0, #f0a35e55 34%, #f0a35e00 70%); animation: lamp 2.6s ease-in-out infinite; display: grid; place-items: center; }
+#loading .lamp svg { width: 58px; height: 58px; fill: none; stroke: #2a2023; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+#loading .lamp g { transform-origin: 24px 24px; animation: look 3.4s ease-in-out infinite; }
+#loading h1 { font-size: 21px; font-weight: 600; margin: 0; }
+#loading .bar { width: min(320px, 74vw); height: 4px; border-radius: 2px; background: #ffffff1c; overflow: hidden; }
+#loading .bar i { display: block; height: 100%; background: #e8a35c; transform-origin: left; transform: scaleX(var(--done, 0)); transition: transform .35s ease-out; }
+#loading p { margin: 0; min-height: 1.5em; color: #b9b0a6; }
+#loading.failed .lamp { animation: none; filter: grayscale(1); }
+#loading.failed .bar { visibility: hidden; }
+#loading button { font: inherit; color: #ebe7e0; background: #ffffff14; border: 1px solid #ffffff2b; border-radius: 8px; padding: 8px 18px; cursor: pointer; }
+@keyframes lamp { 50% { transform: scale(1.07); opacity: .84; } }
+@keyframes look { 0%, 100% { transform: translate(-3px, 1px); } 50% { transform: translate(4px, -2px); } }
+@media (prefers-reduced-motion: reduce) { #loading * { animation: none !important; } }
+</style>
+<link rel="stylesheet" href="/style.css">
+<!-- preload -->
+</head>
+<body data-mode="PLAY">
+<div id="loading" role="progressbar" aria-label="Đang mở game" aria-valuemin="0" aria-valuemax="100">
+  <div class="lamp"><svg viewBox="0 0 48 48" aria-hidden="true"><g><path d="M10 30v-6a14 14 0 0128 0v6"/><path d="M10 28h5v11h-5zM33 28h5v11h-5z"/></g></svg></div>
+  <h1>Phòng của Khải</h1>
+  <div class="bar"><i></i></div>
+  <p id="loading-step">Mở cửa</p>
+  <button id="loading-skip" type="button" hidden>Vào luôn</button>
+  <button id="loading-retry" type="button" hidden onclick="location.reload()">Tải lại</button>
+</div>
+<script src="/js/pencil/tam.js"></script>
+<header id="titlebar">
+  <div class="brand"><strong>PaperStage</strong>
+    <span class="scene-only">
+      <label>Map <select id="map-select"></select></label>
+      <label>Tông màu <select id="theme-select"><option value="cinema">Phim anime</option><option value="dusk">Hoàng hôn đỏ</option><option value="moon">Đêm trăng xanh</option><option value="studio">Ánh sáng trắng</option><option value="night">Đêm khuya</option></select></label>
+    </span>
+  </div>
+  <button id="toggle-palette" title="Mọi lệnh của engine (Ctrl+K)"><span>Tìm lệnh…</span><kbd>Ctrl K</kbd></button>
+  <div class="actions">
+    <button id="undo" title="Hoàn tác (Ctrl+Z)">Hoàn tác</button>
+    <button id="redo" title="Làm lại (Ctrl+Y)">Làm lại</button>
+    <button id="save" class="primary">Lưu</button>
+    <button id="toggle-dock" class="icon" title="Đóng / mở bảng công cụ bên phải" aria-label="Bảng công cụ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM15 5v14"/></svg></button>
+  </div>
+</header>
+<main>
+  <nav id="activity" aria-label="Chế độ">
+    <div id="modes">
+      <button data-mode="PLAY" title="Chơi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Chơi</span></button>
+      <button data-mode="MAP" title="Dựng map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg><span>Map</span></button>
+      <button data-mode="WORKSHOP" title="Xưởng: cắt và vẽ mô hình"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/></svg><span>Xưởng</span></button>
+      <button data-mode="ACTOR" title="Nhân vật"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a4 4 0 110 8 4 4 0 010-8zM4 21c1-5 4-7 8-7s7 2 8 7"/></svg><span>Nhân vật</span></button>
+    </div>
+    <button id="toggle-console" title="Dòng lệnh (Ctrl+J)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM7 9l3 3-3 3M12 15h5"/></svg><span>Lệnh</span></button>
+  </nav>
+  <aside id="sidebar">
+    <header><h1 id="side-title"></h1><p id="side-help"></p></header>
+    <div class="side-body">
+      <section class="play-only">
+        <h2 id="play-scenes-title">Xem cắt cảnh</h2>
+        <div id="play-scenes" class="list"></div>
+        <h2>Diễn viên</h2>
+        <div class="list"><button type="button" data-view="actor">Cho nhân vật diễn, nói</button><button type="button" data-view="scene">Dựng cắt cảnh</button></div>
+        <h2>Phím điều khiển</h2>
+        <dl><dt>W A S D</dt><dd>Đi</dd><dt>Shift</dt><dd>Chạy</dd><dt>Space</dt><dd>Nhảy</dd><dt>E</dt><dd>Dùng đồ, trò chuyện</dd><dt>Lăn chuột</dt><dd>Phóng to, thu nhỏ</dd></dl>
+      </section>
+      <section class="map-only">
+      <h2>Đặt mô hình</h2>
+      <div class="row"><select id="place-model"></select><button id="place">Đặt vào giữa</button></div>
+      <h2>Vật trên map</h2>
+      <input id="item-filter" placeholder="Lọc theo tên">
+      <ul id="items"></ul>
+    </section>
+    <section class="shop-only">
+      <h2>Mô hình</h2>
+      <div class="row"><select id="model-select"></select><button id="model-new">Tạo mới</button></div>
+      <h2>Tờ giấy</h2>
+      <ul id="sheets"></ul>
+      <details>
+        <summary>Cắt tờ mới</summary>
+        <form id="sheet-form">
+          <label>Tên <input name="name" required pattern="[a-zA-Z0-9_\-]+" value="to_1"></label>
+          <label>Dáng <select name="shape"><option value="rect">Chữ nhật</option><option value="gable">Đầu hồi</option><option value="lean">Mái lệch</option><option value="arch">Vòm</option><option value="circle">Tròn</option><option value="cloth">Vải rách</option><option value="cloud">Mây</option><option value="hill">Gò đất</option><option value="pennant">Cờ đuôi nheo</option></select></label>
+          <label>Rộng <input name="w" type="number" step="0.1" min="0.1" value="2"></label>
+          <label>Cao <input name="h" type="number" step="0.1" min="0.1" value="2"></label>
+          <label>Mặt <select name="face"><option value="front">Trước</option><option value="back">Sau</option><option value="left">Trái</option><option value="right">Phải</option><option value="top">Trên</option><option value="bottom">Dưới</option></select></label>
+          <label>Giấy trống để vẽ <input name="blank" type="checkbox"></label>
+          <button>Cắt</button>
+        </form>
+      </details>
+      <details>
+        <summary>Dán vào cạnh tờ đang chọn</summary>
+        <form id="attach-form">
+          <label>Tên <input name="name" required pattern="[a-zA-Z0-9_\-]+" value="dan_1"></label>
+          <label>Cạnh <select name="edge"><option value="top">Trên</option><option value="bottom">Dưới</option><option value="left">Trái</option><option value="right">Phải</option></select></label>
+          <label>Góc gập <input name="angle" type="number" step="5" value="-90"></label>
+          <label>Dài <input name="len" type="number" step="0.1" min="0.1" value="1"></label>
+          <button>Dán</button>
+        </form>
+      </details>
+    </section>
+      <div id="inspector" class="actor-only"></div>
+    </div>
+  </aside>
+  <div id="center">
+    <div id="stage">
+      <canvas id="view" tabindex="0"></canvas>
+      <div id="labels"></div>
+      <section id="talk" hidden>
+      <canvas id="portrait" width="330" height="390"></canvas>
+      <div><b id="talk-name"></b><p id="talk-line"></p><button id="talk-close">Đóng (Esc)</button></div>
+    </section>
+      <div id="fade"></div>
+      <p id="caption" hidden></p>
+      <div id="error" hidden></div>
+      <button id="menu-open" type="button" aria-label="Mở bảng chọn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <button id="cut-skip" type="button">Bỏ qua</button>
+      <p id="turn-phone">Xoay ngang điện thoại để thấy trọn căn phòng</p>
+    </div>
+    <section id="console" hidden>
+      <pre id="log"></pre>
+      <form id="command"><label for="line">&gt;</label><input id="line" autocomplete="off" spellcheck="false" placeholder="help"></form>
+    </section>
+  </div>
+  <div id="splitter" role="separator" aria-orientation="vertical" title="Kéo để đổi bề rộng"></div>
+  <aside id="dock">
+    <nav id="dock-tabs"></nav>
+    <div id="dock-body">
+      <section id="actor">
+      <header><b id="actor-name"></b><button id="actor-talk">Nói chuyện</button><button id="actor-stop">Thôi hết</button></header>
+      <p id="actor-doing">Đứng thư thả</p>
+      <form id="actor-say"><input name="text" placeholder="Gõ câu thoại rồi Enter" autocomplete="off"></form>
+      <nav><button data-tab="acts">Hành động</button><button data-tab="faces">Biểu cảm</button><button data-tab="world">Bối cảnh</button></nav>
+      <div id="tab-acts" class="chips"></div>
+      <div id="tab-faces" class="chips"></div>
+      <div id="tab-world">
+        <h2>Sự kiện</h2><div id="events" class="chips"></div>
+        <h2>Bối cảnh</h2><div id="situations" class="chips"></div>
+        <h2>Xoay người</h2>
+        <div class="chips"><button data-turn="0">Đối diện</button><button data-turn="90">Sang phải</button><button data-turn="180">Quay lưng</button><button data-turn="-90">Sang trái</button></div>
+      </div>
+    </section>
+      <section id="paint">
+    <div id="tools"></div>
+    <div id="brush"></div>
+    <div id="paper"><canvas id="paper-canvas"></canvas><svg id="paper-outline"></svg><p id="paper-empty">Chọn một tờ giấy để vẽ</p></div>
+    <h2>Lớp màu</h2>
+    <ul id="layers"></ul>
+  </section>
+      <aside id="right"><div id="props"></div></aside>
+      <section id="studio">
+    <div class="row"><select id="doc-select" aria-label="Tài liệu"></select></div>
+    <div id="browser">
+      <div id="entry-list">
+        <input id="entry-filter" type="search" placeholder="Lọc">
+        <ul id="entries"></ul>
+        <button id="entry-new" type="button">+ Tạo mới</button>
+      </div>
+      <div id="editor"></div>
+    </div>
+  </section>
+    </div>
+  </aside>
+</main>
+<footer id="statusbar"><span id="hint"></span><span id="stats"></span></footer>
+<section id="palette" hidden>
+  <div>
+    <header><input type="search" placeholder="Tìm lệnh theo tên, công dụng, nhóm"><button type="button" data-close>Đóng</button></header>
+    <nav></nav>
+    <form></form>
+  </div>
+</section>
+<script type="module" src="/js/main.js" onerror="document.getElementById('loading').classList.add('failed');document.getElementById('loading-step').textContent='Không tải được game, kiểm tra kết nối';document.getElementById('loading-retry').hidden=false"></script>
+</body>
+</html>

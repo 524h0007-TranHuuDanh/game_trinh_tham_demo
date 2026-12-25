@@ -1,0 +1,53 @@
+{
+ "mark": "",
+ "lines": [
+  {
+   "need": "buoc_hau_dang",
+   "who": "Bà Tư",
+   "text": "Thằng Hậu dọn xe đi rồi. Người ta kéo tới chỉ mặt. Mày làm chi vậy con?"
+  },
+  {
+   "need": "buoc_quan_dang",
+   "who": "Bà Tư",
+   "text": "Ông thầy gì đó kêu phường hỏi nhà mày ở đâu."
+  },
+  {
+   "who": "Bà Tư",
+   "text": "Cái thằng ốm tong teo! Ngồi đó, hai trứng, khỏi cãi."
+  },
+  {
+   "who": "Bà Tư",
+   "text": "Hồi ba mày mất, mày ngủ bộ ván nhà tao hai đêm. Nằm quay mặt vô vách, ai kêu gì cũng ừ."
+  },
+  {
+   "choices": [
+    {
+     "text": "Lột trứng, không nói gì",
+     "lines": [
+      {
+       "who": "",
+       "text": "Nó lột sạch vỏ, đẩy cái chén qua chỗ trống bên cạnh. Rồi kéo lại."
+      }
+     ]
+    },
+    {
+     "text": "“Con không nhớ rõ.”",
+     "lines": [
+      {
+       "who": "Bà Tư",
+       "text": "Ờ. Con nít mà."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Bà Tư",
+   "text": "Cái giàn trầu ba mày cột cho tao nè, mười mấy năm gió không tuột. Nút ổng cột, thợ cả đội không ai gỡ nổi. Ổng chỉ có mình mày."
+  },
+  {
+   "who": "Bà Tư",
+   "text": "Bà Hạnh về lại đầu đường rồi đó, cái cổng sơn xanh."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "mark": "gap_minh",
+ "lines": [
+  {
+   "who": "",
+   "text": "Minh đang lau một cái quạt máy. Nghe tới tên Linh, mặt anh đổi hẳn."
+  },
+  {
+   "who": "Minh",
+   "text": "Đi đi. Tao không muốn dính gì tới chuyện đó nữa."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Chuyện gì?”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Chuyện gì? Nói rõ coi."
+      }
+     ]
+    },
+    {
+     "text": "“Tôi chỉ hỏi về Linh.”",
+     "lines": [
+      {
+       "who": "Khải",
+       "text": "Tôi chỉ hỏi về Linh thôi."
+      },
+      {
+       "who": "Minh",
+       "text": "Ai tới cũng nói “chỉ”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "Cánh cửa sắt kéo xuống nửa chừng thì dừng. Minh nhìn từng đứa một."
+  },
+  {
+   "who": "Minh",
+   "text": "Ai biểu tụi bây tới?"
+  },
+  {
+   "who": "An",
+   "text": "Không ai biểu. Ông sợ ai dữ vậy?"
+  },
+  {
+   "who": "Minh",
+   "text": "…"
+  },
+  {
+   "who": "",
+   "text": "Cửa đóng sầm."
+  },
+  {
+   "who": "An",
+   "text": "Thằng này giấu cái gì đó."
+  },
+  {
+   "who": "An",
+   "text": "Năm đó tao nghe người ta đồn nó la con Linh om sòm ngoài tiệm."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "mark": "ran_2",
+ "lines": [
+  {
+   "who": "",
+   "text": "An lật cuốn sổ nợ. Thấy Khải thì gấp lại, chậm hơn mọi khi."
+  },
+  {
+   "who": "An",
+   "text": "Hồi hôm ngủ được mấy tiếng?"
+  },
+  {
+   "choices": [
+    {
+     "text": "“Ngủ rồi.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Mắt mày nói khác."
+      },
+      {
+       "who": "An",
+       "text": "Mà thôi. Đi bộ nghe. Xe tao bán rồi."
+      }
+     ]
+    },
+    {
+     "text": "“Có manh mối mới.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Ờ. Câu đó mày nói từ hôm kia."
+      },
+      {
+       "who": "An",
+       "text": "Đi bộ nghe. Xe tao bán rồi."
+      }
+     ]
+    },
+    {
+     "text": "“Xe mày đâu rồi An?”",
+     "lines": [
+      {
+       "who": "",
+       "text": "An nhìn chỗ trống trước tiệm. Vết nhớt còn mới."
+      },
+      {
+       "who": "An",
+       "text": "Xe tao bán rồi."
+      }
+     ],
+     "instead": "Rảnh không, chở tao đi một vòng."
+    }
+   ],
+   "limit": 9,
+   "silence": [
+    {
+     "who": "An",
+     "text": "Khỏi nói. Mặt mày xám như tro."
+    },
+    {
+     "who": "An",
+     "text": "Xe tao bán rồi, nên từ giờ đi bộ nghe."
+    }
+   ]
+  },
+  {
+   "who": "An",
+   "text": "Có gì đâu. Tháng này không ai sửa xe, tại tiệm đóng suốt."
+  },
+  {
+   "who": "An",
+   "text": "Mai giỗ ông ngoại tao. Má tao đếm chén có phần mày."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Tao tới.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Nhớ nghen."
+      }
+     ]
+    },
+    {
+     "text": "“Để tao coi.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "An cười một cái, không ra tiếng."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "An",
+   "text": "Thằng Đức hỏi thăm mày hoài. Nó không hỏi mày khỏe không."
+  },
+  {
+   "who": "An",
+   "text": "Nó hỏi mày ăn uống gì chưa."
+  }
+ ]
+}

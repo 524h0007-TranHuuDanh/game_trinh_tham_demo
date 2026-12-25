@@ -1,0 +1,31 @@
+{
+ "id": "an_be",
+ "base": "an",
+ "name": "An",
+ "height": 0.74,
+ "shape": {
+  "gender": 0,
+  "headSize": 1.4,
+  "legLength": 0.92,
+  "build": 1.02,
+  "neck": 0.8,
+  "bust": 0.5,
+  "hips": 0.85,
+  "buttocks": 0.85,
+  "waist": 1.15,
+  "shoulders": 1.05
+ },
+ "wear": {
+  "shirtTail": null
+ },
+ "colors": {
+  "cloth": "#f4f2f1",
+  "clothShade": "#bdb6c4",
+  "shirt": "#f4f2f1",
+  "trousers": "#2f3a5c",
+  "trousersShade": "#1f2742",
+  "tee": "#f4f2f1",
+  "trim": "#bdb6c4"
+ },
+ "lines": []
+}

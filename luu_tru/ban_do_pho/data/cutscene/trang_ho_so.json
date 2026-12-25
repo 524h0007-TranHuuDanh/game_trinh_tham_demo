@@ -1,0 +1,86 @@
+{
+  "seconds": 25.5,
+  "start": [0,-5],
+  "partner": {
+    "character": "nurse",
+    "at": [0.25,0.85],
+    "tracks": {
+      "turn": [{"t":0,"v":-58,"ease":"hold"}],
+      "look": [
+        {"t":0,"v":[78,172,50],"ease":"smooth"},
+        {"t":11.2,"v":[78,172,50],"ease":"smooth"},
+        {"t":11.9,"v":[-45,120,80],"ease":"smooth"},
+        {"t":16.6,"v":[-45,120,80],"ease":"smooth"},
+        {"t":17.4,"v":[-20,110,80],"ease":"smooth"},
+        {"t":18.6,"v":[-20,110,80],"ease":"smooth"},
+        {"t":19.4,"v":[78,172,50],"ease":"smooth"}
+      ]
+    },
+    "events": [
+      {"t":4.2,"chat":"Vâng, có chuyện gì vậy anh?"},
+      {"t":6.4,"hush":true},
+      {"t":12,"chat":"Tôi… tôi không biết."},
+      {"t":13.8,"hush":true},
+      {"t":18.8,"chat":"Đừng để họ biết là tôi nói."},
+      {"t":21.3,"hush":true}
+    ],
+    "faces": [
+      {"t":0,"face":"BINH_THUONG"},
+      {"t":3.6,"ease":"inout","face":"BINH_THUONG"},
+      {"t":4.4,"face":"MIM_CUOI"},
+      {"t":8.4,"ease":"out","face":"MIM_CUOI"},
+      {"t":10.5,"face":"NGAC_NHIEN"},
+      {"t":11,"ease":"inout","face":"NGAC_NHIEN"},
+      {"t":12,"face":"NGAP_NGUNG"},
+      {"t":16.4,"ease":"inout","face":"NGAP_NGUNG"},
+      {"t":17.6,"ease":"inout","face":"BUON","amount":1.25},
+      {"t":19.6,"face":"RUNG_RUNG","amount":1.4},
+      {"t":22.6,"ease":"inout","face":"RUNG_RUNG","amount":1.2},
+      {"t":24.2,"face":"DIU_DANG","amount":0.8}
+    ]
+  },
+  "tracks": {
+    "turn": [{"t":0,"v":58,"ease":"hold"}],
+    "look": [
+      {"t":0,"v":[-78,155,50],"ease":"smooth"},
+      {"t":13.4,"v":[-78,155,50],"ease":"smooth"},
+      {"t":14.2,"v":[-70,148,55],"ease":"smooth"}
+    ],
+    "shot": [
+      {"t":0,"v":[4.6,1.1,0],"ease":"inout"},
+      {"t":6.6,"v":[3.2,1.25,0],"ease":"hold"},
+      {"t":6.7,"v":[0.95,1.6,-1],"ease":"linear"},
+      {"t":10.1,"v":[0.82,1.6,-1],"ease":"hold"},
+      {"t":10.2,"v":[0.7,1.5,1],"ease":"linear"},
+      {"t":14,"v":[0.6,1.5,1],"ease":"hold"},
+      {"t":14.1,"v":[0.9,1.6,-1],"ease":"linear"},
+      {"t":17.4,"v":[0.75,1.6,-1],"ease":"hold"},
+      {"t":17.5,"v":[0.7,1.48,1],"ease":"linear"},
+      {"t":21.6,"v":[0.5,1.48,1],"ease":"hold"},
+      {"t":21.7,"v":[3,1.25,0],"ease":"inout"},
+      {"t":25.5,"v":[4.4,1.1,0],"ease":"hold"}
+    ],
+    "fade": [{"t":0,"v":1,"ease":"smooth"},{"t":0.8,"v":0,"ease":"hold"}]
+  },
+  "events": [
+    {"t":1.2,"chat":"Đêm qua chị trực một mình, phải không?"},
+    {"t":3.8,"hush":true},
+    {"t":7,"chat":"Hồ sơ giường số bảy mất một trang."},
+    {"t":9.7,"hush":true},
+    {"t":15,"chat":"Chị đang sợ ai à?"},
+    {"t":17,"hush":true},
+    {"t":22.2,"act":"GAT_DAU"},
+    {"t":22.3,"chat":"Tôi hứa."},
+    {"t":24,"hush":true}
+  ],
+  "faces": [
+    {"t":0,"face":"BINH_THUONG"},
+    {"t":1.2,"face":"NGHIEM_NGHI"},
+    {"t":6.6,"ease":"inout","face":"NGHIEM_NGHI"},
+    {"t":7.8,"face":"NGHI_NGO"},
+    {"t":14.1,"ease":"inout","face":"NGHI_NGO"},
+    {"t":15.4,"face":"DIU_DANG","amount":0.45},
+    {"t":21.6,"ease":"inout","face":"DIU_DANG","amount":0.45},
+    {"t":22.4,"face":"QUYET_TAM"}
+  ]
+}

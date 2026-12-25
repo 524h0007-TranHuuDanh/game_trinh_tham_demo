@@ -1,0 +1,130 @@
+{
+ "film": {
+  "map": "kho_anh",
+  "cutscene": "ket_doi_mat"
+ },
+ "mark": "",
+ "lines": [
+  {
+   "who": "",
+   "text": "Cánh cửa ván thấp ngang ngực. Ổ khóa không dính một hạt bụi."
+  },
+  {
+   "who": "",
+   "text": "Chìa khóa vừa khít. Tất nhiên là vừa khít."
+  },
+  {
+   "choices": [
+    {
+     "text": "Mở",
+     "lines": [
+      {
+       "who": "",
+       "text": "Mùi nước rửa ảnh. Mùi sữa."
+      }
+     ]
+    },
+    {
+     "text": "Gọi cho An",
+     "not": "gat_an",
+     "lines": [
+      {
+       "who": "",
+       "text": "Chuông reo một tiếng thì có người bắt máy."
+      },
+      {
+       "who": "An",
+       "text": "Mày đang ở đâu?"
+      },
+      {
+       "who": "Khải",
+       "text": "Dưới gầm cầu thang."
+      },
+      {
+       "who": "An",
+       "text": "Đứng yên đó. Đừng có mở. Tao tới liền."
+      },
+      {
+       "who": "",
+       "text": "Tay nó đã mở rồi."
+      }
+     ]
+    },
+    {
+     "text": "Gọi cho An",
+     "need": "gat_an",
+     "lines": [
+      {
+       "who": "",
+       "text": "Chuông đổ tới hết. Không ai bắt máy."
+      },
+      {
+       "who": "",
+       "text": "Tay nó đã mở rồi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "Trong đó tối. Có một sợi dây căng ngang, kẹp đầy ảnh."
+  },
+  {
+   "not": "doi_duc",
+   "who": "",
+   "text": "Phía sau lưng, bậc cầu thang thứ ba kêu một tiếng. Khải không nghe thấy."
+  },
+  {
+   "need": "doi_duc",
+   "who": "",
+   "text": "Đức xuống. Trong tay không có dao, chỉ có cái quẹt lửa của An."
+  },
+  {
+   "need": "doi_duc",
+   "who": "Đức",
+   "text": "Đốt đi. Đốt là xong. Công an đóng hồ sơ rồi. Mẹ nó tin rồi. Lần này tao quên chung."
+  },
+  {
+   "choices": [
+    {
+     "text": "Đốt",
+     "need": "doi_duc",
+     "lines": [
+      {
+       "who": "",
+       "text": "Ảnh cong mép. Tấm cuối cùng cháy là cái nơ trắng.",
+       "mark": "dot_anh",
+       "film": false
+      },
+      {
+       "who": "",
+       "text": "Đen. Tiếng quạt.",
+       "mark": "het",
+       "film": false
+      }
+     ]
+    },
+    {
+     "text": "Giữ",
+     "need": "doi_duc",
+     "lines": [
+      {
+       "who": "",
+       "text": "Khải gỡ từng tấm, xếp theo thứ tự, không thiếu tấm nào.",
+       "mark": "giu_anh"
+      },
+      {
+       "who": "Khải",
+       "text": "Đem theo. Cho má nó coi."
+      },
+      {
+       "who": "",
+       "text": "Đức gật. Nó ngồi bệt xuống, khóc không ra tiếng."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

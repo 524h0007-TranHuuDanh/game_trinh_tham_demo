@@ -1,0 +1,1 @@
+{"id":"anh_k9","theme":"CINEMA","spawn":[-4.6,0,0],"placements":[{"id":"k_kinh_1","model":"k_kinh","position":[0,0,0],"yaw":0,"scale":1,"clip":"","phase":0}],"layers":[],"view":[],"bounds":[],"look":{"density":0.008,"vignette":0.2,"skyBottom":"#05060a","key":"#7886b0","reach":8,"skyTop":"#05060a","ground":"#6a5a54","ambient":"#4a5474"}}

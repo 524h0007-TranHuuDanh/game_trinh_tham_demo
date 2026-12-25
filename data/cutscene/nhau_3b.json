@@ -1,0 +1,579 @@
+{
+ "seconds": 29.78,
+ "map": "ban_nhau",
+ "lead": "detective_pho",
+ "start": [
+  1.15,
+  0
+ ],
+ "then": "phong_khai",
+ "things": {
+  "lon": {
+   "shape": "can",
+   "size": [
+    6.4,
+    11.5,
+    6.4
+   ],
+   "color": "#9aa6ae",
+   "at": [
+    8.6,
+    5.4,
+    2.2
+   ],
+   "turn": [
+    0,
+    180,
+    -90
+   ],
+   "thumb": [
+    6,
+    3.6,
+    8.6
+   ]
+  }
+ },
+ "tracks": {
+  "turn": [
+   {
+    "t": 0,
+    "v": 0,
+    "ease": "hold"
+   }
+  ],
+  "watch": [
+   {
+    "t": 4.86,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 11.04,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 13.92,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 18.12,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 22.65,
+    "v": 1,
+    "ease": "hold"
+   }
+  ],
+  "gaze": [
+   {
+    "t": 4.86,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 11.04,
+    "v": 2,
+    "ease": "hold"
+   },
+   {
+    "t": 13.92,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 18.12,
+    "v": 2,
+    "ease": "hold"
+   },
+   {
+    "t": 22.65,
+    "v": 1,
+    "ease": "hold"
+   }
+  ],
+  "camera": [
+   {
+    "t": 0,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 0,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 4.86,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 11.04,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 13.92,
+    "v": [
+     16,
+     9,
+     2.4
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 18.12,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 22.65,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 27.68,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   }
+  ],
+  "aim": [
+   {
+    "t": 0,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 0,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 4.86,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 11.04,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 13.92,
+    "v": [
+     0.75,
+     -0.72,
+     0.98
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 18.12,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 22.65,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 27.68,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   }
+  ]
+ },
+ "poses": [
+  {
+   "t": 0,
+   "name": "Nhậu cầm lon"
+  },
+  {
+   "t": 27.68,
+   "name": "Nhậu vỗ đùi"
+  },
+  {
+   "t": 29.48,
+   "name": "Nhậu cầm lon"
+  }
+ ],
+ "events": [
+  {
+   "t": 0,
+   "hold": "lon"
+  },
+  {
+   "t": 0,
+   "say": "Tao thì vẫn vậy, tối lên sóng, sáng ngủ. Còn tiệm mày sao rồi?"
+  },
+  {
+   "t": 4.51,
+   "hush": true
+  }
+ ],
+ "faces": [
+  {
+   "t": 0,
+   "face": "MIM_CUOI",
+   "amount": 0.6
+  },
+  {
+   "t": 27.68,
+   "face": "CUOI_HIP",
+   "amount": 0.9
+  }
+ ],
+ "partner": {
+  "character": "an",
+  "at": [
+   -0.4,
+   -0.8
+  ],
+  "tracks": {
+   "turn": [
+    {
+     "t": 0,
+     "v": 48,
+     "ease": "hold"
+    }
+   ],
+   "watch": [
+    {
+     "t": 0,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 11.04,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 18.12,
+     "v": 1,
+     "ease": "hold"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "v": 0,
+     "ease": "hold"
+    },
+    {
+     "t": 11.04,
+     "v": 2,
+     "ease": "hold"
+    },
+    {
+     "t": 18.12,
+     "v": 2,
+     "ease": "hold"
+    }
+   ]
+  },
+  "poses": [
+   {
+    "t": 0,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 4.86,
+    "name": "Nhậu xoay lon"
+   },
+   {
+    "t": 10.69,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 22.65,
+    "name": "Nhậu hò"
+   },
+   {
+    "t": 27.33,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 27.68,
+    "name": "Nhậu vỗ đùi"
+   },
+   {
+    "t": 29.48,
+    "name": "Nhậu cầm lon"
+   }
+  ],
+  "events": [
+   {
+    "t": 0,
+    "hold": "lon"
+   },
+   {
+    "t": 4.86,
+    "say": "Đông chớ. Bữa có thằng đem chiếc Dream vô, nói thay nhớt. Mở ra là sắp rớt cả cái máy."
+   },
+   {
+    "t": 10.69,
+    "hush": true
+   },
+   {
+    "t": 13.92,
+    "say": "Lấy đúng tiền nhớt với hai con ốc. Tao mà chém ai."
+   },
+   {
+    "t": 17.77,
+    "hush": true
+   },
+   {
+    "t": 22.65,
+    "say": "Thì tao rượt theo tao trả! Nó tưởng bị đòi nợ, chạy muốn sút dép!"
+   },
+   {
+    "t": 27.33,
+    "hush": true
+   }
+  ],
+  "faces": [
+   {
+    "t": 0,
+    "face": "MIM_CUOI",
+    "amount": 0.6
+   },
+   {
+    "t": 4.86,
+    "face": "CUOI_TUOI",
+    "amount": 0.85
+   },
+   {
+    "t": 13.92,
+    "face": "NGHIEM_NGHI",
+    "amount": 0.85
+   },
+   {
+    "t": 22.65,
+    "face": "CUOI_HIP",
+    "amount": 0.85
+   },
+   {
+    "t": 27.68,
+    "face": "CUOI_HIP",
+    "amount": 0.9
+   }
+  ]
+ },
+ "third": {
+  "character": "duc",
+  "at": [
+   -0.4,
+   0.8
+  ],
+  "tracks": {
+   "turn": [
+    {
+     "t": 0,
+     "v": -48,
+     "ease": "hold"
+    }
+   ],
+   "watch": [
+    {
+     "t": 0,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 4.86,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 13.92,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 22.65,
+     "v": 1,
+     "ease": "hold"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "v": 0,
+     "ease": "hold"
+    },
+    {
+     "t": 4.86,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 13.92,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 22.65,
+     "v": 1,
+     "ease": "hold"
+    }
+   ]
+  },
+  "poses": [
+   {
+    "t": 0,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 27.68,
+    "name": "Nhậu vỗ đùi"
+   },
+   {
+    "t": 29.48,
+    "name": "Nhậu cầm lon"
+   }
+  ],
+  "events": [
+   {
+    "t": 0,
+    "hold": "lon"
+   },
+   {
+    "t": 11.04,
+    "say": "Rồi mày chém nó bao nhiêu?"
+   },
+   {
+    "t": 13.57,
+    "hush": true
+   },
+   {
+    "t": 18.12,
+    "say": "Mặt mày xăm vầy, khách nó đưa dư cũng không dám đòi lại."
+   },
+   {
+    "t": 22.3,
+    "hush": true
+   }
+  ],
+  "faces": [
+   {
+    "t": 0,
+    "face": "MIM_CUOI",
+    "amount": 0.6
+   },
+   {
+    "t": 11.04,
+    "face": "CUOI_KHAY",
+    "amount": 0.85
+   },
+   {
+    "t": 18.12,
+    "face": "CUOI_HIP",
+    "amount": 0.85
+   },
+   {
+    "t": 27.68,
+    "face": "CUOI_HIP",
+    "amount": 0.9
+   }
+  ]
+ },
+ "choices": [
+  {
+   "id": "chot",
+   "text": "“Hồi nhỏ mày đâu có hiền vậy. Nhớ cái nhà vệ sinh không?”",
+   "next": "nhau_4a"
+  },
+  {
+   "id": "co",
+   "text": "“Ê, bà chủ nhiệm lớp mình còn dạy không?”",
+   "next": "nhau_4b"
+  },
+  {
+   "id": "cung",
+   "text": "Cụng ly",
+   "next": "nhau_cung"
+  },
+  {
+   "id": "dui",
+   "text": "Vỗ đùi cười",
+   "next": "nhau_dui"
+  },
+  {
+   "id": "ho",
+   "text": "Hò lên",
+   "next": "nhau_ho"
+  },
+  {
+   "id": "doi_d",
+   "text": "(Ghé ngồi xổm cạnh Đức)",
+   "next": "nhau_doi_d"
+  },
+  {
+   "id": "doi_a",
+   "text": "(Ghé ngồi xổm cạnh An)",
+   "next": "nhau_doi_a"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "a": {"ham":0.85},
+  "ă": {"ham":0.75},
+  "â": {"ham":0.5},
+  "e": {"ham":0.5,"cangMoi":0.5},
+  "ê": {"ham":0.38,"cangMoi":0.6},
+  "i": {"ham":0.2,"cangMoi":0.8},
+  "y": {"ham":0.2,"cangMoi":0.8},
+  "o": {"ham":0.7,"chumMoi":0.65},
+  "ô": {"ham":0.48,"chumMoi":0.8},
+  "ơ": {"ham":0.45,"chumMoi":0.2},
+  "u": {"ham":0.25,"chumMoi":1},
+  "ư": {"ham":0.24,"cangMoi":0.4},
+  "m": {"damCam":0.3},
+  "b": {"damCam":0.3},
+  "p": {"damCam":0.3},
+  "v": {"ham":0.1,"haMoi":0.2},
+  " ": {}
+}

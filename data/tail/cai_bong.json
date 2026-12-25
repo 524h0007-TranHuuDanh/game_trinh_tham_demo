@@ -1,0 +1,17 @@
+{
+ "map": "pho",
+ "after": "xong_quan",
+ "until": "xong_nga",
+ "shadow": true,
+ "area": [
+  146,
+  246
+ ],
+ "crew": [
+  {
+   "name": "",
+   "cast": "detective_hs",
+   "lag": 14
+  }
+ ]
+}

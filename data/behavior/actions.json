@@ -1,0 +1,1262 @@
+{
+ "DI": {
+  "group": "di_chuyen",
+  "code": "HD01",
+  "name": "Đi",
+  "means": [
+   "MOVING"
+  ],
+  "never": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS"
+    ]
+   }
+  ]
+ },
+ "CHAY": {
+  "group": "di_chuyen",
+  "code": "HD02",
+  "name": "Chạy",
+  "means": [
+   "MOVING",
+   "RUNNING"
+  ],
+  "never": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS"
+    ]
+   }
+  ]
+ },
+ "NHAY": {
+  "group": "di_chuyen",
+  "code": "HD03",
+  "name": "Nhảy",
+  "means": [
+   "MOVING"
+  ],
+  "never": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS"
+    ],
+    "likes": [
+     "TORSO",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Nhảy"
+   }
+  ]
+ },
+ "CHAP_TAY": {
+  "group": "giao_tiep",
+  "code": "HD10",
+  "name": "Chắp tay trước",
+  "means": [
+   "POLITE"
+  ],
+  "never": [
+   "RUNNING"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "LEGS",
+     "TORSO"
+    ],
+    "pose": "Chắp tay trước"
+   }
+  ]
+ },
+ "NOI_CHUYEN": {
+  "group": "giao_tiep",
+  "code": "HD11",
+  "name": "Nói chuyện",
+  "means": [
+   "ADDRESSING"
+  ],
+  "never": [
+   "HIDING_FACE"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD",
+     "HAND_LEFT"
+    ],
+    "pose": "Nói chuyện"
+   },
+   {
+    "uses": [
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD"
+    ],
+    "mirror": true,
+    "pose": "Nói chuyện"
+   },
+   {
+    "uses": [
+     "HEAD"
+    ],
+    "likes": [
+     "TORSO"
+    ],
+    "pose": "Nói chuyện"
+   }
+  ]
+ },
+ "KHOANH_TAY": {
+  "group": "tu_the",
+  "code": "HD12",
+  "name": "Khoanh tay",
+  "never": [
+   "GREETING",
+   "BREAKDOWN",
+   "RUNNING"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "LEGS",
+     "TORSO"
+    ],
+    "pose": "Khoanh tay"
+   }
+  ]
+ },
+ "CHONG_HONG": {
+  "group": "tu_the",
+  "code": "HD13",
+  "name": "Chống hông",
+  "never": [
+   "BREAKDOWN",
+   "RUNNING",
+   "POLITE"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "LEGS",
+     "TORSO"
+    ],
+    "pose": "Chống hông"
+   },
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "LEGS",
+     "TORSO"
+    ],
+    "pose": "Chống hông"
+   },
+   {
+    "uses": [
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "LEGS",
+     "TORSO"
+    ],
+    "mirror": true,
+    "pose": "Chống hông"
+   }
+  ]
+ },
+ "SUY_NGHI": {
+  "group": "tu_the",
+  "code": "HD14",
+  "name": "Suy nghĩ",
+  "means": [
+   "FOCUSED"
+  ],
+  "never": [
+   "BREAKDOWN",
+   "RUNNING"
+  ],
+  "face": "SUY_TU",
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "LEGS",
+     "TORSO",
+     "HEAD",
+     "HAND_LEFT"
+    ],
+    "pose": "Suy nghĩ"
+   },
+   {
+    "uses": [
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD"
+    ],
+    "mirror": true,
+    "pose": "Suy nghĩ"
+   }
+  ]
+ },
+ "GHI_SO": {
+  "group": "tu_the",
+  "code": "HD15",
+  "name": "Ghi sổ",
+  "means": [
+   "FOCUSED"
+  ],
+  "never": [
+   "HIDING_FACE",
+   "BREAKDOWN",
+   "RUNNING"
+  ],
+  "face": "NGHIEM_NGHI",
+  "ways": [
+   {
+    "uses": [
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Ghi sổ"
+   }
+  ]
+ },
+ "CHI_TAY": {
+  "group": "giao_tiep",
+  "code": "HD16",
+  "name": "Chỉ tay",
+  "means": [
+   "ADDRESSING"
+  ],
+  "never": [
+   "GREETING",
+   "POLITE"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "LEGS",
+     "TORSO"
+    ],
+    "pose": "Chỉ tay"
+   },
+   {
+    "uses": [
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "LEGS",
+     "TORSO"
+    ],
+    "mirror": true,
+    "pose": "Chỉ tay"
+   }
+  ]
+ },
+ "MOI_TAY": {
+  "group": "giao_tiep",
+  "code": "HD29",
+  "name": "Mời bằng tay",
+  "means": [
+   "ADDRESSING",
+   "INVITING"
+  ],
+  "never": [
+   "ANGRY",
+   "BREAKDOWN",
+   "RUNNING"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD",
+     "LEGS"
+    ],
+    "pose": "Mời tay"
+   },
+   {
+    "uses": [
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD",
+     "LEGS"
+    ],
+    "mirror": true,
+    "pose": "Mời tay"
+   }
+  ]
+ },
+ "DO_TAY": {
+  "group": "tuong_tac",
+  "code": "HD28",
+  "name": "Đỡ tay",
+  "means": [
+   "HELPING",
+   "PLANTED"
+  ],
+  "never": [
+   "RUNNING",
+   "BREAKDOWN"
+  ],
+  "seconds": 1.2,
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT",
+     "TORSO"
+    ],
+    "likes": [
+     "HEAD",
+     "LEGS"
+    ],
+    "pose": "Đỡ tay"
+   },
+   {
+    "uses": [
+     "HAND_LEFT",
+     "TORSO"
+    ],
+    "likes": [
+     "HEAD",
+     "LEGS"
+    ],
+    "mirror": true,
+    "pose": "Đỡ tay"
+   }
+  ]
+ },
+ "VAY_TAY": {
+  "group": "giao_tiep",
+  "code": "HD17",
+  "name": "Vẫy tay",
+  "means": [
+   "GREETING",
+   "ADDRESSING"
+  ],
+  "never": [
+   "HIDING_FACE",
+   "BREAKDOWN",
+   "ANGRY"
+  ],
+  "face": "MIM_CUOI",
+  "seconds": 3,
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "HEAD"
+    ],
+    "pose": "Vẫy tay"
+   },
+   {
+    "uses": [
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "HEAD"
+    ],
+    "mirror": true,
+    "pose": "Vẫy tay"
+   }
+  ]
+ },
+ "CUI_CHAO": {
+  "group": "giao_tiep",
+  "code": "HD18",
+  "name": "Cúi chào",
+  "means": [
+   "GREETING",
+   "ADDRESSING",
+   "PLANTED",
+   "POLITE"
+  ],
+  "never": [
+   "HIDING_FACE",
+   "BREAKDOWN"
+  ],
+  "face": "DIU_DANG",
+  "seconds": 3.3,
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HEAD"
+    ],
+    "likes": [
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Cúi chào"
+   }
+  ]
+ },
+ "QUY_SO_CUU": {
+  "group": "tu_the",
+  "code": "HD19",
+  "name": "Quỳ sơ cứu",
+  "means": [
+   "FOCUSED",
+   "PLANTED"
+  ],
+  "never": [
+   "GREETING",
+   "HIDING_FACE"
+  ],
+  "face": "NGHIEM_NGHI",
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "HEAD"
+    ],
+    "pose": "Quỳ sơ cứu"
+   }
+  ]
+ },
+ "NGOI_XOM": {
+  "group": "tu_the",
+  "code": "HD20",
+  "name": "Ngồi xổm",
+  "means": [
+   "PLANTED"
+  ],
+  "never": [
+   "POLITE"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO"
+    ],
+    "likes": [
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Ngồi xổm"
+   }
+  ]
+ },
+ "OM_NGUC": {
+  "group": "cam_xuc",
+  "code": "HD21",
+  "name": "Ôm ngực",
+  "face": "RUNG_RUNG",
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD"
+    ],
+    "pose": "Ôm ngực"
+   },
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD"
+    ],
+    "pose": "Ôm ngực"
+   },
+   {
+    "uses": [
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD"
+    ],
+    "mirror": true,
+    "pose": "Ôm ngực"
+   }
+  ]
+ },
+ "OM_MAT_KHOC": {
+  "group": "cam_xuc",
+  "code": "HD22",
+  "name": "Ôm mặt khóc",
+  "means": [
+   "HIDING_FACE",
+   "BREAKDOWN",
+   "SAD"
+  ],
+  "never": [
+   "GREETING",
+   "HAPPY",
+   "FOCUSED",
+   "POLITE"
+  ],
+  "face": "KHOC",
+  "ways": [
+   {
+    "uses": [
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "TORSO"
+    ],
+    "pose": "Khóc"
+   },
+   {
+    "uses": [
+     "HEAD",
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "TORSO"
+    ],
+    "pose": "Ôm mặt một tay"
+   },
+   {
+    "uses": [
+     "HEAD",
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "TORSO"
+    ],
+    "mirror": true,
+    "pose": "Ôm mặt một tay"
+   }
+  ]
+ },
+ "GIO_HAI_TAY": {
+  "group": "cam_xuc",
+  "code": "HD23",
+  "name": "Giơ hai tay",
+  "never": [
+   "POLITE"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD"
+    ],
+    "pose": "Giơ hai tay"
+   }
+  ]
+ },
+ "LAU_NUOC_MAT": {
+  "group": "cam_xuc",
+  "code": "HD24",
+  "name": "Lau nước mắt",
+  "means": [
+   "SAD"
+  ],
+  "never": [
+   "HAPPY",
+   "ANGRY"
+  ],
+  "face": "RUNG_RUNG",
+  "seconds": 3.4,
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "HEAD"
+    ],
+    "pose": "Lau nước mắt"
+   },
+   {
+    "uses": [
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "HEAD"
+    ],
+    "mirror": true,
+    "pose": "Lau nước mắt"
+   }
+  ]
+ },
+ "BIT_MIENG": {
+  "group": "cam_xuc",
+  "code": "HD25",
+  "name": "Bịt miệng",
+  "never": [
+   "GREETING"
+  ],
+  "face": "SUNG_SO",
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD"
+    ],
+    "pose": "Bịt miệng"
+   },
+   {
+    "uses": [
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD"
+    ],
+    "mirror": true,
+    "pose": "Bịt miệng"
+   }
+  ]
+ },
+ "GAT_DAU": {
+  "group": "giao_tiep",
+  "code": "HD26",
+  "name": "Gật đầu",
+  "means": [
+   "AGREEING"
+  ],
+  "never": [
+   "BREAKDOWN",
+   "REFUSING"
+  ],
+  "seconds": 1.7,
+  "ways": [
+   {
+    "uses": [
+     "HEAD"
+    ],
+    "pose": "Gật đầu"
+   }
+  ]
+ },
+ "LAC_DAU": {
+  "group": "giao_tiep",
+  "code": "HD27",
+  "name": "Lắc đầu",
+  "means": [
+   "REFUSING"
+  ],
+  "never": [
+   "AGREEING"
+  ],
+  "seconds": 1.9,
+  "ways": [
+   {
+    "uses": [
+     "HEAD"
+    ],
+    "pose": "Lắc đầu"
+   }
+  ]
+ },
+ "NGAP": {
+  "code": "HD30",
+  "group": "tu_the",
+  "name": "Ngáp",
+  "never": [
+   "RUNNING"
+  ],
+  "face": "NGAP",
+  "seconds": 2.6,
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD"
+    ],
+    "pose": "Che miệng ngáp"
+   },
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD"
+    ],
+    "mirror": true,
+    "pose": "Che miệng ngáp"
+   }
+  ]
+ },
+ "THO_DAI": {
+  "code": "HD31",
+  "group": "cam_xuc",
+  "name": "Thở dài",
+  "never": [
+   "RUNNING"
+  ],
+  "face": "THO_DAI",
+  "seconds": 2.8,
+  "ways": [
+   {
+    "uses": [
+     "TORSO",
+     "HEAD"
+    ],
+    "likes": [],
+    "pose": "Thở dài"
+   }
+  ]
+ },
+ "VUON_VAI": {
+  "code": "HD32",
+  "group": "tu_the",
+  "name": "Vươn vai",
+  "never": [
+   "RUNNING"
+  ],
+  "seconds": 3,
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD"
+    ],
+    "pose": "Vươn vai"
+   }
+  ]
+ },
+ "NHUN_VAI": {
+  "code": "HD33",
+  "group": "giao_tiep",
+  "name": "Nhún vai",
+  "never": [
+   "RUNNING"
+  ],
+  "seconds": 1.6,
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "likes": [
+     "HEAD"
+    ],
+    "pose": "Nhún vai"
+   }
+  ]
+ },
+ "GAI_DAU": {
+  "code": "HD34",
+  "group": "tu_the",
+  "name": "Gãi sau đầu",
+  "never": [
+   "RUNNING"
+  ],
+  "seconds": 2.6,
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "HEAD"
+    ],
+    "pose": "Gãi sau đầu"
+   },
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "HEAD"
+    ],
+    "mirror": true,
+    "pose": "Gãi sau đầu"
+   }
+  ]
+ },
+ "VEN_TOC": {
+  "code": "HD35",
+  "group": "tu_the",
+  "name": "Vén tóc sau tai",
+  "never": [
+   "RUNNING"
+  ],
+  "seconds": 1.7,
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "HEAD"
+    ],
+    "pose": "Vén tóc sau tai"
+   },
+   {
+    "uses": [
+     "HAND_RIGHT"
+    ],
+    "likes": [
+     "HEAD"
+    ],
+    "mirror": true,
+    "pose": "Vén tóc sau tai"
+   }
+  ]
+ },
+ "DA_SOI": {
+  "code": "HD36",
+  "group": "di_chuyen",
+  "name": "Đá viên sỏi",
+  "never": [
+   "RUNNING"
+  ],
+  "seconds": 1.3,
+  "ways": [
+   {
+    "uses": [
+     "LEGS"
+    ],
+    "likes": [
+     "TORSO",
+     "HEAD"
+    ],
+    "pose": "Đá sỏi"
+   }
+  ]
+ },
+ "NE_NGUOI": {
+  "code": "HD37",
+  "group": "tuong_tac",
+  "name": "Né người",
+  "never": [
+   "RUNNING"
+  ],
+  "seconds": 1.4,
+  "ways": [
+   {
+    "uses": [
+     "TORSO"
+    ],
+    "likes": [
+     "HEAD"
+    ],
+    "pose": "Né người"
+   }
+  ]
+ },
+ "NHIN_TAY": {
+  "code": "HD38",
+  "group": "tu_the",
+  "name": "Nhìn xuống tay",
+  "never": [
+   "RUNNING"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "HAND_RIGHT",
+     "HAND_LEFT",
+     "HEAD"
+    ],
+    "likes": [
+     "TORSO"
+    ],
+    "pose": "Nhìn tay"
+   }
+  ]
+ },
+ "RUA_CHEN": {
+  "group": "tu_dung",
+  "code": "TD01",
+  "name": "Rửa chén",
+  "never": [
+   "RUNNING"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Rửa chén"
+   }
+  ]
+ },
+ "QUAT_MAT": {
+  "group": "tu_dung",
+  "code": "TD02",
+  "name": "Quạt mát",
+  "never": [
+   "RUNNING"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Quạt mát"
+   }
+  ]
+ },
+ "NHIP_CHAN": {
+  "group": "tu_dung",
+  "code": "TD03",
+  "name": "Nhịp chân",
+  "means": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Nhịp chân"
+   }
+  ]
+ },
+ "NAM_QUAI_TUI": {
+  "group": "tu_dung",
+  "code": "TD04",
+  "name": "Nắm quai túi",
+  "never": [
+   "RUNNING"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "HAND_LEFT"
+    ],
+    "pose": "Nắm quai túi"
+   }
+  ]
+ },
+ "NGONG_KHACH": {
+  "group": "tu_dung",
+  "code": "TD05",
+  "name": "Ngóng khách",
+  "never": [
+   "RUNNING"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Ngóng khách"
+   }
+  ]
+ },
+ "CAM_MOT_TAY_XEM": {
+  "group": "tu_dung",
+  "code": "TD06",
+  "name": "Cầm một tay xem",
+  "never": [
+   "RUNNING"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Cầm một tay xem"
+   }
+  ]
+ },
+ "MOT_TAY_TUI": {
+  "group": "tu_dung",
+  "code": "TD07",
+  "name": "Một tay túi",
+  "never": [
+   "RUNNING"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Một tay túi"
+   }
+  ]
+ },
+ "NGOI_NHAU": {
+  "group": "tu_dung",
+  "code": "TD08",
+  "name": "Ngồi ghế đẩu cầm lon",
+  "means": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Nhậu cầm lon"
+   }
+  ]
+ },
+ "NGOI_HO": {
+  "group": "tu_dung",
+  "code": "TD09",
+  "name": "Ngồi ghế đẩu hò",
+  "means": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Nhậu hò"
+   }
+  ]
+ },
+ "NGOI_GUC": {
+  "group": "tu_dung",
+  "code": "TD10",
+  "name": "Ngồi gục",
+  "means": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Nhậu gục"
+   }
+  ]
+ },
+ "NGOI_BET_DAT": {
+  "group": "tu_dung",
+  "code": "TD11",
+  "name": "Ngồi bệt dưới sàn",
+  "means": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Kết ngồi bệt"
+   }
+  ]
+ },
+ "NGOI_TRAM_NGAM": {
+  "group": "tu_dung",
+  "code": "TD12",
+  "name": "Ngồi trầm ngâm",
+  "means": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Ngồi trầm ngâm"
+   }
+  ]
+ },
+ "NGOI_LUOT_MAY": {
+  "group": "tu_dung",
+  "code": "TD13",
+  "name": "Ngồi lướt máy",
+  "means": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Ngồi lướt điện thoại"
+   }
+  ]
+ },
+ "CAM_LY": {
+  "group": "tu_dung",
+  "code": "TD14",
+  "name": "Cầm ly đứng",
+  "means": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Cầm ly"
+   }
+  ]
+ },
+ "HAT_HO": {
+  "group": "tu_dung",
+  "code": "TD15",
+  "name": "Đứng hát gào",
+  "means": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Cầm một tay xem"
+   }
+  ]
+ },
+ "NAM_NGU": {
+  "group": "tu_dung",
+  "code": "TD16",
+  "name": "Nằm ngủ",
+  "means": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Nằm ngủ"
+   }
+  ]
+ },
+ "HUT_THUOC": {
+  "group": "tu_dung",
+  "code": "TD17",
+  "name": "Đứng hút thuốc",
+  "means": [
+   "PLANTED"
+  ],
+  "ways": [
+   {
+    "uses": [
+     "LEGS",
+     "TORSO",
+     "HEAD",
+     "HAND_RIGHT",
+     "HAND_LEFT"
+    ],
+    "pose": "Hút thuốc"
+   }
+  ]
+ }
+}

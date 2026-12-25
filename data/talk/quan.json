@@ -1,0 +1,108 @@
+{
+ "mark": "mo_tu",
+ "lines": [
+  {
+   "need": "buoc_quan",
+   "who": "Thầy Quân",
+   "text": "Em nói thầy vậy trước người ta. Thầy không quên đâu."
+  },
+  {
+   "who": "",
+   "text": "Nghe tên Linh, việc đầu tiên thầy Quân làm là đứng dậy đóng cửa."
+  },
+  {
+   "who": "Thầy Quân",
+   "text": "Chuyện cũ rồi. Hai cậu cần gì thì gửi đơn lên văn phòng."
+  },
+  {
+   "who": "",
+   "text": "Tay thầy đặt lên ổ khóa cái tủ sắt, rồi bỏ xuống."
+  },
+  {
+   "show": [
+    {
+     "of": [
+      "trang_tamsu",
+      "bai_4"
+     ],
+     "lines": [
+      {
+       "who": "Thầy Quân",
+       "text": "Tôi đọc rồi. Đọc hết hai trăm bình luận."
+      },
+      {
+       "who": "Thầy Quân",
+       "text": "Đóng cửa là vì em ấy khóc. Tôi đâu có nói được câu đó với ai."
+      }
+     ]
+    },
+    {
+     "of": [
+      "trang_quan",
+      "anh_dalat"
+     ],
+     "lines": [
+      {
+       "who": "Thầy Quân",
+       "text": "Tối đó tôi ở Đà Lạt. Tôi biết cậu hỏi vì chuyện gì."
+      },
+      {
+       "who": "Thầy Quân",
+       "text": "Sáng Chủ nhật về tới, tôi khóa cái tủ này. Tháng sau tôi được biên chế."
+      }
+     ]
+    },
+    {
+     "of": [
+      "thao",
+      "ghi_am",
+      "so_no",
+      "so_linh",
+      "hau"
+     ],
+     "done": true,
+     "lines": [
+      {
+       "who": "",
+       "text": "Thầy đọc mẩu giấy. Đọc xong, thầy gỡ kính ra, rồi không biết để đâu."
+      },
+      {
+       "who": "Thầy Quân",
+       "text": "Em ấy có nói với người khác nữa. Vậy mà tôi cứ tưởng chỉ có mình tôi biết."
+      },
+      {
+       "who": "",
+       "text": "Ổ khóa kẹt. Thầy vặn tới lần thứ ba mới được."
+      },
+      {
+       "who": "",
+       "text": "An nhổ xuống ngay cạnh giày thầy, đứng chờ. Thầy không nói gì."
+      },
+      {
+       "who": "Thầy Quân",
+       "text": "Hai cậu đọc ở đây. Tôi ra ngoài một lát."
+      }
+     ]
+    }
+   ],
+   "else": [
+    [
+     {
+      "who": "Thầy Quân",
+      "text": "Cái này thì liên quan gì tới tôi?"
+     }
+    ],
+    [
+     {
+      "who": "",
+      "text": "Thầy nhìn mẩu giấy, rồi nhìn đồng hồ."
+     },
+     {
+      "who": "Thầy Quân",
+      "text": "Ai đưa cậu tới đây? Em ấy có nói với ai đâu."
+     }
+    ]
+   ]
+  }
+ ]
+}

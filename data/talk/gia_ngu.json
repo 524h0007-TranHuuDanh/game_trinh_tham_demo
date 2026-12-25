@@ -1,0 +1,99 @@
+{
+ "mark": "gia_ngu",
+ "lines": [
+  {
+   "who": "",
+   "text": "Mấy đêm liền Đức ghé “coi mày sống không”, nấu mì, ngủ lại sofa."
+  },
+  {
+   "who": "Đức",
+   "text": "Tao coi giùm xấp giấy cho. Phòng mày ẩm, mốc hết."
+  },
+  {
+   "who": "",
+   "text": "Đêm đó Khải để mấy tờ trên bảng y nguyên rồi đi nằm."
+  },
+  {
+   "choices": [
+    {
+     "text": "Chụp cái bảng trước khi ngủ",
+     "lines": [
+      {
+       "who": "Sáng ra so ảnh",
+       "text": "thiếu một tờ. Tờ đó nằm dưới đáy sọt rác, xé đôi. Ảnh không cho biết ai."
+      }
+     ]
+    },
+    {
+     "text": "Ghim một tờ giấy giả",
+     "lines": [
+      {
+       "who": "",
+       "text": "Sáng ra, đúng tờ giả đó biến mất. Người lấy tin là thật.",
+       "mark": "biet_co_nguoi"
+      }
+     ]
+    },
+    {
+     "text": "Giả ngủ",
+     "lines": [
+      {
+       "who": "",
+       "text": "Ba giờ. Chiếc ghế kêu. Một bàn tay gỡ đinh ghim, gỡ rất khéo, không để rách lỗ."
+      },
+      {
+       "choices": [
+        {
+         "text": "Bật đèn",
+         "lines": [
+          {
+           "who": "Đức",
+           "text": "Tao… dọn giùm mày.",
+           "mark": "bat_duoc_duc"
+          },
+          {
+           "choices": [
+            {
+             "text": "“Để đó.”",
+             "lines": [
+              {
+               "who": "",
+               "text": "Nó để đó. Tay còn run."
+              }
+             ]
+            },
+            {
+             "text": "“Mày lấy bao nhiêu lần rồi?”",
+             "lines": [
+              {
+               "who": "Đức",
+               "text": "Đủ để mày còn ngủ được."
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "text": "Nằm im",
+         "lines": [
+          {
+           "who": "",
+           "text": "Đức đứng nhìn Khải ngủ rất lâu. Nó kéo mền lên cho bạn. Rồi mới cầm tờ giấy đi."
+          },
+          {
+           "who": "Đức",
+           "text": "Ngủ đi. Ngủ như hồi đó đi.",
+           "mark": "biet_co_nguoi"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

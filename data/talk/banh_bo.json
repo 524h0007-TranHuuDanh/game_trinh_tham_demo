@@ -1,0 +1,39 @@
+{
+ "mark": "",
+ "lines": [
+  {
+   "who": "Chị bán bánh",
+   "text": "Bánh bò bông hông em? Xanh hay trắng?"
+  },
+  {
+   "choices": [
+    {
+     "text": "“Trắng.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Trả tiền xong, nó cầm bịch bánh đi một quãng xa, không ăn miếng nào."
+      },
+      {
+       "who": "",
+       "text": "Nó không bao giờ ăn loại trắng. Nó chỉ mua."
+      }
+     ]
+    },
+    {
+     "text": "“Xanh.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Loại xanh xanh mắc lắm, một giọng đàn ông giả bộ suy nghĩ rất lâu trong đầu nó."
+      },
+      {
+       "who": "",
+       "text": "Chiều đó ông không về."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

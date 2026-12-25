@@ -1,0 +1,212 @@
+{
+ "chapters": [
+  {
+   "mark": "nhau",
+   "title": "CHƯƠNG 1 · SINH NHẬT",
+   "goal": "Hai thằng đang đợi ở tiệm An, đầu hẻm."
+  },
+  {
+   "mark": "anh_tho",
+   "title": "CHƯƠNG 2 · CUỐI HÀNH LANG BÊN TRÁI",
+   "goal": "Nhà cô Hạnh. Cổng xanh."
+  },
+  {
+   "mark": "dieu_tra",
+   "title": "CHƯƠNG 3 · BẢNG GHIM",
+   "goal": "Trong phòng mình còn một tấm bảng trống."
+  },
+  {
+   "mark": "gap_minh",
+   "title": "CHƯƠNG 3 · NGƯỜI THỨ NHẤT",
+   "goal": "Trong sổ Linh chỉ có một cái tên.",
+   "hints": [
+    "Cuốn sổ nằm trong hồ sơ, chưa đọc kỹ.",
+    "Tên đó giờ bán quạt máy, bên kia cầu."
+   ]
+  },
+  {
+   "mark": "xong_minh",
+   "title": "CHƯƠNG 3 · SỢI CHỈ ĐỎ",
+   "goal": "Anh ta nhớ cái gì mà mình không nhớ?",
+   "hints": [
+    "Mấy câu vừa nghe, viết ra giấy thì dễ nghĩ hơn.",
+    "Tấm bảng ở nhà còn cuộn chỉ đỏ chưa dùng."
+   ]
+  },
+  {
+   "mark": "rinh",
+   "title": "CHƯƠNG 4 · ĐỨA BẠN THÂN NHẤT",
+   "goal": "Vy, ngồi cùng bàn với Linh, giờ làm ở phòng giao dịch. An với Đức núp sẵn bên kia đường."
+  },
+  {
+   "mark": "gap_vy",
+   "title": "CHƯƠNG 4 · HAI CHỤC BƯỚC",
+   "goal": "Theo Vy coi cô đi đâu. Đừng để cô thấy.",
+   "hints": [
+    "Cô ngoái lại thì đứng sau cái gì đó.",
+    "Cái gì đáng nhớ thì chụp. Máy còn năm tấm."
+   ]
+  },
+  {
+   "mark": "xong_vy",
+   "title": "CHƯƠNG 4 · BỮA NAY KẸT RỒI",
+   "goal": "Có phòng mà không muốn ở. Vì sao?",
+   "hints": [
+    "Nghe lại cái ghi âm một lần nữa coi.",
+    "Hai thứ để cạnh nhau trên bảng thì khác với để riêng."
+   ]
+  },
+  {
+   "mark": "gap_loan",
+   "title": "CHƯƠNG 5 · BÀN SỐ BẢY",
+   "goal": "Quán Mưa. Tháng Ba Linh nghỉ ở đó."
+  },
+  {
+   "mark": "xong_loan",
+   "title": "CHƯƠNG 5 · NHỮNG CUỘC GỌI",
+   "goal": "Cô Loan tin giấy hơn tin mình.",
+   "hints": [
+    "Trên quầy có tới hai cuốn sổ.",
+    "Mấy số máy này hình như thấy ở đâu rồi."
+   ]
+  },
+  {
+   "mark": "gap_hau",
+   "title": "CHƯƠNG 6 · NHỮNG NGƯỜI ĐỨNG CA",
+   "goal": "Pha chế hồi đó giờ có xe cà phê riêng."
+  },
+  {
+   "mark": "xong_hau",
+   "title": "CHƯƠNG 6 · HAI TIẾNG CHUÔNG",
+   "goal": "Người giữ cái bảng tên có kể hết không?",
+   "hints": [
+    "Lời nói thì coi trên miệng, giờ giấc thì coi trong sổ.",
+    "Hậu có sổ của Hậu, quán có sổ của quán.",
+    "Trên bảng ghim có một tờ hỏi mà mình chưa trả lời."
+   ]
+  },
+  {
+   "mark": "hen_thao",
+   "title": "CHƯƠNG 6 · THẢO",
+   "goal": "Người đứng ca tối đã về quê. Không ai có số.",
+   "hints": [
+    "Người ta về quê thì vẫn phải bán cái gì đó để sống.",
+    "Điện thoại tra được nhiều thứ hơn là đường đi.",
+    "Khô cá. Cái Bè.",
+    "Trang nào có số thì bấm gọi thử."
+   ]
+  },
+  {
+   "mark": "gap_thao",
+   "title": "CHƯƠNG 6 · THẢO",
+   "goal": "Sáng thứ Bảy. Ghế chờ bến xe miền Tây."
+  },
+  {
+   "mark": "xong_thao",
+   "title": "CHƯƠNG 6 · CHỮ THỨ HAI",
+   "goal": "Tờ giấy hỏi “Ai ép?” không còn đúng nữa.",
+   "hints": [
+    "Tấm ảnh Thảo đưa, chưa soi hết các góc.",
+    "Trên bảng có một câu, viết được một nửa."
+   ]
+  },
+  {
+   "mark": "mo_tu",
+   "title": "CHƯƠNG 7 · GIẢNG ĐƯỜNG",
+   "goal": "Chiều nào Linh cũng vô phòng thầy cố vấn, đóng cửa.",
+   "hints": [
+    "Trên mạng chắc còn người nhớ chuyện đó.",
+    "Thầy cứ tưởng chỉ có mình thầy biết Linh sợ.",
+    "Có người khác từng nghe Linh nói. Đưa thầy coi."
+   ]
+  },
+  {
+   "mark": "xong_quan",
+   "title": "CHƯƠNG 7 · DÒNG ĐỂ TRỐNG",
+   "goal": "Tủ mở rồi.",
+   "hints": [
+    "Đọc cả xấp, đừng chỉ đọc trang đầu."
+   ]
+  },
+  {
+   "mark": "xong_nga",
+   "title": "CHƯƠNG 7 · CÂU HỎI SAU GIỜ",
+   "goal": "Sáng thứ Tư, Linh học cô Nga.",
+   "hints": [
+    "Cô nhớ câu hỏi chứ không nhớ người hỏi.",
+    "Ghim câu hỏi đó lên, rồi đưa cô coi."
+   ]
+  },
+  {
+   "mark": "pha_an",
+   "title": "CHƯƠNG 8 · KHỚP HẾT RỒI",
+   "goal": "Hai đứa đang đợi ở nhà.",
+   "hints": [
+    "Gặp đủ Minh, Vy, Hậu, cô Nga thì về phòng.",
+    "Cái khung ảnh trên quầy Minh có mặt sau."
+   ]
+  },
+  {
+   "mark": "doan_ai_viet",
+   "title": "CHƯƠNG 8 · GIỌNG VĂN",
+   "goal": "Vy gửi bốn tấm ảnh. Bốn bài, một giọng.",
+   "hints": [
+    "Đọc lớn lên coi. Nghe giống ai?",
+    "Trên kệ sách phòng mình có mấy thứ lâu rồi không mở.",
+    "Câu hỏi nằm trên bảng, chờ một cái tên."
+   ]
+  },
+  {
+   "mark": "xong_duc",
+   "title": "CHƯƠNG 8 · TIẾNG CHÉN DƯỚI BẾP",
+   "goal": "Đức đang rửa chén dưới nhà.",
+   "hints": [
+    "Nói không thì nó cãi. Đưa hai thứ nằm cạnh nhau thì khó cãi hơn.",
+    "Bài đăng. Rồi cuốn tập."
+   ]
+  },
+  {
+   "mark": "dung_tro",
+   "title": "CHƯƠNG 9 · VIÊN GẠCH",
+   "goal": "Phòng số 2, trọ bà Sáu."
+  },
+  {
+   "mark": "gap_sau",
+   "title": "CHƯƠNG 9 · BÀ CHỦ TRỌ",
+   "goal": "Bà Sáu đứng nép ngoài cửa."
+  },
+  {
+   "mark": "xong_tro",
+   "title": "CHƯƠNG 9 · NHỮNG TẤM HÌNH",
+   "goal": "Ai có mặt, ai không? Ai đẩy cái ghế vô?",
+   "hints": [
+    "Tờ kẻ ô còn mấy ô trống.",
+    "Khung ảnh của Minh, sổ chấm công, bảng chương trình ở Đà Lạt, sổ trực ký túc xá.",
+    "Tờ kẻ ô có một cột chưa ai viết tên."
+   ]
+  },
+  {
+   "mark": "xong_me",
+   "title": "CHƯƠNG 10 · MẸ",
+   "goal": "Đám tang đó, mẹ đi với ai?"
+  },
+  {
+   "mark": "xong_ngankeo",
+   "title": "CHƯƠNG 11 · NGĂN KÉO",
+   "goal": "Bàn làm việc của mình có ba ngăn. Mình hay mở hai."
+  },
+  {
+   "mark": "xong_dung",
+   "title": "CHƯƠNG 12 · DƯỚI GẦM CẦU THANG",
+   "goal": "Một chìa khóa nhỏ, buộc dây dù xanh.",
+   "hints": [
+    "Dưới nhà có một cánh cửa mình chưa hỏi tới bao giờ."
+   ]
+  },
+  {
+   "mark": "het",
+   "title": "CHƯƠNG 13 · CỔNG XANH",
+   "goal": "Cô Hạnh quét sân từ sớm."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "mark": "an_noi",
+ "lines": [
+  {
+   "who": "",
+   "text": "Đêm, trên nóc tiệm sửa xe."
+  },
+  {
+   "who": "An",
+   "text": "Tối đó mày ở đâu?"
+  },
+  {
+   "who": "",
+   "text": "Khải không trả lời. An cũng không đợi."
+  },
+  {
+   "who": "An",
+   "text": "Mày coi cái hình rồi."
+  },
+  {
+   "who": "An",
+   "text": "Lớp Chín. Nó đứng ngoài cổng chờ, tao tưởng chờ ai, định ra chở. Mày ra. Mặt nó sáng lên."
+  },
+  {
+   "who": "An",
+   "text": "Tao lùi. Lùi cái một, khỏi ai biết."
+  },
+  {
+   "who": "An",
+   "text": "Tao lùi để mày giữ. Giữ cho đàng hoàng. Chớ không phải để…"
+  },
+  {
+   "choices": [
+    {
+     "text": "“Xin lỗi.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Xin lỗi tao làm gì. Tao có mất cái gì đâu. Tao đâu có được cái gì."
+      }
+     ]
+    },
+    {
+     "text": "“Sao giờ mới nói?”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Hồi nào nói được? Lúc nó quen mày, lúc nó bỏ mày, hay lúc nó nằm dưới đất?"
+      }
+     ]
+    },
+    {
+     "text": "Ngồi cạnh, không nói",
+     "lines": [
+      {
+       "who": "",
+       "text": "Hai đứa ngồi tới khi trời trắng. An đưa bịch cóc ngâm."
+      },
+      {
+       "who": "An",
+       "text": "Ăn đi. Má tao gửi."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

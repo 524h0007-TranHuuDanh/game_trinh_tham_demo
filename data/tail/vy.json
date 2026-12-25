@@ -1,0 +1,232 @@
+{
+ "map": "pho",
+ "after": "xong_minh",
+ "begins": "rinh",
+ "done": "gap_vy",
+ "name": "Vy",
+ "cast": "ns_vy",
+ "crew": [
+  {
+   "name": "An",
+   "cast": "an",
+   "lag": 1,
+   "aside": 0.35,
+   "at": [
+    -3.75,
+    168.35
+   ]
+  },
+  {
+   "name": "Đức",
+   "cast": "duc",
+   "lag": 1.75,
+   "aside": -0.3,
+   "at": [
+    -3.75,
+    169.2
+   ]
+  }
+ ],
+ "path": [
+  {
+   "at": [
+    3.5,
+    165.3
+   ],
+   "wait": 4,
+   "face": 20,
+   "act": "CAM_MOT_TAY_XEM",
+   "holds": {
+    "right": {
+     "shape": "card",
+     "size": [
+      7,
+      14.5,
+      0.8
+     ],
+     "color": "#22242c",
+     "at": [
+      8.5,
+      1.5,
+      1.8
+     ],
+     "turn": [
+      8,
+      0,
+      0
+     ],
+     "thumb": [
+      4,
+      2,
+      2.6
+     ]
+    }
+   },
+   "sight": {
+    "id": "dt",
+    "text": "Vy đứng ngoài phòng giao dịch, mở điện thoại. Số cũ của Linh vẫn còn lưu. Cô nhìn rồi tắt."
+   }
+  },
+  {
+   "at": [
+    3.35,
+    173.4
+   ],
+   "wait": 7,
+   "face": 178,
+   "act": "KHOANH_TAY",
+   "feel": "SUY_TU",
+   "say": "Vy dừng trước tiệm của Minh. Cô không vô.",
+   "sight": {
+    "id": "minh",
+    "text": "Vy đứng trước tiệm điện máy của Minh, nhìn vô trong. Không ai bước ra."
+   }
+  },
+  {
+   "at": [
+    3,
+    184.5
+   ],
+   "glance": true
+  },
+  {
+   "at": [
+    3.15,
+    194.8
+   ],
+   "wait": 8,
+   "face": 176,
+   "act": "NOI_CHUYEN",
+   "feel": "MIM_CUOI",
+   "carry": {
+    "right": {
+     "shape": "card",
+     "size": [
+      5.6,
+      21,
+      4.6
+     ],
+     "color": "#c8843a",
+     "at": [
+      8,
+      2,
+      1.6
+     ],
+     "turn": [
+      80,
+      0,
+      0
+     ],
+     "thumb": [
+      5,
+      2,
+      3
+     ],
+     "parts": [
+      {
+       "shape": "card",
+       "size": [
+        6.2,
+        10,
+        5
+       ],
+       "at": [
+        0,
+        -4,
+        0
+       ],
+       "color": "#e8e0cc"
+      }
+     ]
+    }
+   },
+   "say": "Người bán: Hai ổ như mọi bữa hả em?",
+   "sight": {
+    "id": "banh_mi",
+    "text": "Vy mua hai ổ bánh mì. Cô đi có một mình."
+   }
+  },
+  {
+   "at": [
+    3.35,
+    205.3
+   ],
+   "wait": 10,
+   "face": 176,
+   "act": "SUY_NGHI",
+   "feel": "BUON",
+   "say": "Vy đặt một ổ lên ghế đá, ngay ngắn, rồi đứng đó.",
+   "sight": {
+    "id": "ghe",
+    "text": "Ổ thứ hai nằm trên ghế đá. Vy đứng chờ chừng mười giây. Không ai tới lấy."
+   }
+  },
+  {
+   "at": [
+    3.15,
+    210.2
+   ],
+   "wait": 5,
+   "face": 178,
+   "act": "VEN_TOC",
+   "feel": "CUOI_THAM",
+   "say": "Vy soi kính cửa nhà ven đường, vén tóc.",
+   "sight": {
+    "id": "kinh",
+    "text": "Vy soi kính. Trong kính có Vy. Sau lưng Vy có ba cái đầu, một trên một dưới một nữa ló ra khỏi tấm bảng."
+   }
+  }
+ ],
+ "speed": 1.15,
+ "near": 3.2,
+ "far": 23,
+ "every": 9,
+ "sight": 19,
+ "lens": 18,
+ "shots": 5,
+ "page": "theo_vy",
+ "talk": "vy",
+ "early": "lo_som",
+ "caught": {
+  "film": "bat_qua_tang",
+  "at": [
+   -4.15,
+   209.3
+  ],
+  "crew": [
+   [
+    -3.95,
+    206.95
+   ],
+   [
+    -3.85,
+    206.2
+   ]
+  ]
+ },
+ "warn": [
+  "An: Khựng lại rồi. Núp!",
+  "Đức: Đứng im. Đừng thở.",
+  "An: Tụi bây làm cái cột điện đi.",
+  "Đức: Đừng có nhìn cổ. Nhìn xuống đất."
+ ],
+ "tense": [
+  "Đức: Cổ nhìn mình kìa.",
+  "An: Giả bộ cột dây giày. Cả ba đứa cột dây giày.",
+  "Đức: Mày đứng ra ngoài hết trơn rồi Khải."
+ ],
+ "lost": [
+  "An: Mất dấu bây giờ. Đi lẹ lên.",
+  "Đức: Cổ đi xa rồi đó."
+ ],
+ "gone": [
+  "An: Ủa. Đâu mất tiêu rồi?",
+  "Đức: Mới đứng đó mà."
+ ],
+ "plain": "Vy đang đi. Không có gì.",
+ "blurry": "Chụp trúng cái lưng thằng An.",
+ "turned": {
+  "id": "mat",
+  "text": "Vy nhìn thẳng vô ống kính. Hình như cô đang nhịn cười."
+ }
+}

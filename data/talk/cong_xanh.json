@@ -1,0 +1,133 @@
+{
+ "film": {
+  "map": "nghia_trang",
+  "cutscene": "ket_nghia_trang"
+ },
+ "mark": "",
+ "lines": [
+  {
+   "who": "Cô Hạnh",
+   "text": "Trời đất, đi đâu sớm dữ? Tới rồi đó hả con? Vô ăn sáng."
+  },
+  {
+   "not": "gat_an",
+   "who": "Cô Hạnh",
+   "text": "Ba đứa đánh lộn hả? Lớn hết rồi mà còn. Đứng đó, bác lấy dầu."
+  },
+  {
+   "need": "gat_an",
+   "who": "Cô Hạnh",
+   "text": "Đi có một mình hả con? Hai đứa kia đâu? Thôi đứng đó, bác lấy dầu."
+  },
+  {
+   "not": "gat_an",
+   "who": "",
+   "text": "An nhìn xuống đất. Đức đứng sau lưng An, đúng một bước, như hồi lớp Bốn."
+  },
+  {
+   "need": "gat_an",
+   "who": "",
+   "text": "Sau lưng không có ai đứng."
+  },
+  {
+   "who": "",
+   "text": "Tới rồi đó hả con."
+  },
+  {
+   "who": "",
+   "text": "Chân nó muốn quay đi. Còn kịp: mỉm cười, đặt mọi thứ lại đúng chỗ, cứ để bà tin như cũ."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Bác ơi. Thằng Đức biết hết. Bác hỏi nó.”",
+     "not": "gat_an",
+     "need": "coi_so_truc",
+     "lines": [
+      {
+       "who": "",
+       "text": "Cô Hạnh không hỏi lại. Bà nhìn Đức."
+      },
+      {
+       "who": "",
+       "text": "Đức đứng đúng một bước sau lưng An. Nó nhìn Khải. Gõ ngón tay lên khung cổng, ba cái."
+      },
+      {
+       "who": "Đức",
+       "text": "…Dạ. Con biết."
+      },
+      {
+       "who": "",
+       "text": "Nó nhận hết. Không kéo theo ai một chữ.",
+       "mark": "do_duc",
+       "film": false
+      },
+      {
+       "who": "",
+       "text": "Mấy tháng sau.",
+       "mark": "het",
+       "film": false
+      }
+     ]
+    },
+    {
+     "text": "“Bác ơi. Linh không có tự đi.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Cây chổi trong tay bà dừng lại."
+      }
+     ]
+    },
+    {
+     "text": "Mỉm cười, quay đi",
+     "lines": [
+      {
+       "who": "",
+       "text": "Được ba bước thì nó đứng lại. Phía sau không ai nói đỡ, không ai nắm vai."
+      },
+      {
+       "who": "Khải",
+       "text": "Bác ơi. Linh không có tự đi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "not": "do_duc",
+   "who": "",
+   "text": "Cổng còn mở. Cây nhang đầu ngày vừa bén, khói đi thẳng lên rồi ngoặt ra phía cửa, chỗ có người."
+  },
+  {
+   "not": "do_duc",
+   "who": "",
+   "text": "Nó hít một hơi, và bắt đầu kể từ đầu, theo đúng thứ tự, lần này không xóa một thứ gì."
+  },
+  {
+   "not": "do_duc",
+   "who": "",
+   "text": "Bà nghe hết. Bà không đánh, không la. Bà tháo tạp dề, xếp lại làm tư, rồi ngồi xuống bậc thềm."
+  },
+  {
+   "not": "do_duc",
+   "who": "",
+   "text": "Rất lâu sau bà mới nói được một câu."
+  },
+  {
+   "not": "do_duc",
+   "who": "Cô Hạnh",
+   "text": "Con ra ngoài đó nói với nó đi. Nói với bác thì bác nghe rồi."
+  },
+  {
+   "not": "do_duc",
+   "who": "Cô Hạnh",
+   "text": "Nói xong thì đi tới chỗ phải tới."
+  },
+  {
+   "not": "do_duc",
+   "who": "",
+   "text": "Trời kéo mây từ phía chợ."
+  }
+ ]
+}

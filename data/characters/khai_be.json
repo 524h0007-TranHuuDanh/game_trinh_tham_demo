@@ -1,0 +1,25 @@
+{
+ "id": "khai_be",
+ "base": "detective_hs",
+ "name": "Khải",
+ "height": 0.67,
+ "shape": {
+  "gender": 0,
+  "headSize": 1.4,
+  "legLength": 0.92,
+  "build": 0.92,
+  "neck": 0.8,
+  "bust": 0.5,
+  "hips": 0.85,
+  "buttocks": 0.85,
+  "waist": 1.15
+ },
+ "colors": {
+  "cloth": "#f4f2f1",
+  "clothShade": "#bdb6c4",
+  "shirt": "#f4f2f1",
+  "trousers": "#2f3a5c",
+  "trousersShade": "#1f2742"
+ },
+ "lines": []
+}

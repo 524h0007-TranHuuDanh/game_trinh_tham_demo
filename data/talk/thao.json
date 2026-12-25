@@ -1,0 +1,244 @@
+{
+ "mark": "gap_thao",
+ "lines": [
+  {
+   "who": "",
+   "text": "Thảo đang cho con uống nước ở ghế chờ. Thấy người xăm trổ thì định đứng dậy, nghe tên Linh thì ngồi im."
+  },
+  {
+   "who": "Thảo",
+   "text": "Một tối dọn quán, đèn tắt hết, nó nói: “Thảo, nếu tui có chuyện gì, bà đừng tin là tui tự làm. Tui còn mẹ.”"
+  },
+  {
+   "choices": [
+    {
+     "text": "“Sao chị không nói với ai?”",
+     "lines": [
+      {
+       "who": "Thảo",
+       "text": "Tui hai mươi tuổi. Lỡ có người làm thật, thì người đó biết nó làm ở đâu, chắc biết luôn tui."
+      }
+     ]
+    },
+    {
+     "text": "“Chị về quê đúng bữa đó.”",
+     "lines": [
+      {
+       "who": "Thảo",
+       "text": "Chín giờ sáng. Vé tui còn giữ. Tui giữ để tự nhắc là tui bỏ nó lại."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ask": {
+    "patience": 5,
+    "topics": [
+     {
+      "id": "so_ai",
+      "words": [
+       "sợ ai",
+       "ai vậy",
+       "người đó",
+       "tên gì",
+       "là ai",
+       "sợ"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Thảo",
+        "text": "Nó không chịu nói tên. Nó nói nói ra thì người ta khổ."
+       },
+       {
+        "who": "Thảo",
+        "text": "Sợ muốn chết mà còn lo cho cái người mình sợ."
+       }
+      ]
+     },
+     {
+      "id": "ban_bay",
+      "words": [
+       "bàn bảy",
+       "khách quen",
+       "đổi ca",
+       "ngồi đâu"
+      ],
+      "lines": [
+       {
+        "who": "Thảo",
+        "text": "Nó đổi ca, tuần sau người đó cũng đổi giờ uống cà phê."
+       },
+       {
+        "who": "Thảo",
+        "text": "Tui nói chắc trùng hợp. Nó nhìn tui như nhìn con nít."
+       }
+      ]
+     },
+     {
+      "id": "tam_anh",
+      "words": [
+       "tấm ảnh",
+       "bức ảnh",
+       "hình",
+       "cây cột",
+       "băng keo"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Thảo",
+        "text": "Bữa đó cả quán chụp chơi. Rửa ra, nó nhìn đúng một góc, rồi xin gỡ."
+       },
+       {
+        "who": "Thảo",
+        "text": "Tui nhìn hoài có thấy gì đâu. Anh nhìn giùm tui coi."
+       }
+      ]
+     },
+     {
+      "id": "bao_ai",
+      "words": [
+       "công an",
+       "trình báo",
+       "nói với ai",
+       "đơn"
+      ],
+      "lines": [
+       {
+        "who": "Thảo",
+        "text": "Nó viết đơn rồi, viết mấy lần. Chỗ quan trọng nhất nó để trống."
+       },
+       {
+        "who": "Thảo",
+        "text": "Ai mà nhận cái đơn không có tên."
+       }
+      ]
+     },
+     {
+      "id": "bua_do",
+      "words": [
+       "bữa đó",
+       "hôm đó",
+       "7/6",
+       "tối cuối",
+       "lần cuối",
+       "về quê"
+      ],
+      "lines": [
+       {
+        "who": "Thảo",
+        "text": "Sáng tui đi. Nó ra tận bến xe đưa tui bịch bánh mì, hai ổ."
+       },
+       {
+        "who": "Thảo",
+        "text": "Nó nói: tới nhà nhớ nhắn. Rồi nó tự bụm miệng, như lỡ nói câu gì ghê lắm."
+       }
+      ]
+     },
+     {
+      "id": "hau",
+      "words": [
+       "hậu",
+       "pha chế"
+      ],
+      "lines": [
+       {
+        "who": "Thảo",
+        "text": "Anh Hậu thì thương nó thiệt. Mà ảnh nhát lắm."
+       }
+      ]
+     }
+    ],
+    "gestures": [
+     {
+      "id": "lui_ra",
+      "text": "Ngồi xuống cho ngang tầm chị",
+      "mood": 1,
+      "lines": [
+       {
+        "who": "",
+        "text": "Khải ngồi xổm xuống. Đứa nhỏ hết núp sau lưng mẹ."
+       }
+      ]
+     },
+     {
+      "id": "cho_sua",
+      "text": "Mua cho đứa nhỏ hộp sữa",
+      "mood": 1,
+      "lines": [
+       {
+        "who": "",
+        "text": "Đứa nhỏ cầm hộp sữa bằng hai tay, nói cảm ơn mà không ra tiếng."
+       },
+       {
+        "who": "Thảo",
+        "text": "Nó tên Linh."
+       },
+       {
+        "who": "",
+        "text": "Chị nói rồi quay mặt đi chỗ khác."
+       }
+      ]
+     }
+    ],
+    "vague": [
+     [
+      {
+       "who": "Thảo",
+       "text": "Anh nói gì tui không hiểu."
+      }
+     ],
+     [
+      {
+       "who": "",
+       "text": "Loa bến xe kêu tên một chuyến. Chị không nghe rõ."
+      }
+     ]
+    ],
+    "guard": [
+     {
+      "who": "Thảo",
+      "text": "Cái đó tui không dám nói."
+     }
+    ],
+    "again": [
+     {
+      "who": "Thảo",
+      "text": "Tui nói hết rồi đó anh."
+     }
+    ],
+    "restless": [
+     {
+      "who": "",
+      "text": "Loa kêu chuyến về Cái Bè. Chị kéo cái giỏ lại gần."
+     }
+    ],
+    "tired": [
+     {
+      "who": "Thảo",
+      "text": "Xe tui sắp chạy rồi."
+     }
+    ]
+   }
+  },
+  {
+   "who": "",
+   "text": "Chị lấy trong giỏ ra một tấm ảnh, bốn góc còn băng keo, với cái vé xe."
+  },
+  {
+   "who": "Thảo",
+   "text": "Đem đi giùm. Tui để trong nhà không ngủ được."
+  },
+  {
+   "who": "",
+   "text": "Đứa nhỏ nhìn Khải, đưa cho nó nửa cái bánh. Khải bẻ làm đôi, trả lại một nửa."
+  },
+  {
+   "not": "an_di",
+   "who": "",
+   "text": "An đứng hút hết hai điếu liền, không nói gì."
+  }
+ ]
+}

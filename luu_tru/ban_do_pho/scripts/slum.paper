@@ -1,0 +1,20 @@
+// Khu ổ chuột: chợ ở giữa, trạm xá bên trái, trường học bên phải, xóm trên ở thềm đá
+run scripts/props.paper
+run scripts/people.paper
+run scripts/buildings.paper
+run scripts/terrain.paper
+
+// Bản đêm trăng xanh
+map.new slum_night
+map.theme moon
+map.spawn at=1.8,0,0
+run scripts/slum_layout.paper
+map.place moon_pale at=78,-4,8 scale=1.15
+
+// Bản hoàng hôn trăng đỏ
+map.new slum
+map.theme dusk
+map.spawn at=1.8,0,0
+run scripts/slum_layout.paper
+map.place moon at=78,-4,8 scale=1.15
+save

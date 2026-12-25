@@ -1,0 +1,1 @@
+{"id":"anh_day","theme":"CINEMA","spawn":[-4.6,0,0],"placements":[{"id":"k_day_1","model":"k_day","position":[0,0,0],"yaw":0,"scale":1,"clip":"","phase":0}],"layers":[],"view":[],"bounds":[],"look":{"density":0.008,"vignette":0.2,"skyBottom":"#201814","key":"#fff0d0","reach":8,"skyTop":"#201814","ground":"#6a5a54","ambient":"#b0a496"}}

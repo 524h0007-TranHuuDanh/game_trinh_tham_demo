@@ -1,0 +1,263 @@
+{
+ "mark": "ran_3",
+ "lines": [
+  {
+   "who": "",
+   "text": "Cửa tiệm kéo xuống nửa chừng, dán một tờ giấy: trả mặt bằng cuối tháng."
+  },
+  {
+   "who": "",
+   "text": "Bên trong có tiếng Đức, rồi tiếng An, rồi không tiếng nào."
+  },
+  {
+   "who": "Đức",
+   "text": "Nó tới rồi kìa. Mày nói với nó đi, tao nói nó đâu có nghe.",
+   "cam": {
+    "tilt": 3,
+    "hit": 0.1
+   }
+  },
+  {
+   "who": "An",
+   "text": "Công ty cho thằng Đức nghỉ. Hồi sáng."
+  },
+  {
+   "who": "Đức",
+   "text": "Có người gọi lên chỗ tao làm lúc mười một giờ đêm, hỏi hồi đại học tao viết cái gì. Gọi bốn đêm. Lễ phép lắm."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Tao xin lỗi. Để tao nói với chỗ mày làm.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Đức cười. Không phải nụ cười hồi nhỏ.",
+       "cam": {
+        "tilt": 5,
+        "hit": 0.12
+       }
+      },
+      {
+       "who": "Đức",
+       "text": "Đó. Tao mất việc, nó hỏi tao viết cái gì."
+      }
+     ],
+     "instead": "Vậy hồi đó mày viết cái gì?"
+    },
+    {
+     "text": "“Ai gọi mày?”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Khải. Số của mày."
+      }
+     ]
+    },
+    {
+     "text": "“Mày giấu thì tao phải hỏi.”",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Ừ. Còn mày thì đâu có mất gì.",
+       "cam": {
+        "tilt": 5,
+        "hit": 0.12
+       }
+      }
+     ]
+    }
+   ],
+   "limit": 8,
+   "silence": [
+    {
+     "who": "Đức",
+     "text": "Nó im. Nó toàn im đúng mấy chỗ này.",
+     "cam": {
+      "tilt": 6,
+      "hit": 0.15
+     }
+    }
+   ]
+  },
+  {
+   "who": "Đức",
+   "text": "Mày ngừng được chưa? Mày coi lại mày đi. Mày ốm hơn hồi đó nữa.",
+   "cam": {
+    "tilt": 4
+   }
+  },
+  {
+   "who": "An",
+   "text": "Hồi đó là hồi nào?",
+   "cam": {
+    "tilt": 4,
+    "push": 0.15
+   }
+  },
+  {
+   "who": "",
+   "text": "Đức im.",
+   "cam": {
+    "tilt": 5,
+    "push": 0.25
+   }
+  },
+  {
+   "choices": [
+    {
+     "text": "“Mày sợ cái gì?”",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Sợ mày đổ bệnh.",
+       "cam": {
+        "tilt": 5,
+        "hit": 0.1
+       }
+      },
+      {
+       "who": "An",
+       "text": "Bệnh thì đi bác sĩ."
+      },
+      {
+       "who": "Đức",
+       "text": "Bác sĩ nào coi được cái này."
+      }
+     ]
+    },
+    {
+     "text": "“Tao không ngừng được.”",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Được mà.",
+       "cam": {
+        "tilt": 5
+       }
+      },
+      {
+       "who": "Đức",
+       "text": "Ai rồi cũng ngừng.",
+       "cam": {
+        "tilt": 6,
+        "hit": 0.15
+       }
+      }
+     ]
+    },
+    {
+     "text": "“Xin lỗi. Để tao nghỉ vài bữa.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Ê. Mày vừa nói cái gì?"
+      },
+      {
+       "who": "",
+       "text": "Khải cũng nghe câu đó. Nghe như ai đứng sau lưng mình nói.",
+       "cam": {
+        "tilt": 6,
+        "hit": 0.15
+       }
+      }
+     ],
+     "instead": "Mày không giúp thì tránh ra."
+    }
+   ],
+   "limit": 7,
+   "silence": [
+    {
+     "who": "Đức",
+     "text": "Tao giúp mày từ lúc chưa ai nhờ. Mày không biết đâu.",
+     "cam": {
+      "tilt": 6,
+      "hit": 0.15
+     }
+    }
+   ]
+  },
+  {
+   "who": "An",
+   "text": "Tao bán xe. Tao trả tiệm. Sáng nào tao cũng nói dối má tao là đi làm."
+  },
+  {
+   "who": "An",
+   "text": "Còn mày. Chủ nhà gọi tao hỏi tiền phòng mày hai tháng. Kênh của mày, người ta hỏi thằng Khải còn sống không."
+  },
+  {
+   "who": "An",
+   "text": "Tao không kể công. Tao muốn một câu thôi."
+  },
+  {
+   "who": "An",
+   "text": "Mày hỏi tao một câu coi. Câu nào cũng được, miễn không phải về Linh.",
+   "cam": {
+    "tilt": 3,
+    "push": 0.3
+   }
+  },
+  {
+   "choices": [
+    {
+     "text": "“Mày ăn cơm chưa?”",
+     "lines": [],
+     "instead": "Năm đó mày gặp Linh lần cuối hồi nào?"
+    },
+    {
+     "text": "“Má mày khỏe không?”",
+     "lines": [],
+     "instead": "Má mày có thấy Linh đi với ai không?"
+    },
+    {
+     "text": "“Tao không biết hỏi gì.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Ờ. Ít ra câu đó thiệt."
+      }
+     ]
+    }
+   ],
+   "limit": 8,
+   "silence": [
+    {
+     "who": "",
+     "text": "Khải mở miệng, rồi thôi."
+    },
+    {
+     "who": "An",
+     "text": "Tao đếm tới tám đó."
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "An gật đầu, chậm, như người vừa bật thử cái công tắc và biết chắc là dây đứt.",
+   "cam": {
+    "push": 0.35,
+    "hit": 0.12
+   }
+  },
+  {
+   "who": "Đức",
+   "text": "Tao nói rồi mà. Ba đứa mình đi quá xa rồi."
+  },
+  {
+   "who": "An",
+   "text": "Linh nó cũng là tụi mình. Mày nói cho tao nghe, xa là xa chỗ nào?"
+  },
+  {
+   "who": "",
+   "text": "Không đứa nào trả lời. Ngoài đường có đứa con nít kêu mẹ."
+  },
+  {
+   "who": "An",
+   "text": "Đi đi. Hai đứa bây. Tối tao ghé."
+  },
+  {
+   "who": "",
+   "text": "Tối đó nó có ghé. Nó đứng ngoài cửa một lúc, không gõ."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+  "base": "sau",
+  "id": "ns_tu",
+  "name": "Bà Tư",
+  "shape": {
+    "build": 1.14,
+    "belly": 1.15,
+    "waist": 0.98,
+    "height": 0.87
+  },
+  "wear": {
+    "trouserEase": 1.5,
+    "trouserFlare": 1.1
+  },
+  "colors": {
+    "cloth": "#6a5a7a",
+    "clothShade": "#4d405a",
+    "shirt": "#6a5a7a",
+    "trousers": "#2f2a30",
+    "trousersShade": "#1f1b20",
+    "trim": "#4d405a"
+  },
+  "headMesh": {
+    "hair": {
+      "wig": {
+        "colour": "#8a8480",
+        "shade": "#6b6561",
+        "shine": "#b8b2ad",
+        "art": false
+      }
+    }
+  },
+  "act": "QUAT_MAT",
+  "holds": {
+    "right": {
+      "shape": "card",
+      "size": [
+        19,
+        17,
+        0.5
+      ],
+      "color": "#c9a566",
+      "at": [
+        17,
+        1.5,
+        1.5
+      ],
+      "turn": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "lines": []
+}

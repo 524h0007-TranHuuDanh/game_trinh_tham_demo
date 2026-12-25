@@ -1,0 +1,25 @@
+kit.crop sheets/pho_thiet_ke.png tk_troi rect=170,0,1290,190 tall=15
+kit.crop sheets/pho_thiet_ke.png tk_nen rect=1100,782,76,50 repeat=28,16 tall=22 flat=1
+kit.crop sheets/pho_thiet_ke.png tk_nha_cam rect=836,466,116,223 paper=26 tall=7
+kit.crop sheets/pho_thiet_ke.png tk_nha_kem rect=950,468,126,221 paper=20 tall=7
+kit.crop sheets/pho_thiet_ke.png tk_tang_xanh rect=1090,458,150,114 paper=26 tall=3.3
+kit.crop sheets/pho_thiet_ke.png tk_quan_hien rect=1086,578,166,120 paper=26 tall=3.1
+kit.crop sheets/pho_thiet_ke.png tk_nha_vang rect=724,478,84,82 paper=26 tall=2.8
+kit.crop sheets/pho_thiet_ke.png tk_sap_do rect=1284,476,122,138 paper=26 tall=3
+kit.crop sheets/pho_thiet_ke.png tk_sap_xanh rect=1414,476,126,138 paper=26 tall=3
+kit.crop sheets/pho_thiet_ke.png tk_sap_nau rect=1546,476,118,138 paper=26 tall=3
+kit.crop sheets/pho_thiet_ke.png tk_thung rect=1290,624,86,70 paper=28 tall=0.9
+kit.crop sheets/pho_thiet_ke.png tk_tono rect=1382,622,82,70 paper=28 tall=1
+kit.crop sheets/pho_thiet_ke.png tk_gio rect=1466,636,88,52 paper=28 tall=0.65
+kit.crop sheets/pho_thiet_ke.png tk_bao rect=1554,628,52,60 paper=28 tall=0.8
+kit.crop sheets/pho_thiet_ke.png tk_bang rect=1606,618,52,74 paper=28 tall=1.1
+kit.crop sheets/pho_thiet_ke.png tk_cay_xanh rect=14,742,162,162 paper=30 tall=6.5
+kit.crop sheets/pho_thiet_ke.png tk_cay_vang rect=202,742,92,160 paper=30 tall=6
+kit.crop sheets/pho_thiet_ke.png tk_bui rect=282,858,68,46 paper=30 tall=0.7
+kit.crop sheets/pho_thiet_ke.png tk_chau rect=426,772,108,58 paper=30 tall=0.7
+kit.crop sheets/pho_thiet_ke.png tk_rao rect=548,856,80,48 paper=28 tall=1.1
+kit.crop sheets/pho_thiet_ke.png tk_den rect=713,752,36,152 paper=30 tall=3.8
+kit.crop sheets/pho_thiet_ke.png tk_day_co rect=746,756,196,48 paper=30 tall=0.9
+kit.crop sheets/pho_thiet_ke.png tk_ghe rect=750,850,94,54 paper=30 tall=0.95
+kit.crop sheets/pho_thiet_ke.png tk_bien rect=846,826,38,78 paper=30 tall=1.5
+kit.crop sheets/pho_thiet_ke.png tk_cong rect=983,788,94,108 paper=30 tall=3.5

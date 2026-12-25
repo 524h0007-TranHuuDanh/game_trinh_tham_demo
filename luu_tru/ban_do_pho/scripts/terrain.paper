@@ -1,0 +1,92 @@
+// Nền đất, bậc thang, thềm đá và cảnh xa
+run scripts/colors.paper
+
+model.new terrace
+sheet.add wall size=14.1x3 rim=#463b39 color=$stone pattern=stone solid=1 jitter=0 ppu=56
+paint.brush -6,2.6 -3,2.2 0,2.7 4,2.3 6.8,2.6 size=0.7 color=#3d3332 tip=dry opacity=0.7
+sheet.add top face=top size=14.1x10 at=0,0,3 rim=#4c403b color=#5f5049 pattern=cobble solid=1 jitter=0 ppu=40
+sheet.add lip size=14.1x0.24 at=-0.1,0,2.8 rim=#8d7a70 color=#7c6b63 pattern=stone jitter=0.02 ppu=56
+
+model.new street
+sheet.add ground face=top size=12x7 at=-1,0,0.015 rim=#4a3d38 color=#5c4b44 pattern=cobble jitter=0.12 ppu=44
+
+model.new bank
+sheet.add near shape=hill size=13x1.5 at=0,0,-0.3 color=#2a2022 pattern=cobble jitter=0.06 ppu=64 seed=5
+sheet.add far shape=hill size=12x1.2 at=0.7,1.5,-0.3 color=#3a2d2c pattern=cobble jitter=0.06 ppu=56 seed=17
+
+model.new gate
+sheet.add post size=0.3x5.2 color=#2f2424 pattern=planks jitter=0.03
+sheet.add beam size=3.4x0.28 at=-0.05,1.2,3.6 roll=-3 color=#352828 pattern=beams
+sheet.add brace points="0,0 0.16,0 1.1,1.1 0.9,1.1" at=-0.03,0.1,2.5 color=#352828 pattern=planks
+sheet.add cloth shape=cloth size=1.7x1.5 at=-0.1,1.3,2.15 color=$blood pattern=cloth seed=41
+
+model.new houses_far
+sheet.add row points="-9,0 9,0 9,3.4 8,4.6 6.6,3.6 6.6,5.2 5.3,6.6 4,5.2 4,3.8 2.6,3.4 2.6,5.6 1.2,5.2 1.2,3.6 -0.4,4.8 -2,3.7 -2,6 -3.1,7.2 -4.2,6 -4.2,4 -5.6,3.6 -5.6,4.6 -7.2,5.4 -9,4.2" color=#4c3d3d pattern=planks ppu=30 jitter=0.05
+paint.window 4.8,3.8 0.5x0.7
+paint.window -3.4,4.6 0.5x0.7
+paint.window 1.6,3.8 0.45x0.6
+paint.window -7,3.2 0.5x0.6
+paint.window 7.4,2.6 0.5x0.6
+
+model.new bridge
+sheet.add span shape=arch size=13x5.4 color=#4b3e40 pattern=stone ppu=34
+sheet.add rail size=13.4x0.5 at=-0.3,0,5.4 color=$wood pattern=planks ppu=34
+
+model.new castle
+sheet.add keep points="-9,0 9,0 9,3.6 8.2,3.8 8.2,5.4 7.7,6.8 7.2,5.4 7.2,4 5.4,4.2 5.4,7 4.7,9.4 4,7 4,6 2.6,6.2 2.6,9.6 1.7,13.4 0.8,9.6 0.8,8 -0.4,8.4 -0.4,10.4 -1.1,12.4 -1.8,10.4 -1.8,6.6 -3.4,6.2 -3.4,8 -4.1,10 -4.8,8 -4.8,4.6 -6.6,4.2 -6.6,5.8 -7.2,7.4 -7.8,5.8 -7.8,3.6 -9,3.2" color=#3d3038 pattern=stone ppu=30 jitter=0.05
+paint.window 1.45,7.4 0.5x1.1
+paint.window -1.3,8.6 0.4x0.9
+paint.window 4.5,5.4 0.4x0.8
+paint.window -4.3,6.2 0.4x0.8
+paint.window 2.2,4 0.4x0.8
+paint.window -2.6,3.6 0.4x0.8
+sheet.add cliff shape=hill size=26x4.2 at=-1.5,0,-0.4 color=#352a2f pattern=cobble ppu=24 seed=29
+
+model.new moon
+sheet.add disc shape=circle size=12x12 color=#d9695c ppu=36 jitter=0.03 rim=#f0b09a
+paint.all color=#e07a69 on=glow
+paint.ellipse -2,7.6 3.4x2.6 color=#bb5149 on=glow opacity=0.75
+paint.ellipse 1.6,8.4 2.6x1.8 color=#c25a50 on=glow opacity=0.7
+paint.ellipse 0.8,4.6 3.6x2.8 color=#b84d46 on=glow opacity=0.7
+paint.ellipse -2.6,3.6 2x1.6 color=#c25a50 on=glow opacity=0.7
+paint.brush -4,5 -1,6 2,5.5 4,7 size=1.1 color=#ad453f on=glow tip=dry opacity=0.6
+layer.set glow glow=0.85
+
+model.new moon_pale
+sheet.add disc shape=circle size=12x12 color=#b9cfe4 ppu=36 jitter=0.03 rim=#eaf4ff
+paint.all color=#cfe0f0 on=glow
+paint.ellipse -2,7.6 3.4x2.6 color=#9db8d3 on=glow opacity=0.75
+paint.ellipse 1.6,8.4 2.6x1.8 color=#a8c1da on=glow opacity=0.7
+paint.ellipse 0.8,4.6 3.6x2.8 color=#98b4d0 on=glow opacity=0.7
+paint.ellipse -2.6,3.6 2x1.6 color=#a8c1da on=glow opacity=0.7
+paint.brush -4,5 -1,6 2,5.5 4,7 size=1.1 color=#8fadca on=glow tip=dry opacity=0.6
+layer.set glow glow=0.9
+
+model.new cloud_a
+sheet.add puff shape=cloud size=15x5 color=#8d6a60 pattern=plaster ppu=24 seed=2
+sheet.add puff2 shape=cloud size=10x3.4 at=-1.5,4,-0.8 color=#75564f pattern=plaster ppu=24 seed=5
+
+// Cầu thang 10 bậc, mỗi bậc cao 0.3 sâu 0.45: mặt trước dán với mặt trên, hai má chạy theo bậc
+model.new stairs
+sheet.add riser_1 size=3x0.3 color=$stone pattern=stone solid=1 jitter=0.012
+sheet.add tread_1 face=top size=3x0.45 at=0,0,0.3 color=#8a7870 pattern=stone solid=1 jitter=0.012
+sheet.copy riser_1 riser_2 at=0.45,0,0.30
+sheet.copy tread_1 tread_2 at=0.45,0,0.60
+sheet.copy riser_1 riser_3 at=0.90,0,0.60
+sheet.copy tread_1 tread_3 at=0.90,0,0.90
+sheet.copy riser_1 riser_4 at=1.35,0,0.90
+sheet.copy tread_1 tread_4 at=1.35,0,1.20
+sheet.copy riser_1 riser_5 at=1.80,0,1.20
+sheet.copy tread_1 tread_5 at=1.80,0,1.50
+sheet.copy riser_1 riser_6 at=2.25,0,1.50
+sheet.copy tread_1 tread_6 at=2.25,0,1.80
+sheet.copy riser_1 riser_7 at=2.70,0,1.80
+sheet.copy tread_1 tread_7 at=2.70,0,2.10
+sheet.copy riser_1 riser_8 at=3.15,0,2.10
+sheet.copy tread_1 tread_8 at=3.15,0,2.40
+sheet.copy riser_1 riser_9 at=3.60,0,2.40
+sheet.copy tread_1 tread_9 at=3.60,0,2.70
+sheet.copy riser_1 riser_10 at=4.05,0,2.70
+sheet.copy tread_1 tread_10 at=4.05,0,3.00
+sheet.add cheek_l face=left points="0,0 4.5,0 4.50,0.30 4.05,0.30 4.05,0.60 3.60,0.60 3.60,0.90 3.15,0.90 3.15,1.20 2.70,1.20 2.70,1.50 2.25,1.50 2.25,1.80 1.80,1.80 1.80,2.10 1.35,2.10 1.35,2.40 0.90,2.40 0.90,2.70 0.45,2.70 0.45,3.00 0.00,3.00" at=4.5,-1.5,0 color=$slate pattern=stone solid=1 jitter=0
+sheet.copy cheek_l cheek_r at=4.5,1.5,0

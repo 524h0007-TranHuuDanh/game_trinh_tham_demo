@@ -1,0 +1,11 @@
+{
+ "base": "detective_nha",
+ "id": "detective_pho",
+ "name": "Khải",
+ "wear": {
+  "barefoot": false
+ },
+ "colors": {
+  "shoe": "#2e2a2c"
+ }
+}

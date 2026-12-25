@@ -1,0 +1,479 @@
+{
+ "seconds": 19.25,
+ "map": "ban_nhau",
+ "lead": "detective_pho",
+ "start": [
+  1.15,
+  0
+ ],
+ "then": "phong_khai",
+ "things": {
+  "lon": {
+   "shape": "can",
+   "size": [
+    6.4,
+    11.5,
+    6.4
+   ],
+   "color": "#9aa6ae",
+   "at": [
+    8.6,
+    5.4,
+    2.2
+   ],
+   "turn": [
+    0,
+    180,
+    -90
+   ],
+   "thumb": [
+    6,
+    3.6,
+    8.6
+   ]
+  }
+ },
+ "tracks": {
+  "turn": [
+   {
+    "t": 0,
+    "v": 0,
+    "ease": "hold"
+   }
+  ],
+  "watch": [
+   {
+    "t": 5.52,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 10.87,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 14.11,
+    "v": 1,
+    "ease": "hold"
+   }
+  ],
+  "gaze": [
+   {
+    "t": 5.52,
+    "v": 2,
+    "ease": "hold"
+   },
+   {
+    "t": 10.87,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 14.11,
+    "v": 2,
+    "ease": "hold"
+   }
+  ],
+  "camera": [
+   {
+    "t": 0,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 0,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 5.52,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 10.87,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 14.11,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 16.55,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   }
+  ],
+  "aim": [
+   {
+    "t": 0,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 0,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 5.52,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 10.87,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 14.11,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 16.55,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   }
+  ]
+ },
+ "poses": [
+  {
+   "t": 0,
+   "name": "Nhậu cầm lon"
+  },
+  {
+   "t": 16.55,
+   "name": "Nhậu uống"
+  },
+  {
+   "t": 18.95,
+   "name": "Nhậu cầm lon"
+  }
+ ],
+ "events": [
+  {
+   "t": 0,
+   "hold": "lon"
+  },
+  {
+   "t": 0,
+   "say": "Còn cái kính quấn băng keo trong của mày nữa. Đeo từ lớp Sáu tới lớp Chín."
+  },
+  {
+   "t": 5.17,
+   "hush": true
+  }
+ ],
+ "faces": [
+  {
+   "t": 0,
+   "face": "MIM_CUOI",
+   "amount": 0.6
+  },
+  {
+   "t": 0,
+   "face": "CUOI_KHAY",
+   "amount": 0.85
+  },
+  {
+   "t": 16.55,
+   "face": "LIM_DIM",
+   "amount": 0.9
+  }
+ ],
+ "partner": {
+  "character": "an",
+  "at": [
+   -0.4,
+   -0.8
+  ],
+  "tracks": {
+   "turn": [
+    {
+     "t": 0,
+     "v": 48,
+     "ease": "hold"
+    }
+   ],
+   "watch": [
+    {
+     "t": 0,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 5.52,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 14.11,
+     "v": 1,
+     "ease": "hold"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "v": 0,
+     "ease": "hold"
+    },
+    {
+     "t": 5.52,
+     "v": 2,
+     "ease": "hold"
+    },
+    {
+     "t": 14.11,
+     "v": 2,
+     "ease": "hold"
+    }
+   ]
+  },
+  "poses": [
+   {
+    "t": 0,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 16.55,
+    "name": "Nhậu uống"
+   },
+   {
+    "t": 18.95,
+    "name": "Nhậu cầm lon"
+   }
+  ],
+  "events": [
+   {
+    "t": 0,
+    "hold": "lon"
+   },
+   {
+    "t": 10.87,
+    "say": "Ai dán?"
+   },
+   {
+    "t": 12.36,
+    "hush": true
+   }
+  ],
+  "faces": [
+   {
+    "t": 0,
+    "face": "MIM_CUOI",
+    "amount": 0.6
+   },
+   {
+    "t": 10.87,
+    "face": "NGHI_NGO",
+    "amount": 0.85
+   },
+   {
+    "t": 16.55,
+    "face": "LIM_DIM",
+    "amount": 0.9
+   }
+  ]
+ },
+ "third": {
+  "character": "duc",
+  "at": [
+   -0.4,
+   0.8
+  ],
+  "tracks": {
+   "turn": [
+    {
+     "t": 0,
+     "v": -48,
+     "ease": "hold"
+    }
+   ],
+   "watch": [
+    {
+     "t": 0,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 10.87,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 12.71,
+     "v": 0,
+     "ease": "hold"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "v": 0,
+     "ease": "hold"
+    },
+    {
+     "t": 10.87,
+     "v": 1,
+     "ease": "hold"
+    }
+   ]
+  },
+  "poses": [
+   {
+    "t": 0,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 14.11,
+    "name": "Nhậu cụng ly"
+   },
+   {
+    "t": 16.2,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 16.55,
+    "name": "Nhậu uống"
+   },
+   {
+    "t": 18.95,
+    "name": "Nhậu cầm lon"
+   }
+  ],
+  "events": [
+   {
+    "t": 0,
+    "hold": "lon"
+   },
+   {
+    "t": 5.52,
+    "say": "Nghèo mà. Với lại có đứa dán giùm tao. Dán khéo lắm, tao không nỡ thay."
+   },
+   {
+    "t": 10.52,
+    "hush": true
+   },
+   {
+    "t": 14.11,
+    "say": "Quên rồi. Uống đi."
+   },
+   {
+    "t": 16.2,
+    "hush": true
+   }
+  ],
+  "faces": [
+   {
+    "t": 0,
+    "face": "MIM_CUOI",
+    "amount": 0.6
+   },
+   {
+    "t": 5.52,
+    "face": "DIU_DANG",
+    "amount": 0.85
+   },
+   {
+    "t": 12.71,
+    "face": "BUON",
+    "amount": 0.85
+   },
+   {
+    "t": 14.11,
+    "face": "BINH_THUONG",
+    "amount": 0.85
+   },
+   {
+    "t": 16.55,
+    "face": "LIM_DIM",
+    "amount": 0.9
+   }
+  ]
+ },
+ "choices": [
+  {
+   "id": "lon",
+   "text": "(Xoay lon bia trên bàn)",
+   "next": "nhau_6"
+  },
+  {
+   "id": "cung",
+   "text": "Cụng ly",
+   "next": "nhau_cung"
+  },
+  {
+   "id": "dui",
+   "text": "Vỗ đùi cười",
+   "next": "nhau_dui"
+  },
+  {
+   "id": "ho",
+   "text": "Hò lên",
+   "next": "nhau_ho"
+  },
+  {
+   "id": "doi_d",
+   "text": "(Ghé ngồi xổm cạnh Đức)",
+   "next": "nhau_doi_d"
+  },
+  {
+   "id": "doi_a",
+   "text": "(Ghé ngồi xổm cạnh An)",
+   "next": "nhau_doi_a"
+  }
+ ]
+}

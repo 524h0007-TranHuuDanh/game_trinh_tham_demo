@@ -1,0 +1,92 @@
+{
+  "base": "sau",
+  "id": "ns_banhbo",
+  "name": "Chị bán bánh bò",
+  "shape": {
+    "build": 0.98,
+    "belly": 0.95,
+    "waist": 0.98,
+    "height": 0.92
+  },
+  "wear": {
+    "trouserEase": 1.5,
+    "trouserFlare": 1.1
+  },
+  "colors": {
+    "cloth": "#5a7a6a",
+    "clothShade": "#3f594c",
+    "shirt": "#5a7a6a",
+    "trousers": "#33303a",
+    "trousersShade": "#222028",
+    "trim": "#3f594c"
+  },
+  "headMesh": {
+    "hair": {
+      "wig": {
+        "colour": "#2a1f1a",
+        "shade": "#1b1411",
+        "shine": "#54433a",
+        "art": false
+      }
+    },
+    "gear": [
+      {
+        "rings": [
+          [
+            24.6,
+            0.05,
+            0.05,
+            -0.8
+          ],
+          [
+            20.6,
+            7.2,
+            7.2,
+            -0.8
+          ],
+          [
+            16.4,
+            14.6,
+            14.6,
+            -0.8
+          ],
+          [
+            13.4,
+            19.6,
+            19.6,
+            -0.8
+          ]
+        ],
+        "tilt": -6,
+        "colour": "#e3d2a4",
+        "shade": "#bfa878",
+        "ink": "#54432c",
+        "over": 5
+      },
+      {
+        "rings": [
+          [
+            13.75,
+            19.35,
+            19.35,
+            -0.8
+          ],
+          [
+            13.1,
+            20,
+            20,
+            -0.8
+          ]
+        ],
+        "tilt": -6,
+        "colour": "#c4a96c",
+        "shade": "#9c8350",
+        "ink": "#54432c",
+        "over": 5.2,
+        "outline": 0.06
+      }
+    ]
+  },
+  "act": "CHONG_HONG",
+  "lines": []
+}

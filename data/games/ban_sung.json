@@ -1,0 +1,280 @@
+{
+ "name": "Đêm Trực",
+ "icon": "target",
+ "kind": "gun",
+ "pose": "Ngồi cầm chuột",
+ "help": "1–3 chọn người trực · WASD đi · chuột ngắm, giữ trái bắn · Space lăn né · E lựu đạn (chỗ con trỏ) · R nạp · 1 2 3 chọn nâng cấp",
+ "keys": {
+  "KeyW": "up",
+  "ArrowUp": "up",
+  "KeyS": "down",
+  "ArrowDown": "down",
+  "KeyA": "left",
+  "ArrowLeft": "left",
+  "KeyD": "right",
+  "ArrowRight": "right",
+  "KeyR": "reload",
+  "Digit1": "pick1",
+  "Digit2": "pick2",
+  "Digit3": "pick3",
+  "Enter": "again",
+  "Space": "dash",
+  "ShiftLeft": "dash",
+  "KeyE": "skill"
+ },
+ "touch": [
+  [
+   "up",
+   "▲"
+  ],
+  [
+   "left",
+   "◀"
+  ],
+  [
+   "down",
+   "▼"
+  ],
+  [
+   "right",
+   "▶"
+  ],
+  [
+   "dash",
+   "Né"
+  ],
+  [
+   "skill",
+   "Lựu"
+  ],
+  [
+   "reload",
+   "Nạp"
+  ],
+  [
+   "again",
+   "↻"
+  ]
+ ],
+ "enemies": {
+  "bong": {
+   "name": "Bóng",
+   "hp": 20,
+   "speed": 1.3,
+   "size": 16,
+   "damage": 10,
+   "score": 10,
+   "colour": "#8f86c9"
+  },
+  "chay": {
+   "name": "Kẻ chạy",
+   "hp": 12,
+   "speed": 2.8,
+   "size": 12,
+   "damage": 8,
+   "score": 15,
+   "colour": "#e07a9a"
+  },
+  "to": {
+   "name": "Gã to",
+   "hp": 80,
+   "speed": 0.8,
+   "size": 28,
+   "damage": 22,
+   "score": 40,
+   "colour": "#7fae8c"
+  },
+  "phun": {
+   "name": "Kẻ phun",
+   "hp": 24,
+   "speed": 1,
+   "size": 15,
+   "damage": 9,
+   "score": 25,
+   "colour": "#d9b45f",
+   "shoot": {
+    "every": 110,
+    "speed": 5,
+    "range": 330
+   }
+  },
+  "chu": {
+   "name": "Cái Bóng Lớn",
+   "hp": 900,
+   "speed": 0.75,
+   "size": 46,
+   "damage": 25,
+   "score": 500,
+   "colour": "#c9a0ff",
+   "ring": {
+    "every": 150,
+    "count": 14,
+    "speed": 3.6
+   },
+   "brood": {
+    "every": 260,
+    "kind": "chay",
+    "count": 3
+   }
+  }
+ },
+ "waves": [
+  {
+   "bong": 6
+  },
+  {
+   "bong": 8,
+   "chay": 3
+  },
+  {
+   "bong": 6,
+   "chay": 6,
+   "phun": 2
+  },
+  {
+   "bong": 8,
+   "to": 2,
+   "phun": 3
+  },
+  {
+   "bong": 10,
+   "chay": 10,
+   "to": 3,
+   "phun": 4
+  },
+  {
+   "chu": 1,
+   "bong": 6
+  }
+ ],
+ "upgrades": [
+  {
+   "id": "manh",
+   "name": "Đạn mạnh",
+   "stat": "damage",
+   "add": 4
+  },
+  {
+   "id": "bang",
+   "name": "Băng dài",
+   "stat": "mag",
+   "add": 6
+  },
+  {
+   "id": "nhanh",
+   "name": "Nạp nhanh",
+   "stat": "reload",
+   "mul": 0.72
+  },
+  {
+   "id": "lien",
+   "name": "Bắn dồn",
+   "stat": "rate",
+   "mul": 0.78
+  },
+  {
+   "id": "chan",
+   "name": "Chân lẹ",
+   "stat": "speed",
+   "add": 0.6
+  },
+  {
+   "id": "xuyen",
+   "name": "Đạn xuyên",
+   "stat": "pierce",
+   "add": 1
+  },
+  {
+   "id": "mau",
+   "name": "Hồi máu",
+   "stat": "hp",
+   "add": 40
+  }
+ ],
+ "reactions": {
+  "hurt": {
+   "mood": "DA_NGUA",
+   "seconds": 1
+  },
+  "streak": {
+   "mood": "CUOI_THAM",
+   "seconds": 2
+  },
+  "wave": {
+   "mood": "NHUONG_MAY",
+   "seconds": 1.5
+  },
+  "win": {
+   "mood": "CUOI_THAM",
+   "seconds": 6,
+   "pose": "Ngồi vươn vai"
+  },
+  "lose": {
+   "mood": "THO_DAI",
+   "seconds": 5,
+   "pose": "Ngồi trầm ngâm"
+  }
+ },
+ "heroes": [
+  {
+   "id": "truong",
+   "name": "Trưởng ca",
+   "note": "Súng trường, đều tay",
+   "colour": "#6fd3ff",
+   "hp": 100,
+   "speed": 3.4,
+   "damage": 10,
+   "mag": 16,
+   "reload": 62,
+   "rate": 8,
+   "bullet": 15,
+   "pierce": 1,
+   "pellets": 1,
+   "spread": 0.05
+  },
+  {
+   "id": "hoa_cai",
+   "name": "Gác cổng",
+   "note": "Hoa cải, sát mặt là chết",
+   "colour": "#ffb347",
+   "hp": 125,
+   "speed": 3,
+   "damage": 8,
+   "mag": 6,
+   "reload": 80,
+   "rate": 30,
+   "bullet": 13,
+   "pierce": 1,
+   "pellets": 6,
+   "spread": 0.5,
+   "life": 22
+  },
+  {
+   "id": "ngam",
+   "name": "Tầng thượng",
+   "note": "Bắn tỉa, xuyên cả hàng",
+   "colour": "#b9a2ff",
+   "hp": 80,
+   "speed": 3.6,
+   "damage": 38,
+   "mag": 5,
+   "reload": 72,
+   "rate": 34,
+   "bullet": 26,
+   "pierce": 4,
+   "pellets": 1,
+   "spread": 0.01
+  }
+ ],
+ "grenade": {
+  "cooldown": 420,
+  "damage": 60,
+  "radius": 110,
+  "fuse": 36
+ },
+ "dash": {
+  "frames": 12,
+  "cooldown": 70,
+  "speed": 11
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "mark": "gap_loan",
+ "doubts": [
+  {
+   "who": "Cô Loan",
+   "text": "Khoan cái gì. Tui nói có sổ sách."
+  },
+  {
+   "who": "Cô Loan",
+   "text": "Cậu để tui nói cho hết câu."
+  }
+ ],
+ "lines": [
+  {
+   "need": "buoc_loan",
+   "who": "Cô Loan",
+   "text": "Cậu nói tui làm hại con nhỏ. Tui nuôi nó ba tháng cơm đó."
+  },
+  {
+   "need": "buoc_loan_dang",
+   "who": "Cô Loan",
+   "text": "Quán tui từ bữa đó vắng hoe. Đứng đó mà hỏi."
+  },
+  {
+   "need": "ngoi_ban_bay",
+   "who": "",
+   "text": "Cô Loan bưng bình trà đá ra, ngồi đối diện. Bà nhìn cái ghế trước khi nhìn mặt nó."
+  },
+  {
+   "who": "Cô Loan",
+   "text": "Con Linh hả. Tui cho nó nghỉ. Đừng nhìn tui kiểu đó."
+  },
+  {
+   "who": "An",
+   "text": "Mắc gì cô cho nó nghỉ?"
+  },
+  {
+   "who": "Cô Loan",
+   "text": "Vì tui phải giữ cái quán. Đêm nào cũng có điện thoại. Con trai, trẻ, lễ phép lắm. Lễ phép mà tui nổi da gà."
+  },
+  {
+   "who": "Cô Loan",
+   "text": "Bữa cuối nó trả đồng phục giặt sạch, hỏi tui có cần người rửa ly ban đêm không. Rửa ở trong, không ai thấy mặt."
+  },
+  {
+   "who": "Cô Loan",
+   "text": "Tui nói không cần. Tui có cần."
+  },
+  {
+   "ask": {
+    "patience": 5,
+    "topics": [
+     {
+      "id": "khach",
+      "words": [
+       "bàn bảy",
+       "cậu đó",
+       "khách quen",
+       "thằng đó",
+       "người đó",
+       "gầy",
+       "đội nón",
+       "mặt mũi",
+       "uống gì"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Cô Loan",
+        "text": "Tui nhớ ly chớ không nhớ mặt. Sữa gấp đôi người ta."
+       },
+       {
+        "who": "Cô Loan",
+        "text": "Trả tiền tờ nào cũng vuốt thẳng, xếp cùng một chiều."
+       }
+      ]
+     },
+     {
+      "id": "dien_thoai",
+      "words": [
+       "điện thoại",
+       "gọi tới",
+       "cuộc gọi",
+       "ai gọi",
+       "số máy",
+       "giọng"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Cô Loan",
+        "text": "Hỏi con Linh về chưa. Tui nói về rồi. Nó cám ơn tui."
+       },
+       {
+        "who": "Cô Loan",
+        "text": "Bữa nào con Linh ra trễ mười phút, đúng mười phút sau là chuông reo."
+       }
+      ]
+     },
+     {
+      "id": "linh",
+      "words": [
+       "linh",
+       "siêng",
+       "làm việc",
+       "tính tình"
+      ],
+      "lines": [
+       {
+        "who": "Cô Loan",
+        "text": "Bàn nào nó cũng lau, trừ bàn bảy. Bàn bảy nó nhờ con Thảo."
+       }
+      ]
+     },
+     {
+      "id": "nghi_viec",
+      "words": [
+       "nghỉ việc",
+       "cho nghỉ",
+       "đuổi",
+       "tháng ba",
+       "đồng phục"
+      ],
+      "lines": [
+       {
+        "who": "Cô Loan",
+        "text": "Tui cho nó nghỉ mà nó cám ơn tui.",
+        "doubt": {
+         "mark": "loan_so",
+         "lines": [
+          {
+           "who": "Khải",
+           "text": "Sao người bị đuổi lại cám ơn?"
+          },
+          {
+           "who": "Cô Loan",
+           "text": "Chắc nó mừng."
+          },
+          {
+           "who": "Cô Loan",
+           "text": "Nghỉ thì khỏi phải tới đúng giờ, đúng chỗ nữa. Lúc đó tui đâu có nghĩ ra."
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "id": "hau",
+      "words": [
+       "hậu",
+       "pha chế",
+       "ai thích",
+       "thương"
+      ],
+      "lines": [
+       {
+        "who": "Cô Loan",
+        "text": "Thằng Hậu hiền. Tan ca hay ngó theo con Linh tới hết con dốc."
+       },
+       {
+        "who": "An",
+        "text": "Ngó thôi hả cô?"
+       },
+       {
+        "who": "Cô Loan",
+        "text": "Tui đứng trong quầy, tui thấy tới đâu nói tới đó."
+       }
+      ]
+     },
+     {
+      "id": "tam_hinh",
+      "words": [
+       "tấm hình",
+       "tấm ảnh",
+       "bức ảnh",
+       "trên tường"
+      ],
+      "lines": [
+       {
+        "who": "Cô Loan",
+        "text": "Hồi đó treo tấm hình chụp cả quán. Con Linh xin gỡ. Tui hỏi sao, nó nói hình xấu."
+       },
+       {
+        "who": "Cô Loan",
+        "text": "Con nhỏ đó chụp có xấu bao giờ."
+       }
+      ]
+     }
+    ],
+    "gestures": [
+     {
+      "id": "up_ly",
+      "text": "Phụ cô úp mấy cái ly",
+      "mood": 1,
+      "lines": [
+       {
+        "who": "",
+        "text": "Khải úp từng cái, miệng ly quay vô trong, cách nhau một ngón tay."
+       },
+       {
+        "who": "Cô Loan",
+        "text": "Úp khéo ha. Làm quán rồi hả?"
+       },
+       {
+        "who": "Khải",
+        "text": "Dạ chưa."
+       }
+      ]
+     },
+     {
+      "id": "im_lang",
+      "text": "Im lặng, đợi",
+      "lines": [
+       {
+        "who": "Cô Loan",
+        "text": "Ngồi im dữ ha."
+       }
+      ]
+     }
+    ],
+    "vague": [
+     [
+      {
+       "who": "Cô Loan",
+       "text": "Nói lớn lên. Tui lãng tai bên này."
+      }
+     ],
+     [
+      {
+       "who": "Cô Loan",
+       "text": "Cái đó tui không có ghi."
+      }
+     ]
+    ],
+    "guard": [
+     {
+      "who": "Cô Loan",
+      "text": "Chuyện của khách, tui không nói."
+     }
+    ],
+    "again": [
+     {
+      "who": "Cô Loan",
+      "text": "Nói rồi. Tui già chớ tui không lẫn."
+     }
+    ],
+    "restless": [
+     {
+      "who": "",
+      "text": "Có khách vô. Bà ngó ra cửa."
+     }
+    ],
+    "tired": [
+     {
+      "who": "Cô Loan",
+      "text": "Thôi, tui còn bán."
+     }
+    ]
+   }
+  },
+  {
+   "who": "",
+   "text": "Bà đẩy cuốn sổ bìa xanh lên mặt quầy, kế cuốn chấm công. “Giờ giấc tui ghi hết. Tui già rồi, tui tin giấy hơn tin mình.”"
+  },
+  {
+   "who": "",
+   "text": "Lúc đứng dậy, Khải đẩy ghế vô ngay ngắn."
+  },
+  {
+   "who": "Cô Loan",
+   "text": "Hồi đó có một cậu hay ngồi đúng chỗ đó, uống đúng món đó. Gầy. Đội nón. Ngồi từ lúc lên đèn, không kêu thêm gì."
+  },
+  {
+   "who": "An",
+   "text": "Gầy. Thấy chưa, gầy!"
+  },
+  {
+   "who": "Cô Loan",
+   "text": "Pha chế hồi đó là thằng Hậu. Giờ nó bán xe cà phê ngay dưới kia."
+  }
+ ]
+}

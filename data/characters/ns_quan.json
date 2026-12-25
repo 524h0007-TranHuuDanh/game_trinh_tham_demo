@@ -1,0 +1,98 @@
+{
+  "base": "duc",
+  "id": "ns_quan",
+  "name": "Thầy Quân",
+  "act": "CHAP_TAY",
+  "shape": {
+    "height": 1,
+    "build": 1,
+    "belly": 1.08
+  },
+  "wear": {
+    "longSleeves": true,
+    "sleeve": 55
+  },
+  "colors": {
+    "cloth": "#8fa3b8",
+    "clothShade": "#687c92",
+    "shirt": "#8fa3b8",
+    "trousers": "#2c2a30",
+    "trousersShade": "#1d1b20",
+    "tee": "#dfe3e6"
+  },
+  "headMesh": {
+    "hair": {
+      "wig": {
+        "colour": "#5a5250",
+        "shade": "#433c3a",
+        "shine": "#8f8583",
+        "art": false,
+        "cap": 0.45,
+        "edge": 0,
+        "outline": 0.12,
+        "stubble": 0.5,
+        "locks": [],
+        "under": [],
+        "turns": [],
+        "groups": [],
+        "fringe": null,
+        "curl": null,
+        "line": [
+          [
+            0,
+            27
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            45,
+            24
+          ],
+          [
+            58,
+            6
+          ],
+          [
+            68,
+            -12
+          ],
+          [
+            76,
+            -4
+          ],
+          [
+            86,
+            6
+          ],
+          [
+            96,
+            6
+          ],
+          [
+            106,
+            0
+          ],
+          [
+            114,
+            -24
+          ],
+          [
+            132,
+            -38
+          ],
+          [
+            150,
+            -48
+          ],
+          [
+            180,
+            -50
+          ]
+        ]
+      }
+    }
+  },
+  "lines": []
+}

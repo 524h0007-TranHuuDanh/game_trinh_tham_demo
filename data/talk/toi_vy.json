@@ -1,0 +1,30 @@
+{
+ "mark": "",
+ "lines": [
+  {
+   "who": "",
+   "text": "Vy không cãi. Cô nghe hết, rồi cúp máy.",
+   "need": "buoc_vy_rieng"
+  },
+  {
+   "who": "",
+   "text": "Vy đứng nghe hết trước mặt ba thằng. Môi cô run.",
+   "need": "buoc_vy_truocmat"
+  },
+  {
+   "who": "Vy",
+   "text": "Tui nói “bữa nay kẹt”, tui nhận. Cái đó đủ cho tui mất ngủ bảy năm rồi. Đừng nhét thêm vô.",
+   "need": "buoc_vy_truocmat"
+  },
+  {
+   "who": "",
+   "text": "Một tiếng sau, trang của Vy khoá.",
+   "need": "buoc_vy_dang"
+  },
+  {
+   "who": "",
+   "text": "Phòng giao dịch đăng thông báo nhân viên tạm nghỉ.",
+   "need": "buoc_vy_dang"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "mark": "hen_thao",
+ "lines": [
+  {
+   "who": "",
+   "text": "Đổ chuông năm tiếng."
+  },
+  {
+   "who": "Thảo",
+   "text": "Dạ khô Thảo Cái Bè nghe."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Tôi hỏi về Linh.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Bên kia có tiếng con nít. Rồi tiếng đóng cửa."
+      }
+     ]
+    },
+    {
+     "text": "“Cho tôi đặt nửa ký khô.”",
+     "lines": [
+      {
+       "who": "Thảo",
+       "text": "Anh lấy loại nào… Mà giọng anh quen quen."
+      },
+      {
+       "who": "Khải",
+       "text": "Tôi hỏi về Linh."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Thảo",
+   "text": "Tui đợi có người hỏi. Lâu quá tui tưởng khỏi đợi rồi."
+  },
+  {
+   "who": "Thảo",
+   "text": "Thứ Bảy, bến xe miền Tây. Đừng gọi số này nữa."
+  }
+ ]
+}

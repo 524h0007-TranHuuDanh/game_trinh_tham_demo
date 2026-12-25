@@ -1,0 +1,120 @@
+{
+ "mark": "xong_nga",
+ "lines": [
+  {
+   "who": "",
+   "text": "Cô Nga đang xóa bảng."
+  },
+  {
+   "who": "Cô Nga",
+   "text": "Mỗi năm tôi dạy sáu trăm em. Tôi không nhớ tên. Tôi nhớ câu hỏi."
+  },
+  {
+   "show": [
+    {
+     "of": [
+      "phieu_hoi:1",
+      "phieu_hoi:2"
+     ],
+     "done": true,
+     "lines": [
+      {
+       "who": "Cô Nga",
+       "text": "Câu này. Có em ở lại cầm phấn giùm tôi, hỏi xong thì đứng im rất lâu."
+      },
+      {
+       "who": "Cô Nga",
+       "text": "Tôi nói đừng cố làm cho họ hiểu. Hãy giữ khoảng cách, và nhờ người khác."
+      }
+     ]
+    },
+    {
+     "of": [
+      "phieu_hoi:3",
+      "phieu_hoi:5"
+     ],
+     "lines": [
+      {
+       "who": "Cô Nga",
+       "text": "Cậu này không có tên trong lớp. Dự thính, bàn cuối, chép bài kỹ hơn sinh viên của tôi."
+      },
+      {
+       "who": "Cô Nga",
+       "text": "Có bữa cậu ấy ở lại xếp ghế."
+      }
+     ]
+    },
+    {
+     "of": [
+      "tin_in",
+      "don_nhap",
+      "so_linh",
+      "ghi_am"
+     ],
+     "lines": [
+      {
+       "who": "Cô Nga",
+       "text": "Người viết mấy câu này không thấy mình đang dọa ai. Cái đó mới khó."
+      },
+      {
+       "who": "Cô Nga",
+       "text": "Hộp phiếu năm đó còn trên bàn. Tôi không vứt câu hỏi của ai hết."
+      }
+     ]
+    }
+   ],
+   "else": [
+    [
+     {
+      "who": "Cô Nga",
+      "text": "Tôi dạy đại cương thôi, không đoán được."
+     }
+    ],
+    [
+     {
+      "who": "Cô Nga",
+      "text": "Hồi đó em ấy có bỏ câu hỏi vô hộp không?"
+     }
+    ]
+   ]
+  },
+  {
+   "choices": [
+    {
+     "text": "“Đứa làm chuyện này giờ chắc mất ăn mất ngủ?”",
+     "lines": [
+      {
+       "who": "Cô Nga",
+       "text": "Chưa chắc. Có người chịu không nổi thì đầu óc cất nó đi. Họ sống bình thường, có khi còn tử tế."
+      },
+      {
+       "who": "Cô Nga",
+       "text": "Có điều cái gì cất đi vẫn rỉ ra. Một thói quen. Một món đồ không dám vứt."
+      },
+      {
+       "who": "Khải",
+       "text": "Ghê vậy."
+      }
+     ]
+    },
+    {
+     "text": "“Cảm ơn cô.”",
+     "lines": [
+      {
+       "who": "Cô Nga",
+       "text": "Cậu nhớ ngủ. Cậu nhìn như lâu rồi chưa ngủ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Cô Nga",
+   "text": "…Cậu có học tôi hồi nào chưa?"
+  },
+  {
+   "who": "",
+   "text": "Điện thoại rung. Vy gửi bốn tấm ảnh chụp màn hình, không kèm chữ nào."
+  }
+ ]
+}

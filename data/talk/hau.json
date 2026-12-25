@@ -1,0 +1,363 @@
+{
+ "mark": "gap_hau",
+ "doubts": [
+  {
+   "who": "Hậu",
+   "text": "Khoan… khoan gì anh?"
+  },
+  {
+   "who": "Hậu",
+   "text": "Tui nói thiệt đó."
+  }
+ ],
+ "lines": [
+  {
+   "need": "buoc_hau",
+   "who": "Hậu",
+   "text": "Anh còn dám ghé? Uống thì trả tiền, hỏi thì tui nghĩ lại."
+  },
+  {
+   "who": "",
+   "text": "Nghe tới Linh, Hậu đứng khựng, ca sữa rót tràn ra ngoài. Trong ngăn xe, bọc ni lông, có một cái bảng tên: LINH."
+  },
+  {
+   "choices": [
+    {
+     "text": "Hỏi về cái bảng tên",
+     "lines": [
+      {
+       "who": "Khải",
+       "text": "Sao anh còn giữ cái này?"
+      }
+     ]
+    },
+    {
+     "text": "Để An hỏi",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Sao mày giữ cái này?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Hậu",
+   "text": "Tại không có ai giữ!"
+  },
+  {
+   "who": "Hậu",
+   "text": "Cổ mượn tui hai triệu, hẹn tháng Bảy trả. Người tính chết không ai hẹn tháng Bảy."
+  },
+  {
+   "who": "Hậu",
+   "text": "Tui nói với công an vậy. Ảnh cười, nói em trai đọc nhiều truyện quá."
+  },
+  {
+   "who": "Hậu",
+   "text": "Máy cổ mà kêu đúng hai tiếng liền nhau là vai cổ rụt lại."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Tối đó anh ở đâu?”",
+     "lines": [
+      {
+       "who": "Hậu",
+       "text": "Đứng ca. Sổ chấm công còn ở quán đó."
+      },
+      {
+       "who": "",
+       "text": "Hậu nhìn xuống ca sữa."
+      }
+     ]
+    },
+    {
+     "text": "“Còn ai biết chuyện này?”",
+     "lines": [
+      {
+       "who": "Hậu",
+       "text": "Thảo, đứng ca tối. Đúng bữa đó nó nghỉ luôn, về Cái Bè. Tui không có số."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ask": {
+    "patience": 6,
+    "topics": [
+     {
+      "id": "di_theo",
+      "words": [
+       "đi theo",
+       "theo dõi",
+       "đưa về",
+       "đầu hẻm",
+       "đi sau",
+       "theo cổ",
+       "theo linh"
+      ],
+      "trust": 1,
+      "guard": [
+       {
+        "who": "Hậu",
+        "text": "Ai nói tui đi theo? Tui… đi cùng đường."
+       },
+       {
+        "who": "",
+        "text": "Ca sữa trên tay anh nghiêng qua một bên."
+       }
+      ],
+      "lines": [
+       {
+        "who": "Hậu",
+        "text": "Có một bữa. Tui lo. Tui đi sau một khúc."
+       },
+       {
+        "who": "Hậu",
+        "text": "Tới đầu hẻm thì có người đứng đó trước rồi. Thấy tui, người đó gật đầu chào."
+       },
+       {
+        "who": "Hậu",
+        "text": "Chào như người nhà."
+       }
+      ]
+     },
+     {
+      "id": "nguoi_do",
+      "words": [
+       "người đó",
+       "ai đứng",
+       "mặt",
+       "gầy",
+       "đội nón",
+       "ra sao",
+       "cao"
+      ],
+      "trust": 1,
+      "guard": [
+       {
+        "who": "Hậu",
+        "text": "Người nào?"
+       }
+      ],
+      "lines": [
+       {
+        "who": "Hậu",
+        "text": "Tối thui, đội nón. Cao cỡ…"
+       },
+       {
+        "who": "",
+        "text": "Hậu ngó quanh kiếm người so. Mắt anh đi ngang An, đi ngang Khải, dừng một chút, rồi thôi."
+       },
+       {
+        "who": "Hậu",
+        "text": "Cỡ người ta."
+       }
+      ]
+     },
+     {
+      "id": "tin_nhan",
+      "words": [
+       "tin nhắn",
+       "điện thoại",
+       "hai tiếng",
+       "chuông",
+       "ai nhắn"
+      ],
+      "lines": [
+       {
+        "who": "Hậu",
+        "text": "Tiếng đầu là chữ. Tiếng sau tui liếc thấy có hai dấu chấm."
+       },
+       {
+        "who": "Hậu",
+        "text": "Ai đời nhắn hai dấu chấm. Vậy mà cổ đọc cái đó lâu hơn cái trên."
+       }
+      ]
+     },
+     {
+      "id": "tien",
+      "words": [
+       "hai triệu",
+       "tiền",
+       "mượn",
+       "trả nợ",
+       "tháng bảy"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Hậu",
+        "text": "Tui nói khỏi viết giấy. Cổ đòi viết. Cổ nói phải có cái hẹn thì mới có chuyện để làm."
+       }
+      ]
+     },
+     {
+      "id": "thuong",
+      "words": [
+       "thương",
+       "thích",
+       "yêu",
+       "để ý"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Hậu",
+        "text": "Có. Rồi sao. Thương đâu có tội."
+       },
+       {
+        "who": "Hậu",
+        "text": "…Tội là tui thấy mà tui không hỏi."
+       }
+      ]
+     },
+     {
+      "id": "toi_do",
+      "words": [
+       "tối đó",
+       "7/6",
+       "đêm đó",
+       "đứng ca",
+       "ở đâu",
+       "mua đá"
+      ],
+      "lines": [
+       {
+        "who": "Hậu",
+        "text": "Tui đứng ca. Tui nói rồi.",
+        "doubt": {
+         "mood": -1,
+         "mark": "hau_ngat",
+         "lines": [
+          {
+           "who": "Khải",
+           "text": "Đứng tới mấy giờ?"
+          },
+          {
+           "who": "Hậu",
+           "text": "Tới… hết ca."
+          },
+          {
+           "who": "",
+           "text": "Cái khăn trên tay anh lau hoài một chỗ đã sạch."
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "id": "linh",
+      "words": [
+       "linh",
+       "tính tình",
+       "bảng tên"
+      ],
+      "lines": [
+       {
+        "who": "Hậu",
+        "text": "Cổ gỡ bảng tên bỏ lại trên quầy. Cổ nói bữa nay khỏi ai biết cổ tên gì, sướng."
+       }
+      ]
+     }
+    ],
+    "gestures": [
+     {
+      "id": "mua_ly",
+      "text": "Mua một ly cà phê",
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Hậu",
+        "text": "Uống sao?"
+       },
+       {
+        "who": "Khải",
+        "text": "Nhiều sữa."
+       },
+       {
+        "who": "",
+        "text": "Hậu múc sữa, tới muỗng thứ ba thì chậm lại, ngước lên."
+       }
+      ]
+     },
+     {
+      "id": "lui_lai",
+      "text": "Kéo An lùi ra sau",
+      "mood": 1,
+      "lines": [
+       {
+        "who": "An",
+        "text": "Ê, tao có làm gì đâu."
+       },
+       {
+        "who": "",
+        "text": "Hậu thở ra. Cái vai anh xuống được một chút."
+       }
+      ]
+     },
+     {
+      "id": "im_lang",
+      "text": "Im lặng, đợi",
+      "lines": [
+       {
+        "who": "Hậu",
+        "text": "Đừng có im kiểu đó. Cổ cũng hay im kiểu đó."
+       }
+      ]
+     }
+    ],
+    "vague": [
+     [
+      {
+       "who": "Hậu",
+       "text": "Dạ?"
+      }
+     ],
+     [
+      {
+       "who": "",
+       "text": "Hậu lau xe. Hình như anh không nghe."
+      }
+     ]
+    ],
+    "guard": [
+     {
+      "who": "Hậu",
+      "text": "Tui không biết."
+     }
+    ],
+    "again": [
+     {
+      "who": "Hậu",
+      "text": "Tui nói rồi mà. Nói nữa cũng vậy."
+     }
+    ],
+    "restless": [
+     {
+      "who": "",
+      "text": "Hậu ngó cái chai nước rửa ly, ngó lại, rồi ngó cái chai."
+     }
+    ],
+    "tired": [
+     {
+      "who": "Hậu",
+      "text": "Tui còn bán. Mấy anh đi giùm."
+     }
+    ]
+   }
+  },
+  {
+   "who": "",
+   "text": "Hậu quay đi lau xe. Cuốn sổ tay để hờ trên nắp thùng đá."
+  },
+  {
+   "who": "Hậu",
+   "text": "Thảo hồi đó bán khô cá trên mạng, nghe đâu giờ còn bán."
+  }
+ ]
+}

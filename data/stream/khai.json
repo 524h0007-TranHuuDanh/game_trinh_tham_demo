@@ -1,0 +1,553 @@
+{
+ "name": "Khải",
+ "start": "21:00",
+ "end": "02:00",
+ "late": 2,
+ "seat": "ghe",
+ "base": 16,
+ "hurtMood": "DA_NGUA",
+ "games": [
+  {
+   "id": "nguoi_que",
+   "name": "Que Diêm Đại Chiến"
+  },
+  {
+   "id": "ban_sung",
+   "name": "Đêm Trực"
+  }
+ ],
+ "openers": [
+  {
+   "id": "vui",
+   "label": "Chào tươi tỉnh",
+   "say": "Chào cả nhà! Tối nay chơi tới bến nha.",
+   "viewers": 1.15,
+   "form": 5
+  },
+  {
+   "id": "that",
+   "label": "Kể thật là đang buồn",
+   "say": "Nói thật nha, mấy nay mình không ổn lắm. Vô chơi cho đỡ nghĩ.",
+   "viewers": 1,
+   "form": 0,
+   "heat": 10
+  },
+  {
+   "id": "ga",
+   "label": "Gáy trước khi chơi",
+   "say": "Hôm nay ai cản được tôi? Không ai hết!",
+   "viewers": 1.35,
+   "form": -8,
+   "heat": 25
+  }
+ ],
+ "events": {
+  "kill": 1,
+  "streak": 5,
+  "perfect": 4,
+  "wave": 4,
+  "phase": 6,
+  "win": 18,
+  "hurt": -3,
+  "lose": -18
+ },
+ "kinds": {
+  "fan": {
+   "name": "Fan",
+   "colour": "#8fe0a8",
+   "weight": 3,
+   "likesForm": 0.8
+  },
+  "joker": {
+   "name": "Dân đùa",
+   "colour": "#ffd166",
+   "weight": 2,
+   "likesForm": 0
+  },
+  "new": {
+   "name": "Người mới",
+   "colour": "#9fd8ff",
+   "weight": 1.5,
+   "likesForm": 0.3
+  },
+  "old": {
+   "name": "Người quen cũ",
+   "colour": "#d9b3ff",
+   "weight": 0.6,
+   "likesForm": 0
+  },
+  "toxic": {
+   "name": "Độc miệng",
+   "colour": "#ff8f6b",
+   "weight": 1.3,
+   "likesForm": -0.9,
+   "bad": true
+  },
+  "anti": {
+   "name": "Người ghét",
+   "colour": "#ff6b8a",
+   "weight": 0.7,
+   "likesForm": -0.8,
+   "bad": true
+  }
+ },
+ "people": [
+  {
+   "name": "bánh_mì_chấm_sữa",
+   "kind": "fan"
+  },
+  {
+   "name": "Mèo Ú",
+   "kind": "fan"
+  },
+  {
+   "name": "ngủ_ngày",
+   "kind": "fan"
+  },
+  {
+   "name": "trà_đá_vỉa_hè",
+   "kind": "fan"
+  },
+  {
+   "name": "Linh Kiện",
+   "kind": "fan"
+  },
+  {
+   "name": "cá_viên_chiên",
+   "kind": "joker"
+  },
+  {
+   "name": "ông_chú_hàng_xóm",
+   "kind": "joker"
+  },
+  {
+   "name": "xà_bông_cục",
+   "kind": "joker"
+  },
+  {
+   "name": "dép_tổ_ong",
+   "kind": "joker"
+  },
+  {
+   "name": "lạc_trôi_2k",
+   "kind": "new"
+  },
+  {
+   "name": "mưa_sài_gòn",
+   "kind": "new"
+  },
+  {
+   "name": "người_qua_đường",
+   "kind": "new"
+  },
+  {
+   "name": "tập_làm_gamer",
+   "kind": "new"
+  },
+  {
+   "name": "Thảo 12A3",
+   "kind": "old"
+  },
+  {
+   "name": "Hùng bàn cuối",
+   "kind": "old"
+  },
+  {
+   "name": "SátThủBànPhím",
+   "kind": "toxic"
+  },
+  {
+   "name": "gà_mà_gáy",
+   "kind": "toxic"
+  },
+  {
+   "name": "pro_vn_99",
+   "kind": "toxic"
+  },
+  {
+   "name": "nick_lập_hôm_qua",
+   "kind": "anti"
+  },
+  {
+   "name": "kẻ_giấu_tên",
+   "kind": "anti"
+  }
+ ],
+ "lines": {
+  "any": {
+   "start": [
+    "chào anh",
+    "tới rồi tới rồi",
+    "hóng nãy giờ",
+    "điểm danh"
+   ],
+   "away": [
+    "ủa đi đâu rồi",
+    "ghế trống kìa",
+    "stream ghế hả",
+    "alo?"
+   ]
+  },
+  "fan": {
+   "idle": [
+    "anh ăn gì chưa",
+    "nhạc nền nghe chill ghê",
+    "tối nào cũng canh giờ này",
+    "phòng ấm cúng ha",
+    "cố lên anh",
+    "hôm nay giọng ổn hơn hôm qua đó",
+    "nhớ uống nước nha"
+   ],
+   "start": [
+    "anh lên rồi!!",
+    "chờ cả ngày",
+    "tối nay chơi gì vậy anh"
+   ],
+   "kill": [
+    "đẹp",
+    "gọn quá",
+    "bắn mượt ghê",
+    "thêm con nữa đi"
+   ],
+   "perfect": [
+    "né đỉnh vậy",
+    "tay thần",
+    "clip lại liền",
+    "ảo thiệt chứ"
+   ],
+   "streak": [
+    "chuỗi dài quá",
+    "cháy máy rồi"
+   ],
+   "win": [
+    "THẮNG RỒI",
+    "biết ngay mà",
+    "đỉnh của chóp",
+    "xứng đáng donate"
+   ],
+   "lose": [
+    "không sao làm lại",
+    "tiếc ghê",
+    "ván sau ăn nó",
+    "nó ăn may thôi anh"
+   ],
+   "hurt": [
+    "cẩn thận anh ơi",
+    "á đau",
+    "tỉnh táo lên nào"
+   ],
+   "reply": [
+    "ảnh trả lời tui kìa",
+    "dạ anh",
+    "yêu anh Khải"
+   ],
+   "challengeWin": [
+    "quá dữ",
+    "làm được thiệt luôn"
+   ],
+   "challengeFail": [
+    "hụt tí xíu",
+    "lần sau nha anh"
+   ],
+   "refused": [
+    "không sao anh, chơi vui là được"
+   ],
+   "banRight": [
+    "cảm ơn anh",
+    "đỡ ngứa mắt",
+    "chat sạch hẳn"
+   ],
+   "banWrong": [
+    "ủa sao ban người ta",
+    "người ta có làm gì đâu",
+    "hơi gắt nha anh"
+   ]
+  },
+  "joker": {
+   "idle": [
+    "chủ kênh ngủ ngày hả",
+    "quầng thâm kìa gấu trúc",
+    "mì gói tối nay vị gì",
+    "cái áo đó mặc ba hôm rồi nè",
+    "bật đèn lên coi, tiết kiệm điện hả",
+    "con gấu trên giường diễn hay đó"
+   ],
+   "kill": [
+    "một con muỗi",
+    "nó tự đụng vô đạn á"
+   ],
+   "perfect": [
+    "tay ai mượn vậy",
+    "bữa nay uống cà phê hả"
+   ],
+   "win": [
+    "trời sắp mưa",
+    "ghi vào lịch sử",
+    "thắng rồi đi ngủ đi"
+   ],
+   "lose": [
+    "ván đó để khởi động thôi ha",
+    "bàn phím hư đúng lúc ghê",
+    "lag, chắc chắn là lag"
+   ],
+   "hurt": [
+    "lao đầu vô hay quá",
+    "đỡ bằng mặt"
+   ],
+   "reply": [
+    "được lên sóng rồi má ơi",
+    "hê hê"
+   ],
+   "away": [
+    "đi nấu mì rồi",
+    "chắc đi khóc"
+   ],
+   "challengeFail": [
+    "tiền rơi kìa",
+    "thôi xong"
+   ],
+   "banRight": [
+    "bay màu",
+    "vĩnh biệt cụ"
+   ],
+   "banWrong": [
+    "sợ quá không dám giỡn luôn"
+   ]
+  },
+  "new": {
+   "idle": [
+    "game gì đây mọi người",
+    "mới vô, hay không",
+    "anh chơi lâu chưa",
+    "kênh này nói chuyện dễ thương ha",
+    "lướt trúng nên ghé"
+   ],
+   "kill": [
+    "ồ",
+    "nhìn đã ghê"
+   ],
+   "perfect": [
+    "sao né được hay vậy"
+   ],
+   "win": [
+    "follow luôn",
+    "hay thiệt á"
+   ],
+   "lose": [
+    "khó dữ vậy hả",
+    "thử lại đi anh"
+   ],
+   "reply": [
+    "cảm ơn anh",
+    "anh dễ tính ghê"
+   ],
+   "banRight": [
+    "mod gắt mà công bằng"
+   ],
+   "banWrong": [
+    "ủa gì kỳ vậy, thôi out"
+   ]
+  },
+  "old": {
+   "idle": [
+    "Khải phải không? lâu quá không gặp",
+    "dạo này ốm đi đó",
+    "nhớ đi họp lớp nha",
+    "hôm bữa thấy Linh đăng hình, mà thôi",
+    "ngủ sớm giùm cái",
+    "mẹ ông hỏi thăm kìa"
+   ],
+   "win": [
+    "hồi xưa đâu chơi hay vậy"
+   ],
+   "lose": [
+    "vẫn như hồi đi học"
+   ],
+   "reply": [
+    "còn nhớ tui là được rồi",
+    "rảnh thì nhắn tin nghe"
+   ],
+   "banWrong": [
+    "ban cả bạn cũ luôn hả ông"
+   ]
+  },
+  "toxic": {
+   "idle": [
+    "chơi gì chán vậy",
+    "tắt stream đi cho đỡ tốn điện",
+    "xem mà buồn ngủ",
+    "trình này mà cũng stream",
+    "nói nhiều chơi dở"
+   ],
+   "kill": [
+    "con đó ai chả giết được",
+    "hên thôi"
+   ],
+   "perfect": [
+    "bấm đại mà trúng",
+    "ăn may"
+   ],
+   "win": [
+    "thắng được một ván làm thấy ghê",
+    "máy dễ quá mà"
+   ],
+   "lose": [
+    "GÀ",
+    "biết ngay",
+    "xoá game đi",
+    "dở không chịu nổi",
+    "gáy cho lắm vô"
+   ],
+   "hurt": [
+    "né kiểu gì vậy trời",
+    "mắt để đâu"
+   ],
+   "reply": [
+    "cay rồi hả",
+    "trả lời tui luôn, cay thiệt",
+    "nói câu nữa coi"
+   ],
+   "challengeFail": [
+    "khỏi nói, biết trước rồi"
+   ]
+  },
+  "anti": {
+   "idle": [
+    "ai xem cái kênh này vậy",
+    "giả bộ buồn để kiếm view",
+    "bị bồ bỏ là phải",
+    "xem kênh khác hay hơn nè mọi người"
+   ],
+   "lose": [
+    "đáng đời",
+    "tắt đi cho rồi"
+   ],
+   "win": [
+    "chắc xài hack"
+   ],
+   "reply": [
+    "thấy chưa, nhột"
+   ]
+  }
+ },
+ "khai": {
+  "kill": [
+   "Một đứa.",
+   "Tới đi, còn nhiêu."
+  ],
+  "perfect": [
+   "Thấy chưa thấy chưa!",
+   "Suýt chết, mà không chết."
+  ],
+  "win": [
+   "Được rồi! Ván này đẹp.",
+   "Đó, ai nói tôi gà?"
+  ],
+  "lose": [
+   "Thôi được, nó ăn ván này.",
+   "Ờ thì… hơi chủ quan.",
+   "Làm lại, chưa chịu đâu."
+  ],
+  "hurt": [
+   "Ui da.",
+   "Ê đau nha."
+  ],
+  "donate": [
+   "Cảm ơn {name} nha, khỏi phải vậy đâu.",
+   "Trời, {name} ơi, cảm ơn nhiều.",
+   "{name} nuôi mì gói cho tôi rồi đó."
+  ],
+  "accept": [
+   "Chơi luôn, nhìn cho kỹ.",
+   "Được, nhận."
+  ],
+  "refuse": [
+   "Thôi, cái này xin kiếu.",
+   "Để bữa khác nha."
+  ],
+  "challengeWin": [
+   "Xong! Trả tiền đi nào."
+  ],
+  "challengeFail": [
+   "Hụt rồi… thôi coi như tập."
+  ],
+  "warn": [
+   "{name}, nói chuyện đàng hoàng giùm cái.",
+   "Nhắc {name} một lần thôi nha."
+  ],
+  "ban": [
+   "Tạm biệt {name}.",
+   "{name} đi nghỉ cho khoẻ."
+  ],
+  "end": [
+   "Khuya rồi, cảm ơn mọi người. Mai gặp.",
+   "Nghỉ đây, nhớ ngủ sớm, đừng giống tôi."
+  ],
+  "reply": {
+   "fan": [
+    "{name} lại tới hả, quý ghê.",
+    "Ừ, mình ổn, cảm ơn {name}."
+   ],
+   "joker": [
+    "{name} rảnh quá ha.",
+    "Quầng thâm này là thương hiệu đó {name}."
+   ],
+   "new": [
+    "Chào {name}, ngồi chơi đi.",
+    "Game tự chế á {name}, coi vui lắm."
+   ],
+   "old": [
+    "{name} hả… lâu quá.",
+    "Ừ, để hôm nào rảnh nha {name}."
+   ],
+   "toxic": [
+    "{name} giỏi thì vô đấu nè.",
+    "Không thích thì lướt đi {name}."
+   ],
+   "anti": [
+    "{name}, bạn ổn không đó?",
+    "Kệ tôi đi {name}."
+   ]
+  }
+ },
+ "donations": {
+  "amounts": [
+   10,
+   20,
+   20,
+   50,
+   100
+  ],
+  "challengeChance": 0.4,
+  "seconds": 90,
+  "notes": [
+   "Mua ly cà phê nè",
+   "Cố lên nha",
+   "Cho con gấu bông ăn",
+   "Xem vui quá",
+   "Ngủ sớm đi ông"
+  ],
+  "challenges": [
+   {
+    "text": "Hạ 12 con trong 90 giây",
+    "event": "kill",
+    "count": 12,
+    "amount": 60,
+    "game": "ban_sung"
+   },
+   {
+    "text": "Né đẹp hoặc phản đòn 3 lần",
+    "event": "perfect",
+    "count": 3,
+    "amount": 60,
+    "game": "nguoi_que"
+   },
+   {
+    "text": "Thắng một ván",
+    "event": "win",
+    "count": 1,
+    "amount": 120
+   }
+  ]
+ }
+}

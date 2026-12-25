@@ -1,0 +1,63 @@
+{
+ "mark": "xong_me",
+ "lines": [
+  {
+   "who": "",
+   "text": "Mẹ đang gấp quần áo ngoài hiên."
+  },
+  {
+   "who": "Khải",
+   "text": "Năm đó mẹ đi đám ai?"
+  },
+  {
+   "who": "",
+   "text": "Tay mẹ dừng giữa cái áo. Bà gấp cho xong, vuốt thẳng, đặt lên chồng, rồi mới trả lời."
+  },
+  {
+   "who": "Mẹ",
+   "text": "Mẹ đã mất một người. Mẹ không chịu mất người nữa."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Con hỏi mẹ đi đám ai.”",
+     "lines": [
+      {
+       "who": "Mẹ",
+       "text": "Con hỏi chi, con biết rồi mà."
+      }
+     ]
+    },
+    {
+     "text": "“Mẹ biết từ hồi nào?”",
+     "lines": [
+      {
+       "who": "Mẹ",
+       "text": "Con biết trước mẹ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Mẹ",
+   "text": "Cái quần bữa đó con mặc, hai đầu gối dính bột gạch. Mẹ giặt rồi."
+  },
+  {
+   "who": "Mẹ",
+   "text": "Giặt xong mẹ mới nghe tin."
+  },
+  {
+   "who": "",
+   "text": "Bà vô buồng, đóng cửa. Trong đó có tiếng mõ."
+  },
+  {
+   "who": "",
+   "text": "Tối đó, bà Sáu đem tới tiệm An một cuốn sổ. Bà không chịu gặp Khải."
+  },
+  {
+   "who": "",
+   "text": "Cái ngăn kéo dưới cùng trong phòng mình, bảy năm rồi chưa mở."
+  }
+ ]
+}

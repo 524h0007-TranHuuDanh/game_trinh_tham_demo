@@ -1,0 +1,27 @@
+{
+ "map": "pho",
+ "after": "gap_vy",
+ "until": "gap_thao",
+ "post": [
+  -3.7,
+  158.5
+ ],
+ "area": [
+  146,
+  246
+ ],
+ "crew": [
+  {
+   "name": "An",
+   "cast": "an",
+   "lag": 1.35,
+   "aside": 0.5
+  },
+  {
+   "name": "Đức",
+   "cast": "duc",
+   "lag": 2.2,
+   "aside": -0.45
+  }
+ ]
+}

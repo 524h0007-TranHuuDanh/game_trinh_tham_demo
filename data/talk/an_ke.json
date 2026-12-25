@@ -1,0 +1,66 @@
+{
+ "mark": "",
+ "lines": [
+  {
+   "who": "An",
+   "text": "Gì nữa đây thám tử?"
+  },
+  {
+   "choices": [
+    {
+     "text": "Nhắc chuyện cái cán chổi",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Đụ má, còn nhắc. Tao đấm mày năm lần."
+      },
+      {
+       "who": "An",
+       "text": "Đứa nào đau đủ thì nằm. Mày không nằm. Mày đâu có đánh với tao, mày chỉ thấy cái cửa."
+      },
+      {
+       "who": "An",
+       "text": "Con Linh nó nhón chân lên tát tao. Tao đứng yên cho nó tát."
+      }
+     ]
+    },
+    {
+     "text": "Hỏi lần cuối An gặp Linh",
+     "need": "xong_vy",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Tháng Ba. Ở trạm xe. Nó ốm nhom, mất cái nơ, hai đứa đứng ăn hai ổ bánh mì."
+      },
+      {
+       "who": "An",
+       "text": "Tao leo lên xe rồi nó còn nói với theo cái gì đó. Xe nổ máy, tao gật đại."
+      },
+      {
+       "who": "An",
+       "text": "…Phải chi bữa đó tao xuống xe."
+      }
+     ]
+    },
+    {
+     "text": "Hỏi chuyện hồi mới chia tay",
+     "need": "xong_loan",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Lúc đó tao chạy xe ngoài Trung. Tết về hỏi thằng Đức, nó nói mày “đang đỡ”."
+      },
+      {
+       "who": "An",
+       "text": "Nó đâu có biết xạo. Tao tin liền."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "An",
+   "text": "Thôi đi đi. Đứng đó dòm tao nổi da gà."
+  }
+ ]
+}

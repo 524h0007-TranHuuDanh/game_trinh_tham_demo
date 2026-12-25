@@ -1,0 +1,15 @@
+{
+  "name": "Sống động",
+  "hipShift": 5.2,
+  "hipTilt": 7,
+  "restSeconds": 6,
+  "breath": 1.5,
+  "drift": 1,
+  "glance": 11,
+  "follow": 0.55,
+  "arc": 0.45,
+  "wrist": 0.6,
+  "stepInward": 1.8,
+  "walkHips": 1.35,
+  "armSwing": 1.15
+}

@@ -1,0 +1,132 @@
+{
+ "alone": "xong_dung",
+ "nights": [
+  {
+   "map": "pho",
+   "after": "xong_me",
+   "until": "xong_ngankeo",
+   "arrive": "23:47",
+   "pace": 0.45,
+   "every": 4.5
+  }
+ ],
+ "targets": {
+  "nhau": [
+   "nhau_o_an",
+   "di_nhau"
+  ],
+  "anh_tho": [
+   "vao_nha_hanh",
+   "di_nha_linh",
+   "ban_tho"
+  ],
+  "dieu_tra": [
+   "bang_manh_moi"
+  ],
+  "gap_minh": [
+   "minh"
+  ],
+  "xong_minh": [
+   "bang_manh_moi"
+  ],
+  "rinh": [
+   "rinh"
+  ],
+  "gap_vy": [],
+  "xong_vy": [
+   "bang_manh_moi"
+  ],
+  "gap_loan": [
+   "loan",
+   "vao_quan"
+  ],
+  "xong_loan": [
+   "bang_manh_moi"
+  ],
+  "gap_hau": [
+   "hau"
+  ],
+  "xong_hau": [
+   "so_no",
+   "bang_manh_moi"
+  ],
+  "hen_thao": [
+   "so_sim",
+   "co_chin",
+   "bang_manh_moi"
+  ],
+  "gap_thao": [
+   "thao"
+  ],
+  "xong_thao": [
+   "bang_manh_moi"
+  ],
+  "mo_tu": [
+   "tu_sat",
+   "vao_phong_quan"
+  ],
+  "xong_quan": [
+   "bia_ho_so",
+   "vao_giang_duong"
+  ],
+  "xong_nga": [
+   "nga",
+   "vao_giang_duong"
+  ],
+  "doan_ai_viet": [
+   "bang_manh_moi"
+  ],
+  "xong_duc": [
+   "duc_bep"
+  ],
+  "dung_tro": [
+   "dung_phong",
+   "vao_tro"
+  ],
+  "gap_sau": [
+   "sau"
+  ],
+  "xong_tro": [
+   "hop_dong",
+   "bang_manh_moi"
+  ],
+  "xong_me": [
+   "me"
+  ],
+  "xong_ngankeo": [
+   "ngan_keo"
+  ],
+  "xong_dung": [
+   "cua_kho"
+  ],
+  "het": [
+   "cong_xanh"
+  ]
+ },
+ "home": [
+  "ra_pho",
+  "ve_phong",
+  "ra_ngoai",
+  "cua_ve"
+ ],
+ "drift": [
+  {
+   "map": "pho",
+   "after": "dieu_tra",
+   "mark": "lech_bang",
+   "via": [
+    -4.4,
+    79.2
+   ]
+  },
+  {
+   "map": "pho",
+   "after": "xong_vy",
+   "mark": "lech_cau",
+   "via": [
+    -3.1,
+    111
+   ]
+  }
+ ]
+}

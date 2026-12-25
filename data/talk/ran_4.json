@@ -1,0 +1,182 @@
+{
+ "mark": "ran_4",
+ "lines": [
+  {
+   "who": "",
+   "text": "An ngồi một mình trước tiệm. Ghế của Đức úp ngược trên bàn."
+  },
+  {
+   "who": "",
+   "text": "Bịch đồ ăn má nó gửi để trên ghế, đứt quai. An đưa qua một sợi dây."
+  },
+  {
+   "who": "An",
+   "text": "Cột lại giùm coi."
+  },
+  {
+   "choices": [
+    {
+     "text": "cột lại",
+     "lines": [
+      {
+       "who": "",
+       "text": "Ba vòng, giấu đầu dây vô trong. Chưa tới năm giây."
+      }
+     ]
+    },
+    {
+     "text": "để đó",
+     "lines": [
+      {
+       "who": "",
+       "text": "Bạn để đó. Tay nó thì cột. Ba vòng, giấu đầu dây vô trong."
+      }
+     ]
+    }
+   ],
+   "hold": 3
+  },
+  {
+   "who": "",
+   "text": "An lật cái bịch lại, kiếm mối dây. Lật hai lần. Không thấy."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Nút của ba tao.”",
+     "lines": [
+      {
+       "who": "Khải",
+       "text": "Thợ giàn giáo mà. Tuột là chết người."
+      }
+     ]
+    },
+    {
+     "text": "“Sao vậy?”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Không. Đẹp."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "An để cái bịch xuống, nhẹ, như để một thứ dễ bể."
+  },
+  {
+   "who": "An",
+   "text": "Hồi ở trạm xe nó nói với theo. Tao làm bộ không nghe hết."
+  },
+  {
+   "who": "An",
+   "text": "Nó nói: “Rảnh thì coi chừng thằng Khải giùm tui. Tui coi không nổi nữa.”"
+  },
+  {
+   "who": "An",
+   "text": "Khải.",
+   "cam": {
+    "push": 0.15
+   }
+  },
+  {
+   "who": "",
+   "text": "Mười sáu năm nay, nó toàn kêu “mày”.",
+   "cam": {
+    "push": 0.2
+   }
+  },
+  {
+   "who": "An",
+   "text": "Tối đó mày ở đâu?",
+   "cam": {
+    "vertigo": 0.42,
+    "hit": 0.3
+   }
+  },
+  {
+   "choices": [
+    {
+     "text": "“Tao ở nhà.”",
+     "lines": [],
+     "instead": "Tao ở nhà."
+    },
+    {
+     "text": "“Tao không nhớ.”",
+     "lines": [],
+     "instead": "Tao ở nhà."
+    },
+    {
+     "text": "“Sao mày hỏi vậy?”",
+     "lines": [],
+     "instead": "Tao ở nhà. Tao có nhắn là tới nhà rồi mà."
+    }
+   ],
+   "limit": 7,
+   "silence": [
+    {
+     "who": "Khải",
+     "text": "Tao ở nhà.",
+     "cam": {
+      "vertigo": 0.42
+     }
+    }
+   ],
+   "cam": {
+    "vertigo": 0.42
+   }
+  },
+  {
+   "who": "An",
+   "text": "…Gì?"
+  },
+  {
+   "who": "An",
+   "text": "Tao hỏi mày ăn gì chưa."
+  },
+  {
+   "who": "",
+   "text": "Tiếng xe ngoài đường chạy lại như cũ."
+  },
+  {
+   "who": "",
+   "text": "An nhìn nó, lâu tới mức tàn thuốc rớt xuống giày mà không hay."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Tao nghe lộn.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Ừ. Nghe lộn."
+      },
+      {
+       "who": "",
+       "text": "Nó lặp lại hai chữ đó một mình, nhỏ hơn."
+      }
+     ]
+    },
+    {
+     "text": "“Chưa. Đi ăn đi.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Thôi. Tao hết đói rồi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "An",
+   "text": "Mày về đi. Về tới thì…"
+  },
+  {
+   "who": "An",
+   "text": "Thôi. Khỏi nhắn."
+  }
+ ]
+}

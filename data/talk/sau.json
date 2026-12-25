@@ -1,0 +1,287 @@
+{
+ "mark": "gap_sau",
+ "lines": [
+  {
+   "who": "Bà Sáu",
+   "text": "Sao cậu biết chỗ đó có viên gạch mẻ? Tui thay nguyên cái nền từ năm đó rồi."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Đoán. Nền cũ hay mẻ mà.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Nó làm nghề đoán mò đó cô."
+      }
+     ]
+    },
+    {
+     "text": "Không trả lời",
+     "lines": [
+      {
+       "who": "",
+       "text": "Căn phòng im tới mức nghe tiếng nước rỏ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Bà Sáu",
+   "text": "Tối đó tui thấy một cậu tới lúc nhá nhem. Gầy nhom, cúi gằm, xách bịch bánh mì. Gần nửa đêm mới đi."
+  },
+  {
+   "who": "Bà Sáu",
+   "text": "Đó là lần đầu tui thấy vô được trong phòng. Chớ đứng ngoài đầu hẻm thì tui thấy hoài."
+  },
+  {
+   "need": "gap_hau",
+   "who": "An",
+   "text": "Cô có thấy anh nào bán cà phê không?"
+  },
+  {
+   "need": "gap_hau",
+   "who": "Bà Sáu",
+   "text": "Có một anh, đứng ngoài cổng chừng năm phút rồi về. Lúc đó cậu kia còn ở trong."
+  },
+  {
+   "who": "Bà Sáu",
+   "text": "Người ta ghi sao thì tui ký vậy. Có một chuyện tui nói mà không ai chép."
+  },
+  {
+   "who": "Bà Sáu",
+   "text": "Cái ghế. Sáng đó cái ghế nằm trong gầm bàn, đẩy vô ngay ngắn. Vậy thì ai đẩy?"
+  },
+  {
+   "who": "An",
+   "text": "Bà có nói với công an không?"
+  },
+  {
+   "who": "Bà Sáu",
+   "text": "Có chớ. Người ta kêu chắc tui đẩy mà tui quên. Tui già chớ tui đâu có lẫn."
+  },
+  {
+   "ask": {
+    "patience": 6,
+    "topics": [
+     {
+      "id": "tieng",
+      "words": [
+       "nghe gì",
+       "tiếng động",
+       "nghe thấy",
+       "la",
+       "cãi nhau",
+       "tiếng"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Bà Sáu",
+        "text": "Nghe cái quạt kêu. Nghe nước chảy."
+       },
+       {
+        "who": "Bà Sáu",
+        "text": "Có người rửa ly. Hai cái, úp lên kệ nghe cộp, cộp."
+       },
+       {
+        "who": "Bà Sáu",
+        "text": "Ai làm chuyện ác mà rửa ly hả cậu?"
+       }
+      ]
+     },
+     {
+      "id": "cau_do",
+      "words": [
+       "cậu đó",
+       "mặt",
+       "gầy",
+       "nhìn thấy ai",
+       "người đó",
+       "thanh niên"
+      ],
+      "lines": [
+       {
+        "who": "Bà Sáu",
+        "text": "Tui lãng mặt người ta. Mà cái dáng thì tui nhớ. Đi nép vô tường, nhường cho người khác đi."
+       },
+       {
+        "who": "",
+        "text": "Bà nhìn chỗ Khải đang đứng. Khải đang đứng nép vô tường."
+       }
+      ]
+     },
+     {
+      "id": "cai_ghe",
+      "words": [
+       "cái ghế",
+       "ghế"
+      ],
+      "lines": [
+       {
+        "who": "Bà Sáu",
+        "text": "Đứng lên ghế thì cái ghế phải ngã, phải không? Nhà tui chết ba người rồi, tui biết chớ."
+       },
+       {
+        "who": "Bà Sáu",
+        "text": "Cái ghế đó còn ngay ngắn hơn lúc con Linh đi học."
+       }
+      ]
+     },
+     {
+      "id": "may_gio",
+      "words": [
+       "mấy giờ",
+       "nửa đêm",
+       "lúc nào",
+       "giờ"
+      ],
+      "lines": [
+       {
+        "who": "Bà Sáu",
+        "text": "Đài hết cải lương lâu rồi. Tui dậy uống thuốc thì nghe cổng kêu."
+       },
+       {
+        "who": "Bà Sáu",
+        "text": "Cổng nhà tui kêu dữ lắm. Vậy mà cậu đó đóng, nó chỉ kêu có một tiếng nhỏ."
+       }
+      ]
+     },
+     {
+      "id": "vien_gach",
+      "words": [
+       "viên gạch",
+       "gạch",
+       "nền nhà"
+      ],
+      "lines": [
+       {
+        "who": "Bà Sáu",
+        "text": "Mẻ một góc, ngay chỗ quỳ xuống lượm đồ. Đâu có ai để ý, trừ người từng cấn đầu gối vô đó."
+       }
+      ]
+     },
+     {
+      "id": "linh",
+      "words": [
+       "linh",
+       "con nhỏ",
+       "ở trọ"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Bà Sáu",
+        "text": "Nó đóng tiền sớm. Nó xin tui thay ổ khoá ba lần."
+       },
+       {
+        "who": "Bà Sáu",
+        "text": "Lần thứ ba tui cằn nhằn. Giờ đêm nào tui cũng nghe tiếng mình cằn nhằn."
+       }
+      ]
+     }
+    ],
+    "gestures": [
+     {
+      "id": "quet",
+      "text": "Kéo ghế cho bà ngồi",
+      "mood": 1,
+      "lines": [
+       {
+        "who": "",
+        "text": "Khải kéo ghế ra. Bà ngồi xuống, rồi nhìn bốn cái chân ghế."
+       }
+      ]
+     },
+     {
+      "id": "im_lang",
+      "text": "Im lặng, đợi",
+      "lines": [
+       {
+        "who": "Bà Sáu",
+        "text": "Cậu im vậy làm tui nhớ cái tối đó. Im y vậy."
+       }
+      ]
+     }
+    ],
+    "vague": [
+     [
+      {
+       "who": "Bà Sáu",
+       "text": "Hả?"
+      }
+     ],
+     [
+      {
+       "who": "Bà Sáu",
+       "text": "Nói chậm thôi, tui già rồi."
+      }
+     ]
+    ],
+    "guard": [
+     {
+      "who": "Bà Sáu",
+      "text": "Cái đó tui không dám chắc."
+     }
+    ],
+    "again": [
+     {
+      "who": "Bà Sáu",
+      "text": "Tui nói rồi. Cậu cũng như mấy ông kia, không chép."
+     }
+    ],
+    "restless": [
+     {
+      "who": "",
+      "text": "Bà ngó ra cổng."
+     }
+    ],
+    "tired": [
+     {
+      "who": "Bà Sáu",
+      "text": "Thôi. Để tui lấy cái này cho coi."
+     }
+    ]
+   }
+  },
+  {
+   "who": "",
+   "text": "Bà mở hộp bánh, lấy ra một khúc dây dù xanh, thứ dây người ta cột thùng sách."
+  },
+  {
+   "who": "Bà Sáu",
+   "text": "Nút gì mà cả xóm này không ai gỡ ra. Tìm không thấy cái đầu dây nằm đâu. Phải cắt."
+  },
+  {
+   "choices": [
+    {
+     "text": "Cầm khúc dây lên",
+     "lines": [
+      {
+       "who": "",
+       "text": "Ngón tay cái của Khải tự lần tới một chỗ, đẩy nhẹ. Đầu dây ló ra."
+      },
+      {
+       "who": "",
+       "text": "Nó nhét trở vô trước khi ai kịp thấy."
+      }
+     ]
+    },
+    {
+     "text": "Không đụng vô",
+     "lines": [
+      {
+       "who": "",
+       "text": "Khải bỏ hai tay vô túi áo. Trong túi, ngón tay nó đang quấn ba vòng quanh không khí."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "Trên đường về, Khải ngửi thấy mùi sữa, mà quanh đó không ai bán gì có sữa."
+  }
+ ]
+}

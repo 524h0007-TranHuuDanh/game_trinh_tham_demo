@@ -1,0 +1,185 @@
+{
+ "levels": [
+  {
+   "level": 0,
+   "close": 0,
+   "relief": 1
+  },
+  {
+   "after": "nhau",
+   "level": 0.04,
+   "close": 0,
+   "relief": 1
+  },
+  {
+   "after": "anh_tho",
+   "level": 0.16,
+   "close": 0.1,
+   "relief": 1
+  },
+  {
+   "after": "dieu_tra",
+   "level": 0.1,
+   "close": 0.08,
+   "relief": 1
+  },
+  {
+   "after": "xong_vy",
+   "level": 0.18,
+   "close": 0.16,
+   "relief": 0.9
+  },
+  {
+   "after": "xong_loan",
+   "level": 0.26,
+   "close": 0.24,
+   "relief": 0.8
+  },
+  {
+   "after": "gap_hau",
+   "level": 0.33,
+   "close": 0.32,
+   "relief": 0.7
+  },
+  {
+   "after": "xong_thao",
+   "level": 0.42,
+   "close": 0.42,
+   "relief": 0.6
+  },
+  {
+   "after": "ran_3",
+   "level": 0.5,
+   "close": 0.5,
+   "relief": 0.5
+  },
+  {
+   "after": "xong_nga",
+   "level": 0.56,
+   "close": 0.56,
+   "relief": 0.45
+  },
+  {
+   "after": "xong_duc",
+   "level": 0.64,
+   "close": 0.66,
+   "relief": 0.35
+  },
+  {
+   "after": "gap_sau",
+   "level": 0.72,
+   "close": 0.76,
+   "relief": 0.3
+  },
+  {
+   "after": "ran_4",
+   "level": 0.8,
+   "close": 0.85,
+   "relief": 0.2
+  },
+  {
+   "after": "xong_me",
+   "level": 0.88,
+   "close": 0.94,
+   "relief": 0.1
+  },
+  {
+   "after": "xong_ngankeo",
+   "level": 1,
+   "close": 1,
+   "relief": 0
+  },
+  {
+   "after": "xong_dung",
+   "level": 0.45,
+   "close": 0.8,
+   "relief": 0.5
+  },
+  {
+   "after": "het",
+   "level": 0,
+   "close": 0,
+   "relief": 1
+  }
+ ],
+ "thoughts": [
+  {
+   "after": "dieu_tra",
+   "until": "gap_hau",
+   "lines": [
+    "Coi kỹ lại đi.",
+    "Mày giỏi mà.",
+    "Ai cũng giấu cái gì đó."
+   ]
+  },
+  {
+   "after": "xong_vy",
+   "until": "xong_duc",
+   "lines": [
+    "Hỏi tiếp đi.",
+    "Ai cũng có lỗi, trừ mình.",
+    "Bữa nay kẹt rồi."
+   ]
+  },
+  {
+   "after": "gap_hau",
+   "until": "xong_ngankeo",
+   "lines": [
+    "Gầy. Đội nón.",
+    "Sao mày biết chỗ đó?",
+    "Ngủ đi.",
+    "Đừng coi nữa."
+   ]
+  },
+  {
+   "after": "xong_thao",
+   "until": "xong_ngankeo",
+   "lines": [
+    "Chút nữa về.",
+    "Nó đâu có tự đi.",
+    "Ai đẩy cái ghế vô?",
+    "Đừng đọc lại."
+   ]
+  },
+  {
+   "after": "gap_sau",
+   "until": "xong_dung",
+   "lines": [
+    "Ba vòng. Giấu đầu vô trong.",
+    "Đẩy ghế vô cho ngay.",
+    "Tay mình làm gì vậy?"
+   ]
+  },
+  {
+   "after": "xong_duc",
+   "until": "xong_dung",
+   "lines": [
+    "Tới rồi.",
+    "Tới rồi ha.",
+    "Mấy giờ rồi?",
+    "Mày quên giỏi lắm.",
+    "Mười một giờ năm mươi."
+   ]
+  },
+  {
+   "after": "ran_4",
+   "until": "xong_dung",
+   "lines": [
+    "Tao ở nhà.",
+    "Tao ở nhà.",
+    "Tao ở nhà mà.",
+    "Tao có nhắn mà."
+   ]
+  },
+  {
+   "after": "xong_me",
+   "until": "xong_dung",
+   "lines": [
+    "23:47",
+    "23:47",
+    "Con biết rồi mà.",
+    "Đừng mở."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1390 @@
+{
+ "outfits": {
+  "detective": "detective_nha"
+ },
+ "camera": {
+  "yaw": 14,
+  "pitch": 22,
+  "fov": 26.45,
+  "distance": 8.4,
+  "target": [
+   1.3,
+   -0.35,
+   1.15
+  ],
+  "follow": 0.25,
+  "sway": 2
+ },
+ "lights": [
+  {
+   "at": [
+    2.5,
+    -2.05,
+    1.5
+   ],
+   "color": "#ffcf96",
+   "radius": 3.4,
+   "power": 1.05,
+   "halo": 0
+  },
+  {
+   "at": [
+    0.4,
+    -1.5,
+    2.4
+   ],
+   "color": "#e8c69a",
+   "radius": 4,
+   "power": 0.5,
+   "halo": 0
+  },
+  {
+   "at": [
+    2.4,
+    -0.3,
+    2.4
+   ],
+   "color": "#dfe4cf",
+   "radius": 3.6,
+   "power": 0.6,
+   "halo": 0
+  },
+  {
+   "at": [
+    0.6,
+    1.99,
+    1.33
+   ],
+   "color": "#ff6a42",
+   "radius": 0.95,
+   "power": 0.75,
+   "flicker": 0.12,
+   "halo": 0.5
+  },
+  {
+   "at": [
+    1.8,
+    1.99,
+    1.33
+   ],
+   "color": "#ff6a42",
+   "radius": 0.95,
+   "power": 0.75,
+   "flicker": 0.12,
+   "halo": 0.5
+  },
+  {
+   "at": [
+    1.2,
+    1.55,
+    1.9
+   ],
+   "color": "#ffb27a",
+   "radius": 1.7,
+   "power": 0.6,
+   "halo": 0
+  },
+  {
+   "at": [
+    1.4,
+    -10.8,
+    1.7
+   ],
+   "color": "#ffcf96",
+   "radius": 3.2,
+   "power": 0.95,
+   "halo": 0
+  },
+  {
+   "at": [
+    1.4,
+    -12.6,
+    2.3
+   ],
+   "color": "#d9b48a",
+   "radius": 2.6,
+   "power": 0.22,
+   "halo": 0
+  },
+  {
+   "at": [
+    0.7,
+    -16.9,
+    1.8
+   ],
+   "color": "#c9a58a",
+   "radius": 1.9,
+   "power": 0.3,
+   "halo": 0
+  },
+  {
+   "at": [
+    2.45,
+    -27.45,
+    1.5
+   ],
+   "color": "#ffd49a",
+   "radius": 3.4,
+   "power": 1.15,
+   "halo": 0
+  },
+  {
+   "at": [
+    0.6,
+    -28.4,
+    2.5
+   ],
+   "color": "#d9bfae",
+   "radius": 4.2,
+   "power": 0.5,
+   "halo": 0
+  },
+  {
+   "at": [
+    1.6,
+    -26.4,
+    1.5
+   ],
+   "color": "#ffcfa0",
+   "radius": 1.8,
+   "power": 0.45,
+   "halo": 0
+  }
+ ],
+ "mood": {
+  "stand": "PHONG_DUNG",
+  "sit": "PHONG_NGOI",
+  "lie": "PHONG_NAM",
+  "smoke": "PHONG_HUT_THUOC",
+  "gaze": "PHONG_NGAM"
+ },
+ "idle": {
+  "stand": [
+   {
+    "pose": "Thở dài",
+    "weight": 2,
+    "seconds": 2.8,
+    "mood": "BUON"
+   },
+   {
+    "pose": "Suy nghĩ",
+    "weight": 2,
+    "seconds": 6,
+    "mood": "SUY_TU"
+   },
+   {
+    "pose": "Gãi sau đầu",
+    "weight": 1,
+    "seconds": 2.6
+   },
+   {
+    "pose": "Nhìn tay",
+    "weight": 1,
+    "seconds": 4,
+    "mood": "SUY_TU"
+   },
+   {
+    "pose": "Chắp tay trước",
+    "weight": 2,
+    "seconds": 8
+   }
+  ],
+  "sit": [],
+  "lie": []
+ },
+ "items": {
+  "dien_thoai": {
+   "name": "Điện thoại",
+   "icon": "phone",
+   "kind": "phone",
+   "panel": "phone",
+   "thing": "dien_thoai"
+  }
+ },
+ "look": {
+  "skyTop": "#050506",
+  "skyBottom": "#0a090b",
+  "ambient": "#a597a8",
+  "key": "#ffe6c4",
+  "power": 2,
+  "fill": 0.04,
+  "light": [
+   -0.55,
+   -0.45,
+   -0.7
+  ],
+  "reach": 4,
+  "ground": "#121114",
+  "ink": {
+   "color": "#2a2140",
+   "strength": 0.4,
+   "width": 0.8
+  },
+  "person": 0.6,
+  "form": 0,
+  "cel": 5,
+  "paint": 4,
+  "vignette": 0.35,
+  "tint": "#e6d9d0",
+  "detail": 1.3
+ },
+ "things": {
+  "dien_thoai": {
+   "name": "Điện thoại",
+   "shape": "card",
+   "size": [
+    7,
+    14.5,
+    0.9
+   ],
+   "color": "#23232b",
+   "glow": "#7f8fc8",
+   "at": [
+    8.6,
+    2.1,
+    0.8
+   ],
+   "turn": [
+    0,
+    0,
+    -70
+   ],
+   "carry": "Cầm một tay xem",
+   "take": "moc_tui",
+   "put": "cat_tui",
+   "watch": 1,
+   "touch": {
+    "item": "dien_thoai"
+   }
+  },
+  "nhang": {
+   "name": "Ba cây nhang",
+   "shape": "stick",
+   "size": [
+    0.9,
+    26,
+    0.9
+   ],
+   "color": "#a8583f",
+   "ember": "#ff8a3c",
+   "at": [
+    9,
+    6,
+    3
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "tip": [
+    9,
+    19,
+    3
+   ],
+   "watch": 0.4
+  },
+  "so_linh": {
+   "name": "Cuốn sổ",
+   "moves": [
+    "linh_so"
+   ],
+   "shape": "card",
+   "size": [
+    15,
+    21,
+    2.2
+   ],
+   "color": "#8a5f78",
+   "at": [
+    12.8,
+    3.4,
+    0.6
+   ],
+   "turn": [
+    0,
+    20,
+    0
+   ],
+   "carry": "Cầm một tay xem",
+   "take": "cam_len",
+   "put": "dat_xuong",
+   "pocket": "dat_xuong",
+   "grips": {
+    "vat": {
+     "at": [
+      1.22,
+      -26.06,
+      0.77
+     ],
+     "into": [
+      0,
+      0,
+      -1
+     ]
+    }
+   },
+   "watch": 1,
+   "touch": {
+    "use": "so_linh"
+   }
+  },
+  "nua_anh": {
+   "name": "Nửa tấm ảnh",
+   "moves": [
+    "linh_nua_anh"
+   ],
+   "shape": "card",
+   "size": [
+    8.5,
+    13.2,
+    0.2
+   ],
+   "color": "#e7e3e0",
+   "image": "nha_linh/nua_anh.png",
+   "at": [
+    10.6,
+    4.6,
+    0.4
+   ],
+   "turn": [
+    0,
+    35,
+    0
+   ],
+   "carry": "Cầm một tay xem",
+   "take": "cam_len",
+   "put": "dat_xuong",
+   "pocket": "dat_xuong",
+   "grips": {
+    "vat": {
+     "at": [
+      1.03,
+      -26.14,
+      0.76
+     ],
+     "into": [
+      0,
+      0,
+      -1
+     ]
+    }
+   },
+   "watch": 1,
+   "touch": {
+    "use": "nua_anh"
+   }
+  }
+ },
+ "panels": {
+  "phone": {
+   "contacts": [
+    {
+     "name": "Linh"
+    },
+    {
+     "name": "Đức"
+    },
+    {
+     "name": "An"
+    },
+    {
+     "name": "Mẹ"
+    }
+   ]
+  },
+  "photo": {
+   "name": "Nửa tấm ảnh",
+   "front": "nha_linh/nua_anh.png",
+   "back": "ô xã"
+  },
+  "books": {
+   "title": "Sổ của Linh",
+   "books": [
+    {
+     "title": "Tháng Chín",
+     "text": "Tiệm vá xe đầu cổng trường. Ổng giả giọng con gái chọc mình: “Anh ơi vá được tim không, tim em xì hơi rồi.” Quê muốn độn thổ. Mà mình cười."
+    },
+    {
+     "title": "Tháng Mười",
+     "text": "Ổng hứa đi học thêm chung. Ổng ngủ quên. Mà ổng mua chè đậu đen đền, đá tan hết trơn, đứng ngoài cửa cười như thằng ngố. Ghét."
+    },
+    {
+     "title": "Tháng Ba",
+     "text": "Ổng nói sợ nhất là về nhà mà không có ai. Ổng nói giỡn giỡn vậy đó, rồi nói lảng qua chuyện khác liền. Mình không được quên câu này."
+    },
+    {
+     "title": "Tháng Tư",
+     "text": "Minh cho mượn cái áo mưa. Mình không dám trả ở cổng trường.\n\nNó biết bữa nay mình về trễ.\n\nMình chưa nói với ai là mình về trễ."
+    }
+   ]
+  },
+  "goc_hoc": {
+   "title": "Góc học của Linh",
+   "w": 220,
+   "h": 130,
+   "mark": "dung_lai",
+   "ask": "Cô Hạnh: “Đồ hồi nó ở trọ cô đem về mà không biết bày sao. Con đoán thử coi.”",
+   "done": "Cô Hạnh đứng nhìn hồi lâu. “…Y chang tấm hình nó gửi cô. Sao con hay vậy?”",
+   "after": "Góc bàn y như trong tấm hình Linh gửi mẹ.",
+   "items": [
+    {
+     "name": "Đèn bàn",
+     "color": "#5d7f74",
+     "at": [
+      34,
+      32
+     ],
+     "draw": "M-13 0a13 13 0 1 0 26 0a13 13 0 1 0 -26 0zM8 8l16 14-4 4-15-15z"
+    },
+    {
+     "name": "Hộp bút",
+     "color": "#c9a24e",
+     "at": [
+      182,
+      30
+     ],
+     "draw": "M-10 0a10 10 0 1 0 20 0a10 10 0 1 0 -20 0zM-2 -20h4v12h-4zM3 -18h3v10h-3z"
+    },
+    {
+     "name": "Cuốn sổ",
+     "color": "#8a4a52",
+     "at": [
+      92,
+      66
+     ],
+     "draw": "M-22 -28h44v56h-44zM-17 -28h3v56h-3z"
+    },
+    {
+     "name": "Ly nước",
+     "color": "#b9d0d6",
+     "at": [
+      150,
+      52
+     ],
+     "draw": "M-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0zM-5 0a5 5 0 1 0 10 0a5 5 0 1 0 -10 0z"
+    },
+    {
+     "name": "Khung hình",
+     "color": "#d9cfae",
+     "at": [
+      110,
+      22
+     ],
+     "draw": "M-18 -13h36v26h-36zM-13 -8h26v16h-26z"
+    },
+    {
+     "name": "Kẹp tóc",
+     "color": "#2f3a5c",
+     "at": [
+      160,
+      92
+     ],
+     "draw": "M-16 0q16-9 32 0q-16 5-32 0z"
+    },
+    {
+     "name": "Cây bút máy",
+     "color": "#24202a",
+     "at": [
+      128,
+      70
+     ],
+     "draw": "M-2-24h4v40l-2 8-2-8z"
+    }
+   ]
+  }
+ },
+ "house": "nha_linh",
+ "signals": {
+  "ghe_ngay": {}
+ },
+ "objects": {
+  "ban_tho": {
+   "name": "Bàn thờ",
+   "verb": "Thắp nhang",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "Tui tới rồi nè.",
+    "…"
+   ],
+   "at": [
+    1.2,
+    2.3,
+    1
+   ],
+   "size": [
+    1.4,
+    0.5,
+    0.7
+   ],
+   "stand": [
+    1.2,
+    1.6
+   ],
+   "act": "thap_nhang",
+   "aim": "hinh",
+   "grips": {
+    "hinh": {
+     "at": [
+      1.2,
+      2.44,
+      1.45
+     ]
+    },
+    "tay": {
+     "at": [
+      1.51,
+      2.12,
+      1.2
+     ],
+     "into": [
+      0.2,
+      1,
+      0
+     ]
+    },
+    "lua": {
+     "at": [
+      1.7,
+      2.08,
+      1.32
+     ]
+    },
+    "lu": {
+     "at": [
+      1.2,
+      2.12,
+      1.27
+     ],
+     "into": [
+      0,
+      1,
+      -0.3
+     ]
+    }
+   },
+   "thing": "nhang"
+  },
+  "hinh_ba": {
+   "name": "Tấm hình cũ",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "Chú vẫn đứng chỗ cũ ha.",
+    "Cái đồng hồ kế bên đứng kim từ hồi nào tới giờ."
+   ],
+   "at": [
+    0.8,
+    2.45,
+    1.2
+   ],
+   "size": [
+    0.26,
+    0.1,
+    0.34
+   ],
+   "stand": [
+    0.72,
+    1.62
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      0.8,
+      2.45,
+      1.3699999999999999
+     ]
+    }
+   }
+  },
+  "giay_khen": {
+   "name": "Giấy khen",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "Năm nào cũng có một tấm. Ba thằng tui cộng lại không bằng một mình nó.",
+    "Tấm giữa treo lệch. Bác Hạnh hổng thấy hay sao ta."
+   ],
+   "at": [
+    2.86,
+    -0.2,
+    1.55
+   ],
+   "size": [
+    0.08,
+    1.6,
+    0.5
+   ],
+   "stand": [
+    1.92,
+    -0.3
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      2.86,
+      -0.2,
+      1.8
+     ]
+    }
+   }
+  },
+  "ganh_che": {
+   "name": "Gánh chè",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "Bác nghỉ bán thiệt rồi.",
+    "Hồi đó mưa cỡ nào cái nồi này cũng còn nóng."
+   ],
+   "at": [
+    1.2,
+    -2.98,
+    0
+   ],
+   "size": [
+    0.45,
+    0.45,
+    0.6
+   ],
+   "stand": [
+    0.62,
+    -2.55
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      1.2,
+      -2.98,
+      0.3
+     ]
+    }
+   }
+  },
+  "am_tra": {
+   "name": "Bàn trà",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "Ba cái ly. Bác rót sẵn hết rồi."
+   ],
+   "at": [
+    1.46,
+    -0.2,
+    0.42
+   ],
+   "size": [
+    0.4,
+    0.5,
+    0.2
+   ],
+   "stand": [
+    0.86,
+    -0.3
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      1.46,
+      -0.35,
+      0.52
+     ]
+    }
+   }
+  },
+  "cua_ve": {
+   "name": "Cổng xanh",
+   "verb": "Ra phố",
+   "action": "travel",
+   "map": "pho",
+   "at": [
+    2.9,
+    -2.08,
+    0.8
+   ],
+   "size": [
+    0.2,
+    1,
+    2
+   ],
+   "stand": [
+    2.3,
+    -2.08
+   ],
+   "act": "nhin_loi",
+   "grips": {
+    "tay": {
+     "at": [
+      3.6,
+      -2.08,
+      1.3
+     ]
+    }
+   },
+   "arrive": [
+    2.6,
+    61.199999999999996
+   ]
+  },
+  "loi_vao": {
+   "name": "Lối vào trong",
+   "verb": "Đi vào",
+   "action": "door",
+   "at": [
+    2.9,
+    1.4,
+    1
+   ],
+   "size": [
+    0.1,
+    0.8,
+    2
+   ],
+   "stand": [
+    2.3,
+    1.38
+   ],
+   "to": {
+    "zone": "hanh_lang",
+    "at": [
+     1.15,
+     -16.95,
+     0
+    ],
+    "face": 90,
+    "step": [
+     1.15,
+     -16.35
+    ]
+   },
+   "act": "nhin_loi"
+  },
+  "loi_ra": {
+   "name": "Ra phòng khách",
+   "verb": "Ra",
+   "action": "door",
+   "zone": "hanh_lang",
+   "at": [
+    1,
+    -17.15,
+    1
+   ],
+   "size": [
+    1,
+    0.1,
+    2
+   ],
+   "stand": [
+    1.15,
+    -16.8
+   ],
+   "to": {
+    "zone": "phong_khach",
+    "at": [
+     2.6,
+     1.4,
+     0
+    ],
+    "face": 0,
+    "step": [
+     2,
+     1.3
+    ]
+   },
+   "act": "nhin_loi"
+  },
+  "hinh_nha": {
+   "name": "Hình hai mẹ con",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "Hình này chụp trước cổng trường. Người chụp run tay quá."
+   ],
+   "at": [
+    2.57,
+    -14.1,
+    1.45
+   ],
+   "size": [
+    0.05,
+    0.3,
+    0.24
+   ],
+   "stand": [
+    2.02,
+    -14.1
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      2.57,
+      -14.1,
+      1.5699999999999998
+     ]
+    }
+   },
+   "zone": "hanh_lang"
+  },
+  "thung_do": {
+   "name": "Thùng giấy",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "Dọn về bao lâu rồi mà còn chưa mở ra."
+   ],
+   "at": [
+    2.38,
+    -13.1,
+    0
+   ],
+   "size": [
+    0.4,
+    0.46,
+    0.65
+   ],
+   "stand": [
+    1.85,
+    -13.05
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      2.38,
+      -13.1,
+      0.325
+     ]
+    }
+   },
+   "zone": "hanh_lang"
+  },
+  "cua_linh": {
+   "name": "Cửa phòng",
+   "verb": "Mở cửa",
+   "action": "door",
+   "zone": "hanh_lang",
+   "at": [
+    2.56,
+    -11.65,
+    1
+   ],
+   "size": [
+    0.1,
+    0.8,
+    2
+   ],
+   "stand": [
+    2,
+    -11.6
+   ],
+   "to": {
+    "zone": "phong_linh",
+    "at": [
+     0.15,
+     -25.75,
+     0
+    ],
+    "face": -90,
+    "door": "cua_ra",
+    "step": [
+     0.25,
+     -26.35
+    ]
+   },
+   "leaf": {
+    "model": "canh_linh",
+    "hinge": [
+     2.585,
+     -12.05
+    ],
+    "open": -68
+   },
+   "act": "mo_cua",
+   "grips": {
+    "tay": {
+     "at": [
+      2.53,
+      -11.32,
+      0.94
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ]
+    },
+    "tay_2": {
+     "at": [
+      2.83,
+      -11.4,
+      0.94
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "cua_ra": {
+   "name": "Ra hành lang",
+   "verb": "Ra",
+   "action": "door",
+   "zone": "phong_linh",
+   "at": [
+    0.15,
+    -25.63,
+    1
+   ],
+   "size": [
+    0.8,
+    0.1,
+    2
+   ],
+   "stand": [
+    0.25,
+    -26.1
+   ],
+   "to": {
+    "zone": "hanh_lang",
+    "at": [
+     2.25,
+     -11.65,
+     0
+    ],
+    "face": 0,
+    "door": "cua_linh",
+    "step": [
+     1.6,
+     -11.8
+    ]
+   },
+   "leaf": {
+    "model": "canh_phong_linh",
+    "hinge": [
+     -0.24,
+     -25.612
+    ],
+    "open": 68
+   },
+   "act": "mo_cua",
+   "grips": {
+    "tay": {
+     "at": [
+      0.47,
+      -25.66,
+      0.94
+     ],
+     "into": [
+      0,
+      1,
+      0
+     ]
+    },
+    "tay_2": {
+     "at": [
+      0.43,
+      -25.35,
+      0.94
+     ],
+     "into": [
+      0,
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "ghe_linh": {
+   "name": "Cái ghế",
+   "verb": "Xoay lại",
+   "action": "toggle",
+   "start": true,
+   "tells": "ghe_ngay",
+   "unless": "ghe_ngay",
+   "zone": "phong_linh",
+   "at": [
+    1.3,
+    -26.95,
+    0
+   ],
+   "size": [
+    0.5,
+    0.55,
+    0.95
+   ],
+   "stand": [
+    1.28,
+    -27.52
+   ],
+   "leaf": {
+    "model": "ghe_linh",
+    "hinge": [
+     1.12,
+     -27.1
+    ],
+    "open": 50,
+    "seconds": 1.15
+   },
+   "act": "xoay_ghe",
+   "aim": "tam",
+   "grips": {
+    "tam": {
+     "at": [
+      1.45,
+      -26.8,
+      0.9
+     ]
+    },
+    "phai": {
+     "at": [
+      1.159,
+      -26.898,
+      0.905
+     ],
+     "into": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "trai": {
+     "at": [
+      1.352,
+      -26.668,
+      0.905
+     ],
+     "into": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "phai_2": {
+     "at": [
+      1.3,
+      -27,
+      0.905
+     ],
+     "into": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "trai_2": {
+     "at": [
+      1.6,
+      -27,
+      0.905
+     ],
+     "into": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "chan": {
+     "at": [
+      1.45,
+      -26.75,
+      0.02
+     ]
+    }
+   }
+  },
+  "so_linh": {
+   "name": "Cuốn sổ",
+   "verb": "Đọc",
+   "action": "panel",
+   "panel": "books",
+   "zone": "phong_linh",
+   "needs": "so_linh",
+   "view": "ngam_anh",
+   "at": [
+    1.25,
+    -26.07,
+    0.74
+   ],
+   "size": [
+    0.17,
+    0.23,
+    0.05
+   ],
+   "stand": [
+    0.98,
+    -26.56
+   ]
+  },
+  "nua_anh": {
+   "name": "Nửa tấm ảnh",
+   "verb": "Xem",
+   "action": "panel",
+   "panel": "photo",
+   "zone": "phong_linh",
+   "needs": "nua_anh",
+   "view": "ngam_anh",
+   "at": [
+    1.04,
+    -26.12,
+    0.74
+   ],
+   "size": [
+    0.12,
+    0.12,
+    0.03
+   ],
+   "stand": [
+    0.9,
+    -26.56
+   ]
+  },
+  "no_trang": {
+   "name": "Cái nơ trắng",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "Bữa nào cũng cột cái này. Tháo ra là tóc xù một cục."
+   ],
+   "at": [
+    1.68,
+    -26.1,
+    0.74
+   ],
+   "size": [
+    0.18,
+    0.2,
+    0.05
+   ],
+   "stand": [
+    1.95,
+    -26.62
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      1.68,
+      -26.1,
+      0.765
+     ]
+    }
+   },
+   "zone": "phong_linh"
+  },
+  "to_lich": {
+   "name": "Tờ lịch",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "Khoanh ngày mà không ghi gì hết."
+   ],
+   "at": [
+    1.52,
+    -25.740000000000002,
+    0.74
+   ],
+   "size": [
+    0.2,
+    0.1,
+    0.16
+   ],
+   "stand": [
+    1.98,
+    -26.6
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      1.52,
+      -25.740000000000002,
+      0.82
+     ]
+    }
+   },
+   "zone": "phong_linh"
+  },
+  "giuong_linh": {
+   "name": "Giường",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "Mền gấp phẳng thiệt phẳng. Bác Hạnh gấp đó. Nó đâu có gấp vậy."
+   ],
+   "at": [
+    1.9,
+    -29.65,
+    0.1
+   ],
+   "size": [
+    1.7,
+    0.9,
+    0.5
+   ],
+   "stand": [
+    1.5,
+    -28.85
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      1.9,
+      -29.65,
+      0.35
+     ]
+    }
+   },
+   "zone": "phong_linh"
+  },
+  "ao_dai": {
+   "name": "Áo dài trắng",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "…"
+   ],
+   "at": [
+    2.8,
+    -28.62,
+    0.7
+   ],
+   "size": [
+    0.08,
+    0.6,
+    1.1
+   ],
+   "stand": [
+    2.2,
+    -28.4
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      2.8,
+      -28.62,
+      1.25
+     ]
+    }
+   },
+   "zone": "phong_linh"
+  },
+  "cua_so_linh": {
+   "name": "Cửa sổ",
+   "verb": "Nhìn ra",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "Chậu sen đá còn ướt. Bữa nào bác cũng vô đây."
+   ],
+   "at": [
+    2.85,
+    -27.45,
+    0.95
+   ],
+   "size": [
+    0.1,
+    1,
+    1.2
+   ],
+   "stand": [
+    2.32,
+    -27.5
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      2.85,
+      -27.45,
+      1.5499999999999998
+     ]
+    }
+   },
+   "zone": "phong_linh"
+  },
+  "gio_trai_cay": {
+   "name": "Giỏ trái cây",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "Cam bị dập hai trái. Thằng An lựa kỹ lắm mà."
+   ],
+   "at": [
+    1.36,
+    -0.64,
+    0.44
+   ],
+   "size": [
+    0.32,
+    0.32,
+    0.22
+   ],
+   "stand": [
+    0.86,
+    -0.75
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      1.36,
+      -0.64,
+      0.5
+     ]
+    }
+   }
+  },
+  "goc_hoc": {
+   "name": "Đồ đem từ nhà trọ về",
+   "verb": "Bày lại giùm cô",
+   "action": "panel",
+   "panel": "rebuild",
+   "zone": "phong_linh",
+   "at": [
+    2.3,
+    -27.55,
+    0
+   ],
+   "size": [
+    0.38,
+    0.42,
+    0.5
+   ],
+   "stand": [
+    1.8,
+    -27.55
+   ],
+   "act": "nhin",
+   "grips": {
+    "tay": {
+     "at": [
+      2.3,
+      -27.55,
+      0.45
+     ]
+    }
+   }
+  }
+ }
+}

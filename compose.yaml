@@ -1,0 +1,14 @@
+# docker compose up  →  mở http://localhost:8090
+services:
+  game:
+    build: .
+    image: paperstage
+    # Luôn dựng lại theo mã nguồn mới nhất; không đổi gì thì dùng bộ nhớ đệm, rất nhanh.
+    pull_policy: build
+    ports:
+      # Chỉ máy này vào được. Engine cũng từ chối tên miền khác localhost.
+      - "127.0.0.1:8090:8090"
+    volumes:
+      # Bấm Lưu trong game là ghi thẳng vào thư mục data trên máy bạn.
+      - ./data:/app/data
+    restart: unless-stopped

@@ -1,0 +1,41 @@
+{
+ "mark": "",
+ "lines": [
+  {
+   "who": "",
+   "text": "Cái khung nặng hơn một tấm hình. Nẹp sau lỏng, có vết móng tay cạy."
+  },
+  {
+   "choices": [
+    {
+     "text": "Tháo nẹp",
+     "lines": [
+      {
+       "who": "",
+       "text": "Kẹp phía sau có tấm thứ hai. Cũng mâm giỗ, cũng tờ lịch đó, trời tối.",
+       "mark": "lat_khung"
+      },
+      {
+       "who": "",
+       "text": "Đồng hồ chỉ mười một giờ năm. Minh còn đứng bên bàn thờ, mắt díp lại.",
+       "mark": "thay_2305"
+      },
+      {
+       "who": "",
+       "text": "Khải lắp lại, treo đúng chỗ cũ, lệch một chút rồi chỉnh cho thẳng."
+      }
+     ]
+    },
+    {
+     "text": "Treo lại",
+     "lines": [
+      {
+       "who": "",
+       "text": "Khải treo lại. Tay còn nhớ sức nặng của nó."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

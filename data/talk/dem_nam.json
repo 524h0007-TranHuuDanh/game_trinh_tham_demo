@@ -1,0 +1,145 @@
+{
+ "mark": "dem_nam",
+ "lines": [
+  {
+   "who": "",
+   "text": "Phòng thuê, hai giờ sáng. An ngáy, một tay vắt ngang trán. Ngoài ban công, điếu thuốc của Đức đỏ lên tắt xuống. Cái ví của An rớt cạnh gối."
+  },
+  {
+   "choices": [
+    {
+     "text": "Ra ban công với Đức",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Chưa ngủ hả."
+      },
+      {
+       "who": "Đức",
+       "text": "Tao coi mày hát. Bảy năm rồi mới thấy mày hát."
+      },
+      {
+       "who": "Đức",
+       "text": "Vậy là được rồi Khải. Đừng đào nữa. Mai tao xin sếp thêm ba ngày, mình đi biển."
+      },
+      {
+       "choices": [
+        {
+         "text": "“Đi biển đi. Xong vụ rồi đi.”",
+         "lines": [
+          {
+           "who": "Đức",
+           "text": "Xong vụ."
+          },
+          {
+           "who": "",
+           "text": "Nó nhắc lại, như nếm."
+          },
+          {
+           "who": "Đức",
+           "text": "Ừ."
+          }
+         ]
+        },
+        {
+         "text": "“Mày sợ cái gì?”",
+         "lines": [
+          {
+           "who": "",
+           "text": "Đức gạt tàn vô chậu cây."
+          },
+          {
+           "who": "Đức",
+           "text": "Sợ mày ốm thêm."
+          }
+         ]
+        },
+        {
+         "text": "Ngồi xuống cạnh nó, không nói",
+         "lines": [
+          {
+           "who": "",
+           "text": "Lát sau Đức nghiêng vai dựa qua."
+          },
+          {
+           "who": "Đức",
+           "text": "Hồi đó mày đứng dậy năm lần. Tao đếm đủ. Cái gì tao cũng đếm.",
+           "mark": "quy_duc"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Nhặt cái ví lên",
+     "lines": [
+      {
+       "who": "",
+       "text": "Bằng lái, tờ hai chục cũ, và một tấm hình nhỏ cắt từ ảnh chụp lớp. Linh, cột nơ trắng.",
+       "mark": "coi_vi"
+      },
+      {
+       "who": "",
+       "text": "Lật lại, chữ An, nguệch ngoạc: “Không đưa. Nó thích thằng Khải.”"
+      },
+      {
+       "choices": [
+        {
+         "text": "Cất lại y chỗ cũ",
+         "lines": [
+          {
+           "who": "",
+           "text": "Khải nhét ví về đúng chỗ, khóa kéo quay đúng phía."
+          }
+         ]
+        },
+        {
+         "text": "Cầm luôn tấm hình",
+         "lines": [
+          {
+           "who": "",
+           "text": "Sáng ra An lục tung cả phòng, cáu vô cớ, không nói mình kiếm cái gì.",
+           "mark": "lay_hinh"
+          }
+         ]
+        },
+        {
+         "text": "Lay An dậy hỏi",
+         "lines": [
+          {
+           "who": "",
+           "text": "An giật mình, thấy tấm hình, ngồi thinh rất lâu."
+          },
+          {
+           "who": "An",
+           "text": "Ngủ đi."
+          },
+          {
+           "who": "An",
+           "text": "…Tao nói ngủ đi."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Nằm yên coi trần nhà",
+     "lines": [
+      {
+       "who": "Khải lẩm bẩm",
+       "text": "“Tới rồi.”"
+      },
+      {
+       "who": "",
+       "text": "Ở ban công, Đức quay phắt lại."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "mark": "pha_an",
+ "lines": [
+  {
+   "not": "lat_khung",
+   "who": "",
+   "text": "An đã ngồi sẵn dưới sàn, mấy tờ giấy bày thành hàng. Đức đứng dựa cửa."
+  },
+  {
+   "not": "lat_khung",
+   "who": "An",
+   "text": "Khớp hết rồi. Ổng nói ổng đi giỗ, mà hình chụp mười giờ mấy sáng. Xe hai tiếng là về tới."
+  },
+  {
+   "not": "lat_khung",
+   "who": "Đức",
+   "text": "Đúng. Tao cũng nghĩ là nó. Đem lên phường đi."
+  },
+  {
+   "choices": [
+    {
+     "text": "Công bố trên kênh",
+     "not": "lat_khung",
+     "lines": [
+      {
+       "who": "",
+       "text": "Ba ngàn người coi trong một tiếng. Tiền vô nhiều hơn cả tháng.",
+       "mark": "buoc_minh"
+      },
+      {
+       "who": "",
+       "text": "Gần nửa đêm, người ta gửi hình cửa tiệm Minh bị ném đá.",
+       "mark": "dang_minh"
+      }
+     ]
+    },
+    {
+     "text": "Đem lên phường",
+     "not": "lat_khung",
+     "lines": [
+      {
+       "who": "",
+       "text": "Cán bộ nhận tập giấy, đóng dấu đến, hẹn một tuần.",
+       "mark": "buoc_minh"
+      }
+     ]
+    },
+    {
+     "text": "“Để tao coi lại một đêm.”",
+     "not": "lat_khung",
+     "lines": [
+      {
+       "who": "",
+       "text": "Đức đang cười thì khựng lại."
+      },
+      {
+       "who": "Đức",
+       "text": "Coi gì nữa?"
+      },
+      {
+       "who": "An",
+       "text": "Nó nói coi lại thì để nó coi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "not": "lat_khung",
+   "who": "",
+   "text": "Tối đó ba đứa ngồi trước tiệm An. Ốc, bia, cái loa rè mở lại bài hát bữa trước."
+  },
+  {
+   "not": "lat_khung",
+   "who": "",
+   "text": "Đức hát. Lâu lắm rồi mới nghe nó hát, sai nhịp mà không chịu ngừng."
+  },
+  {
+   "not": "lat_khung",
+   "who": "An",
+   "text": "Xong rồi đó mày. Từ mai ngủ đi."
+  },
+  {
+   "not": "lat_khung",
+   "who": "",
+   "text": "Ba giờ sáng, điện thoại rung. Minh gửi một tấm hình, không chữ."
+  },
+  {
+   "not": "lat_khung",
+   "who": "",
+   "text": "Cũng mâm giỗ đó, trời tối. Đồng hồ mười một giờ năm. Minh còn đứng bên bàn thờ, mắt díp lại.",
+   "mark": "thay_2305"
+  },
+  {
+   "not": "lat_khung",
+   "who": "Minh",
+   "text": "Tao không định đưa. Đưa thì tụi bây biết tối đó tao ở tuốt dưới quê, bỏ cổ một mình."
+  },
+  {
+   "not": "lat_khung",
+   "who": "",
+   "text": "Sợi chỉ còn thừa trong tay. Phải làm gì với cái tên vừa nói ra?"
+  },
+  {
+   "choices": [
+    {
+     "text": "Nhắn xin lỗi Minh",
+     "not": "lat_khung",
+     "lines": [
+      {
+       "who": "Minh",
+       "text": "Xin lỗi xong thì kiếm cho ra.",
+       "mark": "xin_loi_minh"
+      }
+     ]
+    },
+    {
+     "text": "Gỡ bài trên kênh",
+     "need": "dang_minh",
+     "lines": [
+      {
+       "who": "",
+       "text": "Bài xuống. Một nửa người theo dõi đi theo nó. Tiền phòng tháng này thành chuyện thật.",
+       "mark": "go_bai"
+      }
+     ]
+    },
+    {
+     "text": "Để nguyên",
+     "not": "lat_khung",
+     "lines": [
+      {
+       "who": "",
+       "text": "Khải tắt màn hình. Sáng ra, tiệm Minh dán giấy sang mặt bằng.",
+       "mark": "minh_dep"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "need": "lat_khung",
+   "who": "",
+   "text": "An đã ngồi sẵn dưới sàn, mấy tờ giấy bày thành hàng."
+  },
+  {
+   "need": "lat_khung",
+   "who": "An",
+   "text": "Khớp hết rồi, là thằng Minh. Hình chụp buổi sáng, chiều nó thừa sức về."
+  },
+  {
+   "need": "lat_khung",
+   "who": "",
+   "text": "Khải rút trong hồ sơ ra tấm thứ hai, đặt đè lên tấm thứ nhất. Mười một giờ năm."
+  },
+  {
+   "need": "lat_khung",
+   "who": "An",
+   "text": "Mày có cái này hồi nào?"
+  },
+  {
+   "need": "lat_khung",
+   "who": "Khải",
+   "text": "Từ bữa ở tiệm nó."
+  },
+  {
+   "need": "lat_khung",
+   "who": "",
+   "text": "Đức nhìn Khải rất lâu."
+  },
+  {
+   "need": "lat_khung",
+   "who": "An",
+   "text": "Được. Mày nhìn kỹ hơn tao. Vậy ai nhắn tin dọa nó?"
+  }
+ ]
+}

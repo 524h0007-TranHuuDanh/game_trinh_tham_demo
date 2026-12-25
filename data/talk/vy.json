@@ -1,0 +1,740 @@
+{
+ "mark": "gap_vy",
+ "doubts": [
+  {
+   "who": "Vy",
+   "text": "Khoan gì? Tui nói thiệt mà."
+  },
+  {
+   "who": "Vy",
+   "text": "Ông làm như công an."
+  },
+  {
+   "who": "Vy",
+   "text": "Để tui nói hết đã."
+  }
+ ],
+ "lines": [
+  {
+   "need": "lo_som",
+   "who": "Vy",
+   "text": "Mới ra khỏi chỗ làm có chút xíu. Theo dõi gì mà dở ẹc.",
+   "feel": "KHINH_BI",
+   "crew": {
+    "An": {
+     "act": "GIO_HAI_TAY",
+     "feel": "CUOI_GUONG"
+    },
+    "Đức": {
+     "act": "GIO_HAI_TAY",
+     "feel": "SO_HAI"
+    }
+   }
+  },
+  {
+   "not": "lo_som",
+   "who": "Vy",
+   "text": "Từ phòng giao dịch tới giờ. Ba cái đầu, một tấm bảng.",
+   "feel": "KHINH_BI",
+   "crew": {
+    "An": {
+     "act": "GIO_HAI_TAY",
+     "feel": "CUOI_GUONG"
+    },
+    "Đức": {
+     "act": "GIO_HAI_TAY",
+     "feel": "SO_HAI"
+    }
+   }
+  },
+  {
+   "who": "Vy",
+   "text": "Tui bấm số sẵn rồi. Nói nghe coi, mấy ông là ai?",
+   "act": "CAM_MOT_TAY_XEM",
+   "feel": "NGHIEM_NGHI"
+  },
+  {
+   "choices": [
+    {
+     "text": "“Tụi tui đi thu tiền điện.”",
+     "lines": [
+      {
+       "who": "Vy",
+       "text": "Ba người thu một cái đồng hồ?",
+       "act": "CHONG_HONG",
+       "feel": "KHINH_BI"
+      },
+      {
+       "who": "Đức",
+       "text": "Tại… đồng hồ nặng.",
+       "feel": "CUOI_GUONG"
+      }
+     ]
+    },
+    {
+     "text": "“Thằng Đức là chủ mưu.”",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Ê!",
+       "act": "NE_NGUOI",
+       "feel": "SUNG_SO"
+      },
+      {
+       "who": "An",
+       "text": "Dạ đúng rồi đó cô. Nhìn mặt nó là biết.",
+       "act": "CHI_TAY",
+       "feel": "CUOI_KHAY"
+      }
+     ]
+    },
+    {
+     "text": "Giơ hai tay cao thêm chút nữa",
+     "lines": [
+      {
+       "who": "Vy",
+       "text": "Bỏ xuống. Người ta nhìn kìa.",
+       "feel": "XAU_HO"
+      }
+     ]
+    },
+    {
+     "text": "“Tụi tui hỏi chuyện về Linh.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Ngón tay cái của Vy dừng lại trên màn hình.",
+       "feel": "SUNG_SO"
+      }
+     ]
+    }
+   ],
+   "limit": 11,
+   "silence": [
+    {
+     "who": "",
+     "text": "Trong điện thoại, chuông đổ tới tiếng thứ ba.",
+     "crew": {
+      "An": {
+       "feel": "HOANG_HOT"
+      },
+      "Đức": {
+       "feel": "SO_HAI"
+      }
+     }
+    },
+    "An: Khải! Nói gì đi cha!"
+   ]
+  },
+  {
+   "who": "Vy",
+   "text": "Khoan. An? An 12A3? Cái thằng ăn hết hũ mứt tết của lớp?",
+   "act": "CHI_TAY",
+   "feel": "NGAC_NHIEN"
+  },
+  {
+   "who": "An",
+   "text": "Hũ đó còn có ba miếng mà.",
+   "act": "GAI_DAU",
+   "feel": "XAU_HO"
+  },
+  {
+   "who": "Vy",
+   "text": "Alo, dạ không có gì anh. Dạ, tưởng trộm. Dạ, bạn học cũ, còn tệ hơn trộm.",
+   "act": "CAM_MOT_TAY_XEM",
+   "feel": "CUOI_GUONG",
+   "crew": {
+    "An": {
+     "act": "CHAP_TAY",
+     "feel": "CUOI_GUONG"
+    },
+    "Đức": {
+     "act": "THO_DAI",
+     "feel": "THO_DAI"
+    }
+   }
+  },
+  {
+   "who": "Vy",
+   "text": "Bảy năm không họp lớp, bữa nay họp sau tấm bảng khai trương.",
+   "act": "KHOANH_TAY",
+   "feel": "CUOI_KHAY"
+  },
+  {
+   "who": "Vy",
+   "text": "Muốn biết gì thì hỏi. Hỏi đàng hoàng. Rình người ta coi chừng người ta sợ thiệt đó.",
+   "feel": "NGHIEM_NGHI",
+   "crew": {
+    "An": {
+     "act": "",
+     "feel": ""
+    },
+    "Đức": {
+     "act": "",
+     "feel": ""
+    }
+   }
+  },
+  {
+   "who": "Vy",
+   "text": "Hồi đó Linh cũng nói có người đi theo.",
+   "feel": "BUON"
+  },
+  {
+   "ask": {
+    "patience": 7,
+    "topics": [
+     {
+      "id": "banh_mi",
+      "words": [
+       "bánh mì",
+       "hai ổ",
+       "ổ bánh",
+       "ghế đá",
+       "mua dư",
+       "để lại"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Nó hay mua dư một ổ, nói lỡ tay. Lỡ tay nguyên năm lớp Mười hai.",
+        "feel": "BUON"
+       },
+       {
+        "who": "Vy",
+        "text": "Hồi đó nhà tui kẹt lắm. Tui biết là nó không có lỡ tay."
+       },
+       {
+        "who": "Vy",
+        "text": "Giờ tui mua dư lại. Kỳ ha."
+       },
+       {
+        "who": "",
+        "text": "An gãi đầu, ngó xuống đất.",
+        "crew": {
+         "An": {
+          "act": "GAI_DAU",
+          "feel": "XAU_HO"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "id": "bai_dang",
+      "words": [
+       "bài đăng",
+       "bài viết",
+       "tin đồn",
+       "trên mạng",
+       "đồn",
+       "người ta nói",
+       "mấy bài"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Bài nào cũng có một chi tiết đúng, đúng tới mức người ta nghĩ phần còn lại chắc cũng đúng."
+       },
+       {
+        "who": "Vy",
+        "text": "Tui không chửi nó câu nào.",
+        "act": "LAC_DAU",
+        "doubt": {
+         "mood": 1,
+         "mark": "vy_doi_cho",
+         "lines": [
+          {
+           "who": "Khải",
+           "text": "Không chửi. Vậy có làm gì khác không?"
+          },
+          {
+           "who": "",
+           "text": "Vy cúi xuống vuốt cái quai túi, vuốt hoài một chỗ.",
+           "act": "NAM_QUAI_TUI",
+           "feel": "XAU_HO"
+          },
+          {
+           "who": "Vy",
+           "text": "…Tui đổi chỗ ngồi."
+          },
+          {
+           "who": "Vy",
+           "text": "Đổi giữa giờ. Kéo ghế nghe rột một cái, cả lớp quay lại."
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "id": "theo_doi",
+      "words": [
+       "theo dõi",
+       "đi theo",
+       "bám theo",
+       "rình",
+       "có người theo",
+       "theo nó",
+       "theo linh"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Nó nói ngoái lại thì không thấy ai. Không thấy ai mới sợ.",
+        "feel": "SUY_TU"
+       },
+       {
+        "who": "Vy",
+        "text": "Nó nói người đó không bao giờ lại gần. Đứng xa xa, đội nón, y như người chờ xe."
+       },
+       {
+        "who": "Vy",
+        "text": "Có đợt nó nghi anh pha chế. Có đợt nghi ông sửa quạt.",
+        "feel": "SUY_TU"
+       }
+      ]
+     },
+     {
+      "id": "minh",
+      "words": [
+       "minh",
+       "bạn trai",
+       "người yêu",
+       "tiệm điện",
+       "bồ"
+      ],
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Ông Minh hả. Tốt. Tốt kiểu cái dù, trời nắng mới thấy đem theo."
+       },
+       {
+        "who": "Vy",
+        "text": "Mà Linh không sợ ổng. Nhắc tới ổng nó còn cười được."
+       }
+      ]
+     },
+     {
+      "id": "phong",
+      "words": [
+       "phòng trọ",
+       "ngủ nhờ",
+       "chỗ ở",
+       "nhà trọ",
+       "phòng nó",
+       "phòng linh",
+       "ở đâu"
+      ],
+      "trust": 1,
+      "guard": [
+       {
+        "who": "Vy",
+        "text": "Hỏi chỗ nó ở chi? Nó dặn tui đừng chỉ ai."
+       },
+       {
+        "who": "",
+        "text": "Cô ôm cái túi sát hơn một chút.",
+        "act": "NAM_QUAI_TUI",
+        "feel": "NGHI_NGO"
+       }
+      ],
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Nó dặn tui đừng chỉ ai. Tui có chỉ ai đâu."
+       },
+       {
+        "who": "Vy",
+        "text": "Vậy mà có người biết. Nó dọn tới bữa trước, bữa sau có người biết."
+       }
+      ]
+     },
+     {
+      "id": "me_linh",
+      "words": [
+       "cô hạnh",
+       "mẹ linh",
+       "mẹ nó",
+       "gia đình"
+      ],
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Bảy năm tui đi đường vòng, khỏi ngang cái cổng xanh đó."
+       },
+       {
+        "who": "Vy",
+        "text": "Cổ mà cười với tui một cái là tui đứng khóc giữa đường.",
+        "feel": "NUOT_NUOC_MAT"
+       }
+      ]
+     },
+     {
+      "id": "duc",
+      "words": [
+       "đức",
+       "ai viết",
+       "viết văn",
+       "viết hay"
+      ],
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Muốn biết bài vở thì lên khoa Văn hỏi thầy Quân. Ổng chấm bài Linh, hay kêu nó lên phòng."
+       },
+       {
+        "who": "Vy",
+        "text": "Kêu lên làm gì thì nó không kể.",
+        "feel": "NGHI_NGO"
+       }
+      ]
+     },
+     {
+      "id": "khai",
+      "words": [
+       "nhớ tui",
+       "nhớ tôi",
+       "quen tui",
+       "quen tôi",
+       "biết khải",
+       "khải",
+       "hồi đó tui",
+       "hồi đó tôi"
+      ],
+      "lines": [
+       {
+        "who": "",
+        "text": "Vy nhìn Khải lâu hơn một chút.",
+        "feel": "NGHI_NGO"
+       },
+       {
+        "who": "Vy",
+        "text": "Ông thì tui nhớ chớ. Ông làm nó khóc gần hết mùa hè."
+       },
+       {
+        "who": "Khải",
+        "text": "Cổ bỏ tui mà."
+       },
+       {
+        "who": "An",
+        "text": "Cái đó tao làm chứng.",
+        "act": "CHI_TAY"
+       }
+      ]
+     },
+     {
+      "id": "tu_lam",
+      "words": [
+       "tự tử",
+       "tự làm",
+       "tự đi",
+       "đám tang",
+       "mất",
+       "chết",
+       "tin không"
+      ],
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Hồi đó tui cũng không tin. Được chừng một tuần."
+       },
+       {
+        "who": "Vy",
+        "text": "Rồi tui thấy tin thì dễ sống hơn.",
+        "feel": "BUON"
+       }
+      ]
+     },
+     {
+      "id": "so_dien_thoai",
+      "words": [
+       "số điện thoại",
+       "đổi số",
+       "số lạ",
+       "tin nhắn",
+       "nhắn tin",
+       "sim"
+      ],
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Nó đổi số hoài. Tui lưu Linh 1, Linh 2, Linh 3. Tới Linh 5 tui làm biếng, thôi khỏi lưu."
+       },
+       {
+        "who": "Vy",
+        "text": "Tui còn chọc nó trốn nợ.",
+        "feel": "CUOI_GUONG"
+       }
+      ]
+     },
+     {
+      "id": "lam_them",
+      "words": [
+       "làm thêm",
+       "quán mưa",
+       "đi làm",
+       "quán",
+       "cô loan"
+      ],
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Bưng nước ở Quán Mưa. Tháng Ba thì nghỉ ngang. Nó nói bị cho nghỉ, mà nói như người vừa được tha."
+       }
+      ]
+     },
+     {
+      "id": "linh",
+      "words": [
+       "linh",
+       "tính tình",
+       "ra sao",
+       "thế nào",
+       "hiền"
+      ],
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Nó nói nhỏ. Đi học về là nhắn, tới nhà là nhắn. Hồi đó tui tưởng con nhỏ này kỹ tính."
+       },
+       {
+        "who": "Vy",
+        "text": "Sau này nó hết nhắn cho ai hết."
+       }
+      ]
+     },
+     {
+      "id": "anh_chup",
+      "words": [
+       "chụp lén",
+       "chụp hình",
+       "mấy tấm ảnh"
+      ],
+      "of": [
+       "theo_vy"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Đưa đây coi. Trời ơi. Chụp xấu òm.",
+        "act": "CAM_MOT_TAY_XEM",
+        "feel": "KHO_CHIU"
+       },
+       {
+        "who": "Vy",
+        "text": "Xoá. Xoá. Xoá."
+       },
+       {
+        "who": "Vy",
+        "text": "…Tấm này khoan. Gửi cho tui.",
+        "act": "CAM_MOT_TAY_XEM",
+        "feel": "HOAI_NIEM"
+       }
+      ]
+     },
+     {
+      "id": "giay",
+      "words": [],
+      "of": [
+       "so_linh",
+       "tin_minh",
+       "minh"
+      ],
+      "lines": [
+       {
+        "who": "",
+        "text": "Vy đọc. Đọc lại từ đầu. Trả bằng hai tay.",
+        "act": "CAM_MOT_TAY_XEM",
+        "feel": "BUON"
+       },
+       {
+        "who": "Vy",
+        "text": "Chữ nó ngả về bên trái. Lúc nào cũng như đang né ai."
+       }
+      ]
+     }
+    ],
+    "gestures": [
+     {
+      "id": "xin_loi",
+      "text": "Xin lỗi cho đàng hoàng",
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Khải",
+        "text": "Xin lỗi. Tụi tui không biết hỏi sao cho phải."
+       },
+       {
+        "who": "Vy",
+        "text": "Biết nói vậy từ đầu có phải đỡ tốn tiền điện thoại không.",
+        "feel": "MIM_CUOI"
+       }
+      ]
+     },
+     {
+      "id": "im_lang",
+      "text": "Im lặng, đợi cô nói tiếp",
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Vy",
+        "text": "Có một tối nó đứng trước cửa phòng tui, không gõ.",
+        "feel": "SUY_TU"
+       },
+       {
+        "who": "Vy",
+        "text": "Tui biết, tại dưới khe cửa có hai bàn chân. Tui nằm im.",
+        "feel": "NUOT_NUOC_MAT"
+       }
+      ]
+     },
+     {
+      "id": "cuoi",
+      "text": "Chỉ qua thằng An, đổ hết cho nó",
+      "lines": [
+       {
+        "who": "An",
+        "text": "Ê!",
+        "act": "NE_NGUOI",
+        "feel": "NGAC_NHIEN"
+       },
+       {
+        "who": "Vy",
+        "text": "Khỏi. Nhìn là biết ai bày đầu.",
+        "feel": "CUOI_KHAY"
+       }
+      ]
+     }
+    ],
+    "vague": [
+     [
+      {
+       "who": "Vy",
+       "text": "Ý ông là sao?",
+       "act": "NHUN_VAI"
+      }
+     ],
+     [
+      {
+       "who": "Vy",
+       "text": "Hỏi lại coi. Hỏi như người ta hỏi nhau đó.",
+       "feel": "KHO_CHIU"
+      },
+      {
+       "who": "An",
+       "text": "Nó hỏi dở từ hồi lớp Bốn rồi."
+      }
+     ],
+     [
+      {
+       "who": "",
+       "text": "Vy nhìn Đức. Đức nhún vai.",
+       "crew": {
+        "Đức": {
+         "act": "NHUN_VAI"
+        }
+       }
+      }
+     ]
+    ],
+    "guard": [
+     {
+      "who": "Vy",
+      "text": "Câu đó để sau đi. Tui chưa biết mấy ông muốn gì."
+     }
+    ],
+    "again": [
+     {
+      "who": "Vy",
+      "text": "Cái đó tui trả lời rồi mà."
+     }
+    ],
+    "restless": [
+     {
+      "who": "",
+      "text": "Vy coi giờ, rồi nhìn lên trời. Mây kéo tới bên kia cầu.",
+      "act": "CAM_MOT_TAY_XEM"
+     }
+    ],
+    "tired": [
+     {
+      "who": "Vy",
+      "text": "Thôi, hỏi nữa là tui khóc thiệt á. Nghe cái này nè.",
+      "feel": "NUOT_NUOC_MAT"
+     }
+    ]
+   }
+  },
+  {
+   "who": "",
+   "text": "Vy mở một đoạn ghi âm cũ. Có tiếng xe phía sau.",
+   "act": "CAM_MOT_TAY_XEM",
+   "feel": "BUON"
+  },
+  {
+   "who": "Linh",
+   "text": "Vy ơi, tối nay cho tui ngủ nhờ một bữa được không. Một bữa thôi. Tui không muốn ở phòng."
+  },
+  {
+   "who": "Vy",
+   "text": "Tui trả lời là kẹt rồi.",
+   "feel": "NUOT_NUOC_MAT",
+   "doubt": {
+    "mood": 1,
+    "mark": "vy_ket",
+    "lines": [
+     {
+      "who": "Khải",
+      "text": "Bữa đó bà kẹt gì?"
+     },
+     {
+      "who": "Vy",
+      "text": "Kẹt gì đâu. Kẹt cái mùng chưa giăng."
+     }
+    ]
+   }
+  },
+  {
+   "who": "Vy",
+   "text": "Tui không kẹt gì hết. Tui nằm coi phim."
+  },
+  {
+   "who": "",
+   "text": "Đoạn ghi âm hết. Không ai bấm nghe lại."
+  },
+  {
+   "who": "An",
+   "text": "Nó sợ cái gì ở phòng?"
+  },
+  {
+   "who": "Vy",
+   "text": "Nó nói có người biết phòng nó. Nói ra cũng không ai tin, vì người đó hiền lắm."
+  },
+  {
+   "who": "Vy",
+   "text": "Linh làm thêm ở Quán Mưa, ngay kia. Cô Loan giữ sổ kỹ lắm. Bả nói ngược thì lật sổ ra.",
+   "act": "CHI_TAY"
+  },
+  {
+   "who": "An",
+   "text": "Người hiền. Đụ má, thằng Minh hiền chớ ai.",
+   "feel": "GIAN"
+  },
+  {
+   "who": "Vy",
+   "text": "Có gì nhắn tui. Đừng có rình nữa. Mấy ông rình dở lắm.",
+   "act": "VAY_TAY",
+   "feel": "MIM_CUOI"
+  },
+  {
+   "who": "Vy",
+   "text": "Muốn rình thì mua cái bảng bự hơn.",
+   "feel": "NHIN_TRAN"
+  }
+ ]
+}

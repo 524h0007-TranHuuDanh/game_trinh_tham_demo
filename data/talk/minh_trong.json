@@ -1,0 +1,250 @@
+{
+ "mark": "tin_minh",
+ "lines": [
+  {
+   "need": "buoc_minh",
+   "who": "Minh",
+   "text": "Mày tới nữa hả. Bữa trước mày nói tao làm, tao nhớ nguyên văn."
+  },
+  {
+   "need": "buoc_minh_dang",
+   "who": "Minh",
+   "text": "Người ta chọi đá bể cái tủ kính. Hỏi lẹ rồi đi."
+  },
+  {
+   "who": "",
+   "text": "Minh không đuổi. Anh kéo cửa xuống thêm một nấc, cho hàng xóm khỏi dòm."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Nó nói người biết phòng nó hiền lắm.”",
+     "need": "xong_vy",
+     "lines": [
+      {
+       "who": "Minh",
+       "text": "Rồi tụi bây nghĩ là tao? Tao còn không biết phòng cổ ở đâu."
+      }
+     ]
+    },
+    {
+     "text": "“Anh quen Linh sao?”",
+     "lines": [
+      {
+       "who": "Minh",
+       "text": "Cho mượn cái áo mưa. Rồi quen mấy tháng. Rồi tao mệt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ask": {
+    "patience": 5,
+    "topics": [
+     {
+      "id": "cong_ca_phe",
+      "words": [
+       "cà phê",
+       "người lạ",
+       "ai tìm",
+       "ai hỏi",
+       "người đó",
+       "ai tới"
+      ],
+      "trust": 1,
+      "guard": [
+       {
+        "who": "Minh",
+        "text": "Người ta tìm tao làm gì thì kệ tao."
+       }
+      ],
+      "lines": [
+       {
+        "who": "Minh",
+        "text": "Có một thằng mời tao cà phê, hỏi thăm cổ. Đội nón, đeo khẩu trang, ngồi quay lưng ra đèn."
+       },
+       {
+        "who": "Minh",
+        "text": "Về tới nhà tao mới thấy lạ. Tao kể hết trơn rồi, mà nó chưa nói nó là ai."
+       }
+      ]
+     },
+     {
+      "id": "tin_nhan",
+      "words": [
+       "tin nhắn",
+       "nhắn gì",
+       "số lạ",
+       "đe dọa",
+       "dọa",
+       "ai nhắn"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Minh",
+        "text": "Không có câu nào chửi. Toàn hỏi thăm."
+       },
+       {
+        "who": "Minh",
+        "text": "Mày thử được hỏi thăm lúc hai giờ sáng coi. Hỏi đúng cái áo mày đang mặc."
+       }
+      ]
+     },
+     {
+      "id": "chia_tay",
+      "words": [
+       "chia tay",
+       "bỏ nhau",
+       "mệt",
+       "hết yêu"
+      ],
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Minh",
+        "text": "Cổ kêu tao đi đi, đi lẹ lên. Tao tưởng cổ hết thương."
+       },
+       {
+        "who": "Minh",
+        "text": "Bán được chừng trăm cái quạt tao mới nghĩ ra. Hay là cổ lo."
+       }
+      ]
+     },
+     {
+      "id": "toi_do",
+      "words": [
+       "tối đó",
+       "đêm đó",
+       "7/6",
+       "tháng sáu",
+       "ở đâu",
+       "đi đâu"
+      ],
+      "lines": [
+       {
+        "who": "Minh",
+        "text": "Tao treo trên tường kìa, tự coi. Treo từ hồi bị hỏi lần đầu, để khỏi phải nói."
+       }
+      ]
+     },
+     {
+      "id": "ao_mua",
+      "words": [
+       "áo mưa",
+       "trời mưa",
+       "làm quen"
+      ],
+      "lines": [
+       {
+        "who": "Minh",
+        "text": "Trời mưa, cổ đứng dưới mái hiên mà không chịu gọi ai. Tao đưa cái áo mưa hàng tặng."
+       },
+       {
+        "who": "Minh",
+        "text": "Cổ nhìn ra đường trước rồi mới dám cầm."
+       }
+      ]
+     },
+     {
+      "id": "linh",
+      "words": [
+       "linh",
+       "tính tình",
+       "sợ"
+      ],
+      "lines": [
+       {
+        "who": "Minh",
+        "text": "Đi với tao mà cổ toàn chọn cái bàn quay mặt ra cửa."
+       }
+      ]
+     }
+    ],
+    "gestures": [
+     {
+      "id": "mua_quat",
+      "text": "Hỏi mua một cái quạt",
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Minh",
+        "text": "Mua thiệt hả?"
+       },
+       {
+        "who": "Minh",
+        "text": "Loại này nấc số hai hay kêu lạch cạch đó. Nói trước."
+       },
+       {
+        "who": "Khải",
+        "text": "Vậy cũng được."
+       }
+      ]
+     },
+     {
+      "id": "xin_loi",
+      "text": "Nói xin lỗi",
+      "mood": 1,
+      "lines": [
+       {
+        "who": "Minh",
+        "text": "Mày xin lỗi chuyện gì?"
+       },
+       {
+        "who": "Khải",
+        "text": "Phá buổi bán của anh."
+       }
+      ]
+     }
+    ],
+    "vague": [
+     [
+      {
+       "who": "Minh",
+       "text": "Hỏi vậy ai mà trả lời."
+      }
+     ],
+     [
+      {
+       "who": "",
+       "text": "Minh nhìn An. An cũng không hiểu."
+      }
+     ]
+    ],
+    "guard": [
+     {
+      "who": "Minh",
+      "text": "Bỏ đi."
+     }
+    ],
+    "again": [
+     {
+      "who": "Minh",
+      "text": "Hỏi rồi. Tao đâu có đổi lời."
+     }
+    ],
+    "restless": [
+     {
+      "who": "",
+      "text": "Minh với tay kéo cửa xuống thêm một nấc."
+     }
+    ],
+    "tired": [
+     {
+      "who": "Minh",
+      "text": "Đủ rồi. Tao còn phải ngủ."
+     }
+    ]
+   }
+  },
+  {
+   "who": "",
+   "text": "Minh lấy cái máy cũ trong ngăn quầy, để lên mặt kính, đẩy qua."
+  },
+  {
+   "who": "Minh",
+   "text": "Tự coi đi. Tao đọc tới thuộc rồi."
+  }
+ ]
+}

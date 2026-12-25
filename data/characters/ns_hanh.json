@@ -1,0 +1,35 @@
+{
+  "base": "sau",
+  "id": "ns_hanh",
+  "name": "Cô Hạnh",
+  "shape": {
+    "build": 0.94,
+    "belly": 0.95,
+    "waist": 0.98,
+    "height": 0.88
+  },
+  "wear": {
+    "trouserEase": 1.5,
+    "trouserFlare": 1.1
+  },
+  "colors": {
+    "cloth": "#8a5a4e",
+    "clothShade": "#674138",
+    "shirt": "#8a5a4e",
+    "trousers": "#3a3230",
+    "trousersShade": "#272120",
+    "trim": "#674138"
+  },
+  "headMesh": {
+    "hair": {
+      "wig": {
+        "colour": "#5d524c",
+        "shade": "#453c37",
+        "shine": "#8d817a",
+        "art": false
+      }
+    }
+  },
+  "act": "CHAP_TAY",
+  "lines": []
+}

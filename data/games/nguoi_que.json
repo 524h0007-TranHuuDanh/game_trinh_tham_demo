@@ -1,0 +1,474 @@
+{
+ "name": "Que Diêm Đại Chiến",
+ "icon": "sticks",
+ "kind": "stick",
+ "pose": "Ngồi gõ phím",
+ "help": "1–4 chọn tướng · A D đi · Space nhảy · J đánh · Q W E chiêu · R tối thượng (đầy thanh vàng) · Shift lướt né · S đỡ đúng nhịp là phản đòn",
+ "keys": {
+  "KeyA": "left",
+  "ArrowLeft": "left",
+  "KeyD": "right",
+  "ArrowRight": "right",
+  "Space": "jump",
+  "ArrowUp": "jump",
+  "KeyJ": "attack",
+  "KeyQ": "s1",
+  "KeyW": "s2",
+  "KeyE": "s3",
+  "KeyR": "ult",
+  "ShiftLeft": "dash",
+  "KeyL": "dash",
+  "KeyS": "guard",
+  "ArrowDown": "guard",
+  "Enter": "again",
+  "Digit1": "pick1",
+  "Digit2": "pick2",
+  "Digit3": "pick3",
+  "Digit4": "pick4"
+ },
+ "touch": [
+  [
+   "left",
+   "◀"
+  ],
+  [
+   "right",
+   "▶"
+  ],
+  [
+   "jump",
+   "▲"
+  ],
+  [
+   "attack",
+   "Đánh"
+  ],
+  [
+   "s1",
+   "Q"
+  ],
+  [
+   "s2",
+   "W"
+  ],
+  [
+   "s3",
+   "E"
+  ],
+  [
+   "ult",
+   "R"
+  ],
+  [
+   "dash",
+   "Lướt"
+  ],
+  [
+   "guard",
+   "Đỡ"
+  ],
+  [
+   "again",
+   "↻"
+  ]
+ ],
+ "reactions": {
+  "hurt": {
+   "mood": "DA_NGUA",
+   "seconds": 1.2
+  },
+  "perfect": {
+   "mood": "CUOI_THAM",
+   "seconds": 2
+  },
+  "phase": {
+   "mood": "NHUONG_MAY",
+   "seconds": 2.5
+  },
+  "win": {
+   "mood": "CUOI_THAM",
+   "seconds": 6,
+   "pose": "Ngồi vươn vai"
+  },
+  "lose": {
+   "mood": "THO_DAI",
+   "seconds": 5,
+   "pose": "Ngồi trầm ngâm"
+  }
+ },
+ "common": {
+  "combo": [
+   {
+    "damage": 6,
+    "reach": 78,
+    "windup": 5,
+    "recover": 9
+   },
+   {
+    "damage": 7,
+    "reach": 84,
+    "windup": 5,
+    "recover": 10
+   },
+   {
+    "damage": 13,
+    "reach": 100,
+    "windup": 9,
+    "recover": 18
+   }
+  ],
+  "dash": {
+   "speed": 15,
+   "frames": 12,
+   "cooldown": 30
+  },
+  "parry": 10
+ },
+ "heroes": [
+  {
+   "id": "hoa",
+   "name": "Hoả",
+   "note": "Cân bằng, đốt lâu",
+   "colour": "#ff9a5c",
+   "hp": 100,
+   "speed": 5,
+   "jump": 14,
+   "skills": [
+    {
+     "kind": "wave",
+     "name": "Cầu lửa",
+     "cooldown": 150,
+     "damage": 16,
+     "speed": 12,
+     "size": 16,
+     "burn": 12
+    },
+    {
+     "kind": "leap",
+     "name": "Nhảy nện",
+     "cooldown": 240,
+     "damage": 26,
+     "reach": 120,
+     "stun": 30
+    },
+    {
+     "kind": "shield",
+     "name": "Khiên lửa",
+     "cooldown": 420,
+     "hits": 2,
+     "frames": 240
+    },
+    {
+     "kind": "meteor",
+     "name": "Mưa sao",
+     "damage": 16,
+     "count": 8
+    }
+   ]
+  },
+  {
+   "id": "phong",
+   "name": "Phong",
+   "note": "Nhanh, mỏng, lướt chém",
+   "colour": "#8ff0d0",
+   "hp": 100,
+   "speed": 6.6,
+   "jump": 15,
+   "skills": [
+    {
+     "kind": "wave",
+     "name": "Lưỡi gió",
+     "cooldown": 80,
+     "damage": 11,
+     "speed": 17,
+     "size": 12,
+     "pierce": true
+    },
+    {
+     "kind": "cut",
+     "name": "Lướt xuyên",
+     "cooldown": 150,
+     "damage": 18,
+     "speed": 19,
+     "frames": 14
+    },
+    {
+     "kind": "burst",
+     "name": "Lốc xoáy",
+     "cooldown": 360,
+     "damage": 14,
+     "reach": 150,
+     "stun": 55
+    },
+    {
+     "kind": "flurry",
+     "name": "Nghìn nhát",
+     "damage": 9,
+     "count": 14
+    }
+   ]
+  },
+  {
+   "id": "thach",
+   "name": "Thạch",
+   "note": "Trâu, chậm, đánh choáng",
+   "colour": "#d9b27c",
+   "hp": 150,
+   "speed": 4,
+   "jump": 12.5,
+   "power": 1.15,
+   "skills": [
+    {
+     "kind": "wave",
+     "name": "Ném đá",
+     "cooldown": 200,
+     "damage": 30,
+     "speed": 8,
+     "size": 24
+    },
+    {
+     "kind": "burst",
+     "name": "Dậm đất",
+     "cooldown": 330,
+     "damage": 20,
+     "reach": 170,
+     "stun": 65
+    },
+    {
+     "kind": "shield",
+     "name": "Giáp đá",
+     "cooldown": 480,
+     "hits": 4,
+     "frames": 300
+    },
+    {
+     "kind": "quake",
+     "name": "Núi đổ",
+     "damage": 110,
+     "stun": 120
+    }
+   ]
+  },
+  {
+   "id": "muc",
+   "name": "Mực",
+   "note": "Đánh xa, gài bẫy, ẩn hiện",
+   "colour": "#b9a2ff",
+   "hp": 105,
+   "speed": 5.2,
+   "jump": 14,
+   "skills": [
+    {
+     "kind": "wave",
+     "name": "Giọt mực",
+     "cooldown": 70,
+     "damage": 10,
+     "speed": 13,
+     "size": 11
+    },
+    {
+     "kind": "trap",
+     "name": "Vũng mực",
+     "cooldown": 300,
+     "damage": 4,
+     "frames": 260,
+     "width": 170
+    },
+    {
+     "kind": "blink",
+     "name": "Hoán bóng",
+     "cooldown": 240,
+     "bonus": 2
+    },
+    {
+     "kind": "beam",
+     "name": "Một nét bút",
+     "damage": 95
+    }
+   ]
+  }
+ ],
+ "bosses": [
+  {
+   "name": "Gã Que Đen",
+   "hp": 650,
+   "speed": 1.9,
+   "scale": 1.6,
+   "blade": "#e8485a",
+   "length": 120,
+   "sky": "#171a2b",
+   "phase2": {
+    "speed": 1.45,
+    "haste": 0.75
+   },
+   "moves": [
+    {
+     "id": "chem",
+     "name": "Chém",
+     "kind": "slash",
+     "windup": 34,
+     "active": 6,
+     "recover": 30,
+     "reach": 130,
+     "damage": 14
+    },
+    {
+     "id": "nen",
+     "name": "Nện đất",
+     "kind": "slam",
+     "windup": 46,
+     "active": 4,
+     "recover": 46,
+     "reach": 110,
+     "damage": 18
+    },
+    {
+     "id": "lao",
+     "name": "Lao tới",
+     "kind": "charge",
+     "windup": 40,
+     "active": 26,
+     "recover": 36,
+     "reach": 60,
+     "damage": 16
+    },
+    {
+     "id": "mua",
+     "name": "Mưa que",
+     "kind": "rain",
+     "windup": 50,
+     "active": 60,
+     "recover": 30,
+     "reach": 30,
+     "damage": 10,
+     "phase": 2
+    }
+   ]
+  },
+  {
+   "name": "Chị Kéo",
+   "hp": 750,
+   "speed": 3,
+   "scale": 1.45,
+   "blade": "#7fe0ff",
+   "length": 80,
+   "sky": "#122433",
+   "phase2": {
+    "speed": 1.3,
+    "haste": 0.7
+   },
+   "moves": [
+    {
+     "id": "cat",
+     "name": "Cắt đôi",
+     "kind": "slash",
+     "windup": 26,
+     "active": 6,
+     "recover": 24,
+     "reach": 120,
+     "damage": 13
+    },
+    {
+     "id": "phi",
+     "name": "Phi kéo",
+     "kind": "throw",
+     "windup": 30,
+     "active": 36,
+     "recover": 26,
+     "reach": 30,
+     "damage": 11,
+     "every": 12
+    },
+    {
+     "id": "xen",
+     "name": "Xén ngang",
+     "kind": "charge",
+     "windup": 28,
+     "active": 26,
+     "recover": 36,
+     "reach": 60,
+     "damage": 15
+    },
+    {
+     "id": "mua2",
+     "name": "Mưa kim",
+     "kind": "rain",
+     "windup": 40,
+     "active": 72,
+     "recover": 28,
+     "reach": 30,
+     "damage": 9,
+     "phase": 2
+    }
+   ]
+  },
+  {
+   "name": "Ông Kẹ Không Mặt",
+   "hp": 1060,
+   "speed": 1.5,
+   "scale": 2.1,
+   "blade": "#c9a0ff",
+   "length": 150,
+   "sky": "#1c0f22",
+   "phase2": {
+    "speed": 1.8,
+    "haste": 0.68
+   },
+   "moves": [
+    {
+     "id": "quet",
+     "name": "Quét",
+     "kind": "slash",
+     "windup": 40,
+     "active": 6,
+     "recover": 30,
+     "reach": 190,
+     "damage": 18
+    },
+    {
+     "id": "sap",
+     "name": "Sập nền",
+     "kind": "slam",
+     "windup": 46,
+     "active": 4,
+     "recover": 46,
+     "reach": 110,
+     "damage": 20
+    },
+    {
+     "id": "goi",
+     "name": "Gọi tên",
+     "kind": "throw",
+     "windup": 44,
+     "active": 60,
+     "recover": 30,
+     "reach": 30,
+     "damage": 12,
+     "every": 15
+    },
+    {
+     "id": "vo",
+     "name": "Vồ",
+     "kind": "charge",
+     "windup": 34,
+     "active": 26,
+     "recover": 36,
+     "reach": 60,
+     "damage": 20,
+     "phase": 2
+    },
+    {
+     "id": "den",
+     "name": "Tắt đèn",
+     "kind": "rain",
+     "windup": 46,
+     "active": 90,
+     "recover": 34,
+     "reach": 30,
+     "damage": 11,
+     "phase": 2
+    }
+   ]
+  }
+ ]
+}

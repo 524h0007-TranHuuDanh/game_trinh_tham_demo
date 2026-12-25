@@ -1,0 +1,361 @@
+{
+ "seconds": 40,
+ "tracks": {
+  "turn": [
+   {
+    "t": 12.7,
+    "v": -74,
+    "ease": "hold"
+   }
+  ],
+  "move": [
+   {
+    "t": 0.3,
+    "v": [
+     0,
+     0.6
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 12.6,
+    "v": null,
+    "ease": "hold"
+   },
+   {
+    "t": 33.2,
+    "v": [
+     0,
+     0.6
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 39,
+    "v": null,
+    "ease": "hold"
+   }
+  ],
+  "look": [
+   {
+    "t": 5.2,
+    "v": [
+     40,
+     172,
+     40
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 8.2,
+    "v": null,
+    "ease": "hold"
+   },
+   {
+    "t": 14,
+    "v": [
+     12,
+     172,
+     90
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 19.5,
+    "v": null,
+    "ease": "hold"
+   },
+   {
+    "t": 22,
+    "v": [
+     10,
+     170,
+     90
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 27,
+    "v": null,
+    "ease": "hold"
+   }
+  ],
+  "camera": [
+   {
+    "t": 0,
+    "v": [
+     0,
+     9,
+     5.4
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 13,
+    "v": [
+     0,
+     7,
+     4.4
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 33,
+    "v": [
+     0,
+     9,
+     5.4
+    ],
+    "ease": "hold"
+   }
+  ]
+ },
+ "events": [
+  {
+   "t": 5,
+   "chat": "Về cũng chưa ngủ được. Đi bộ một lúc cho đầu nhẹ bớt."
+  },
+  {
+   "t": 5,
+   "act": "MIM_CUOI"
+  },
+  {
+   "t": 8.8,
+   "hush": true
+  },
+  {
+   "t": 13.6,
+   "chat": "Anh có bao giờ mệt vì lúc nào cũng phải nghi ngờ người khác không?"
+  },
+  {
+   "t": 13.4,
+   "stop": ""
+  },
+  {
+   "t": 13.6,
+   "act": "SUY_TU"
+  },
+  {
+   "t": 17.6,
+   "hush": true
+  },
+  {
+   "t": 22.6,
+   "stop": ""
+  },
+  {
+   "t": 22.8,
+   "act": "MIM_CUOI"
+  },
+  {
+   "t": 23,
+   "chat": "Khéo nói quá đấy."
+  },
+  {
+   "t": 25.6,
+   "hush": true
+  },
+  {
+   "t": 29.6,
+   "act": "CUOI_TUOI"
+  },
+  {
+   "t": 29.7,
+   "act": "GAT_DAU"
+  },
+  {
+   "t": 29.8,
+   "chat": "Đi. Nhưng anh mời."
+  },
+  {
+   "t": 32.6,
+   "hush": true
+  },
+  {
+   "t": 33.2,
+   "stop": ""
+  }
+ ],
+ "partner": {
+  "character": "detective",
+  "at": [
+   0.35,
+   -0.78
+  ],
+  "tracks": {
+   "turn": [
+    {
+     "t": 12.9,
+     "v": 74,
+     "ease": "hold"
+    }
+   ],
+   "move": [
+    {
+     "t": 0.3,
+     "v": [
+      0,
+      0.6
+     ],
+     "ease": "hold"
+    },
+    {
+     "t": 12.6,
+     "v": null,
+     "ease": "hold"
+    },
+    {
+     "t": 33.2,
+     "v": [
+      0,
+      0.6
+     ],
+     "ease": "hold"
+    },
+    {
+     "t": 39,
+     "v": null,
+     "ease": "hold"
+    }
+   ],
+   "look": [
+    {
+     "t": 1.4,
+     "v": [
+      -45,
+      165,
+      75
+     ],
+     "ease": "hold"
+    },
+    {
+     "t": 4.6,
+     "v": null,
+     "ease": "hold"
+    },
+    {
+     "t": 9.2,
+     "v": [
+      -45,
+      165,
+      75
+     ],
+     "ease": "hold"
+    },
+    {
+     "t": 11.6,
+     "v": null,
+     "ease": "hold"
+    },
+    {
+     "t": 13.8,
+     "v": [
+      -8,
+      162,
+      90
+     ],
+     "ease": "hold"
+    },
+    {
+     "t": 18.2,
+     "v": [
+      30,
+      130,
+      90
+     ],
+     "ease": "hold"
+    },
+    {
+     "t": 19.6,
+     "v": [
+      -8,
+      162,
+      90
+     ],
+     "ease": "hold"
+    },
+    {
+     "t": 27,
+     "v": null,
+     "ease": "hold"
+    },
+    {
+     "t": 29.8,
+     "v": [
+      -10,
+      162,
+      90
+     ],
+     "ease": "hold"
+    },
+    {
+     "t": 32.5,
+     "v": null,
+     "ease": "hold"
+    }
+   ]
+  },
+  "events": [
+   {
+    "t": 1.2,
+    "chat": "Chị trực đêm xong mà vẫn chưa về ngủ à?"
+   },
+   {
+    "t": 4.6,
+    "hush": true
+   },
+   {
+    "t": 9,
+    "chat": "Tôi cũng vậy. Ngồi yên là mấy chuyện cũ lại quay về."
+   },
+   {
+    "t": 12.4,
+    "hush": true
+   },
+   {
+    "t": 18,
+    "chat": "Có chứ. Nên thỉnh thoảng tôi đi cạnh một người mình khỏi phải nghi ngờ."
+   },
+   {
+    "t": 18,
+    "act": "NOI_CHUYEN"
+   },
+   {
+    "t": 22.6,
+    "hush": true
+   },
+   {
+    "t": 22.6,
+    "stop": ""
+   },
+   {
+    "t": 23.6,
+    "act": "MIM_CUOI"
+   },
+   {
+    "t": 26,
+    "chat": "Cuối phố còn quán chè mở khuya. Đi không?"
+   },
+   {
+    "t": 26,
+    "act": "MOI_TAY"
+   },
+   {
+    "t": 28.4,
+    "stop": "MOI_TAY"
+   },
+   {
+    "t": 29.4,
+    "hush": true
+   },
+   {
+    "t": 30,
+    "act": "CUOI_TUOI"
+   },
+   {
+    "t": 33.2,
+    "stop": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "base": "sau",
+  "id": "ns_loan",
+  "name": "Cô Loan",
+  "shape": {
+    "build": 1.02,
+    "belly": 0.95,
+    "waist": 0.98,
+    "height": 0.92
+  },
+  "wear": {
+    "trouserEase": 1.5,
+    "trouserFlare": 1.1
+  },
+  "colors": {
+    "cloth": "#7a5a7a",
+    "clothShade": "#5a405a",
+    "shirt": "#7a5a7a",
+    "trousers": "#33303a",
+    "trousersShade": "#222028",
+    "trim": "#5a405a"
+  },
+  "headMesh": {
+    "hair": {
+      "wig": {
+        "colour": "#4a3f40",
+        "shade": "#352c2d",
+        "shine": "#6e6062",
+        "art": false
+      }
+    }
+  },
+  "act": "CHONG_HONG",
+  "lines": []
+}

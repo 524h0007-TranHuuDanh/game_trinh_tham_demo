@@ -1,0 +1,145 @@
+{
+ "id": "dong_ho",
+ "sheets": [
+  {
+   "name": "dh1",
+   "position": [
+    0.5,
+    1.87,
+    0.72
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "outline": [
+    -0.095,
+    0,
+    0.095,
+    0,
+    0.095,
+    0.075,
+    -0.095,
+    0.075
+   ],
+   "rim": "#0b0a0d",
+   "solid": false,
+   "visible": true,
+   "parent": "",
+   "grain": 0.2,
+   "paint": {
+    "left": -0.095,
+    "top": 0.075,
+    "density": 96,
+    "width": 19,
+    "height": 8,
+    "paper": "#2b2830",
+    "layers": [
+     {
+      "name": "base",
+      "file": "dh1.0.png",
+      "opacity": 1,
+      "visible": true,
+      "glow": 0,
+      "blend": "NORMAL"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dh2",
+   "position": [
+    0.522,
+    1.87,
+    0.795
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "outline": [
+    -0.095,
+    0,
+    0.095,
+    0,
+    0.095,
+    0.045,
+    -0.095,
+    0.045
+   ],
+   "rim": "#0b0a0d",
+   "solid": false,
+   "visible": true,
+   "parent": "",
+   "grain": 0.2,
+   "paint": {
+    "left": -0.095,
+    "top": 0.045,
+    "density": 96,
+    "width": 19,
+    "height": 5,
+    "paper": "#45404c",
+    "layers": [
+     {
+      "name": "base",
+      "file": "dh2.0.png",
+      "opacity": 1,
+      "visible": true,
+      "glow": 0,
+      "blend": "NORMAL"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dh3",
+   "position": [
+    0.522,
+    1.775,
+    0.72
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "outline": [
+    -0.0225,
+    0,
+    0.0225,
+    0,
+    0.0225,
+    0.075,
+    -0.0225,
+    0.075
+   ],
+   "rim": "#0b0a0d",
+   "solid": false,
+   "visible": true,
+   "parent": "",
+   "grain": 0.2,
+   "paint": {
+    "left": -0.0225,
+    "top": 0.075,
+    "density": 96,
+    "width": 5,
+    "height": 8,
+    "paper": "#35313c",
+    "layers": [
+     {
+      "name": "base",
+      "file": "dh3.0.png",
+      "opacity": 1,
+      "visible": true,
+      "glow": 0,
+      "blend": "NORMAL"
+     }
+    ]
+   }
+  }
+ ],
+ "lights": [],
+ "clips": []
+}

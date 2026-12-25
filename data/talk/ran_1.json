@@ -1,0 +1,93 @@
+{
+ "mark": "ran_1",
+ "lines": [
+  {
+   "who": "",
+   "text": "An ngồi chồm hổm trước tiệm, ăn hột vịt. Đức đứng kế bên, cầm hũ muối tiêu."
+  },
+  {
+   "who": "An",
+   "text": "Thám tử tới. Ăn đã, hung thủ nó chạy đâu mà lo."
+  },
+  {
+   "who": "",
+   "text": "An lột sẵn một trứng, bỏ vô chén, đẩy qua. Không hỏi."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Của má mày hả?”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Của bả. Bả dặn đưa mày hai trứng."
+      },
+      {
+       "who": "An",
+       "text": "Tao ăn mất một."
+      }
+     ]
+    },
+    {
+     "text": "“Tao no rồi.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "No cái đầu mày."
+      },
+      {
+       "who": "Đức",
+       "text": "Nó nói no là chưa ăn từ hôm qua."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "An",
+   "text": "Chiều nay tao đóng tiệm đi với mày. Xe hư bữa khác sửa."
+  },
+  {
+   "who": "Đức",
+   "text": "Đóng tiệm vì ba cái chuyện này?"
+  },
+  {
+   "who": "An",
+   "text": "Vì nó. Lớp Bốn nó đứng dậy năm lần vì mày, nhớ không?"
+  },
+  {
+   "who": "",
+   "text": "Đức đổ muối tiêu hơi nhiều."
+  },
+  {
+   "who": "An",
+   "text": "Đụng một đứa là đụng ba đứa. Luật cũ."
+  },
+  {
+   "choices": [
+    {
+     "text": "Cụng trứng với An",
+     "lines": [
+      {
+       "who": "",
+       "text": "Hai cái trứng cụng nhau. Bể một cái."
+      }
+     ]
+    },
+    {
+     "text": "Cụng trứng với Đức",
+     "lines": [
+      {
+       "who": "",
+       "text": "Đức giật mình. Rồi nó cười, đúng cái kiểu hồi còn đeo kính quấn băng keo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "Có một lúc, ba thằng không nghĩ tới chuyện gì hết."
+  }
+ ]
+}

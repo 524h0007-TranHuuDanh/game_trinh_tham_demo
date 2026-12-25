@@ -1,0 +1,1878 @@
+{
+ "docs": [
+  {
+   "id": "so_linh",
+   "kind": "page",
+   "title": "Sổ của Linh",
+   "site": "Bìa vải, viết tới tháng Tư",
+   "style": {
+    "form": "vo",
+    "hand": "linh",
+    "written": true
+   },
+   "own": true,
+   "after": "dieu_tra",
+   "lines": [
+    {
+     "t": "Tháng Hai. Nó lại đứng bên kia đường. Không làm gì hết. Chỉ đứng."
+    },
+    {
+     "t": "Đổi số lần thứ ba. Yên được sáu ngày."
+    },
+    {
+     "t": "Minh hỏi hoài, hỏi tới lúc mình quạu. Chắc Minh giận."
+    },
+    {
+     "t": "Không viết tên. Viết ra là thành thiệt."
+    },
+    {
+     "t": "Tháng Ba. Nó tới tận nhà mới rồi. Cái ghế trong phòng lệch nửa gang tay."
+    },
+    {
+     "t": "Mẹ vẫn chưa biết gì."
+    },
+    {
+     "t": "Tháng Tư. Dọn ra. Thùng sách cột sẵn từ đợt trước, cái nút gỡ hoài không ra, phải lấy kéo."
+    },
+    {
+     "t": "Không ghi chỗ mới vô đây."
+    },
+    {
+     "t": "Thầy hẹn lên phòng khoa lúc sáu giờ. Không muốn đi một mình."
+    },
+    {
+     "t": "Anh pha chế lại đi theo tới đầu hẻm. Nói không cần mà ảnh vẫn đi."
+    }
+   ]
+  },
+  {
+   "id": "tin_bao",
+   "kind": "web",
+   "title": "Nữ sinh viên năm nhất tử vong trong phòng trọ",
+   "site": "Tin phố · 9/6/2019",
+   "style": {
+    "url": "tinpho.vn/phap-luat/2019/06",
+    "brand": "TIN PHỐ"
+   },
+   "after": "dieu_tra",
+   "find": [
+    "linh",
+    "nữ sinh viên",
+    "sinh viên",
+    "phòng trọ",
+    "trọ",
+    "bà sáu",
+    "tự tử",
+    "8/6",
+    "7/6",
+    "2019"
+   ],
+   "lines": [
+    {
+     "t": "Sáng thứ Bảy 8/6, chủ trọ phát hiện cửa phòng số 2 chỉ khép, không khóa."
+    },
+    {
+     "t": "Nạn nhân được phát hiện trong tư thế treo cổ. Phòng rất ngăn nắp, hai cái ly đã rửa, úp trên kệ."
+    },
+    {
+     "t": "Trong giỏ rác có hai tờ giấy gói bánh mì, gấp vuông."
+    },
+    {
+     "t": "Theo cơ quan chức năng, không có dấu hiệu xô xát. Nạn nhân từng bị bàn tán trên mạng."
+    }
+   ]
+  },
+  {
+   "id": "tin_minh",
+   "kind": "chat",
+   "title": "Máy cũ của Minh",
+   "site": "Tin từ số lạ",
+   "style": {
+    "clock": "15:07"
+   },
+   "own": true,
+   "after": "tin_minh",
+   "lines": [
+    {
+     "t": "0452 113 018 · T5 10/1/2019",
+     "side": "time"
+    },
+    {
+     "t": "Cảm ơn anh đã lo cho bạn em. Từ nay để tụi em lo được rồi.."
+    },
+    {
+     "t": "Ai vậy?",
+     "side": "mine"
+    },
+    {
+     "t": "0452 113 018 · T3 22/1",
+     "side": "time"
+    },
+    {
+     "t": "Chỉ hay buồn. Chỉ cũng nói vậy về người trước.."
+    },
+    {
+     "t": "0452 113 025 · T7 9/3",
+     "side": "time"
+    },
+    {
+     "t": "Anh khỏi trả lời cũng được. Em chỉ lo cho anh thôi.."
+    }
+   ]
+  },
+  {
+   "id": "anh_gio",
+   "kind": "photo",
+   "title": "Khung ảnh trên quầy",
+   "site": "Đám giỗ, chụp bằng máy có in ngày",
+   "size": [
+    640,
+    360
+   ],
+   "mark": "coi_khung",
+   "style": {
+    "image": "ho_so/anh_gio.webp",
+    "stamp": "'19  6  7"
+   },
+   "lines": [
+    {
+     "t": "Minh đứng giữa mấy ông bác. Trên bàn thờ, nhang mới cháy.",
+     "spot": [
+      289,
+      178,
+      40
+     ]
+    },
+    {
+     "t": "Lịch bloc trên vách: thứ Sáu, 7 tháng 6.",
+     "spot": [
+      233,
+      96,
+      32
+     ]
+    },
+    {
+     "t": "Đồng hồ treo tường: mười một giờ kém hai mươi. Ngoài cửa trời nắng.",
+     "spot": [
+      124,
+      84,
+      32
+     ]
+    },
+    {
+     "t": "Tấm vé xe để hờ trên mép bàn: chuyến về, 6 giờ sáng 8/6.",
+     "spot": [
+      427,
+      290,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anh_dem",
+   "kind": "photo",
+   "title": "Tấm thứ hai sau khung",
+   "site": "Cũng mâm giỗ đó, trời đã tối",
+   "size": [
+    640,
+    360
+   ],
+   "own": true,
+   "after": "thay_2305",
+   "style": {
+    "image": "ho_so/anh_dem.png",
+    "stamp": "'19  6  7"
+   },
+   "lines": [
+    {
+     "t": "Minh còn đứng bên bàn thờ, mắt díp lại. Mấy ông bác về hết rồi.",
+     "spot": [
+      262,
+      200,
+      40
+     ]
+    },
+    {
+     "t": "Lịch bloc trên vách: vẫn thứ Sáu, 7 tháng 6.",
+     "spot": [
+      233,
+      96,
+      32
+     ]
+    },
+    {
+     "t": "Đồng hồ treo tường: mười một giờ năm phút. Ngoài cửa tối đen.",
+     "spot": [
+      124,
+      84,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ghi_am",
+   "kind": "chat",
+   "title": "Ghi âm Vy gửi",
+   "site": "T5 16/5/2019 · 0:19",
+   "style": {
+    "clock": "22:41"
+   },
+   "own": true,
+   "after": "gap_vy",
+   "lines": [
+    {
+     "t": "Có tiếng xe phía sau",
+     "side": "time"
+    },
+    {
+     "t": "Vy ơi, tối nay cho tui ngủ nhờ một bữa được không. Một bữa thôi. Tui không muốn ở phòng."
+    },
+    {
+     "t": "Bữa nay kẹt rồi bà.",
+     "side": "mine"
+    },
+    {
+     "t": "Đã xem 22:41",
+     "side": "time"
+    }
+   ]
+  },
+  {
+   "id": "so_xanh",
+   "kind": "ledger",
+   "title": "Sổ bìa xanh",
+   "site": "Cô Loan ghi cuộc gọi tới quán",
+   "style": {
+    "form": "so",
+    "hand": "loan",
+    "written": true
+   },
+   "mark": "so_xanh",
+   "lines": [
+    {
+     "t": "T3 12/2 · 22:58 · 0452 113 018 · xin gặp L."
+    },
+    {
+     "t": "T5 14/2 · 23:30 · 0452 113 018 · cúp"
+    },
+    {
+     "t": "T6 1/3 · 23:00 · 0452 113 025 · con trai, trẻ, lễ phép"
+    },
+    {
+     "t": "T2 11/3 · 23:00 · 0452 113 031 · “bạn con về chưa cô”"
+    },
+    {
+     "t": "T7 16/3 · L. trả đồng phục. Giặt sạch."
+    },
+    {
+     "t": "T4 20/3 · khách bàn 7 hỏi L. đâu. Hết ai gọi từ bữa đó."
+    },
+    {
+     "t": "Gọi 23:00 mà 23:05 mới đóng cửa. Sao nó biết giờ?",
+     "side": "margin"
+    }
+   ]
+  },
+  {
+   "id": "cham_cong",
+   "kind": "ledger",
+   "title": "Sổ chấm công Quán Mưa",
+   "site": "Tháng Sáu 2019",
+   "style": {
+    "form": "so",
+    "hand": "loan",
+    "written": true,
+    "cols": [
+     "Ngày",
+     "Tên, giờ, ký"
+    ],
+    "widths": "100px 1fr"
+   },
+   "lines": [
+    {
+     "t": "T5 6/6 · Hậu 17:00–24:00 · ký"
+    },
+    {
+     "t": "T5 6/6 · Thảo 17:00–24:00 · ký · trả áo"
+    },
+    {
+     "t": "T6 7/6 · Hậu 17:00–24:00 · ký"
+    },
+    {
+     "t": "22:10 Hậu đi lấy đá. 22:50 mới về.",
+     "side": "margin"
+    },
+    {
+     "t": "T6 7/6 · Thảo: nghỉ luôn, về quê"
+    },
+    {
+     "t": "T7 8/6 · Hậu: không tới"
+    },
+    {
+     "t": "CN 9/6 · Đóng quán"
+    }
+   ]
+  },
+  {
+   "id": "bien_ban",
+   "kind": "print",
+   "title": "Biên bản, bản photo của Đức",
+   "site": "Trang 2, máy photo dơ",
+   "own": true,
+   "after": "giup_1",
+   "style": {
+    "hand": "ho_tich",
+    "margin": "duc",
+    "head": {
+     "org": [
+      "CÔNG AN PHƯỜNG BẢY"
+     ],
+     "no": "Trang 2/3",
+     "title": "BIÊN BẢN GHI NHẬN HIỆN TRƯỜNG",
+     "sub": "Ngày 08 tháng 6 năm 2019"
+    }
+   },
+   "lines": [
+    {
+     "t": "Hiện trường: {phòng số 2, dãy trọ khu phố 4}. Cửa {khép, không khóa}."
+    },
+    {
+     "t": "Đồ đạc: {xếp ngay ngắn, không có dấu hiệu xô xát}."
+    },
+    {
+     "t": "Trong góc phòng có {04} thùng giấy đựng sách, {02} thùng đã cột dây."
+    },
+    {
+     "t": "Dây: {dây dù màu xanh, cùng loại với dây cột thùng}. Nút {chặt, phải cắt}."
+    },
+    {
+     "t": "Ghế: {01} chiếc, vị trí: {…… gầm bàn ……}",
+     "ink": "struck"
+    },
+    {
+     "t": "Người chứng kiến: {Nguyễn Thị Sáu}, chủ nhà trọ. Ý kiến: {“cái ghế” ……… (mờ)}"
+    },
+    {
+     "t": "Máy photo dơ, thông cảm. Đức",
+     "side": "margin"
+    }
+   ]
+  },
+  {
+   "id": "so_no",
+   "kind": "ledger",
+   "title": "Sổ tay của Hậu",
+   "site": "Trong ngăn xe cà phê",
+   "style": {
+    "form": "so",
+    "hand": "hau",
+    "written": true
+   },
+   "after": "gap_hau",
+   "lines": [
+    {
+     "t": "1/4 · Linh mượn 2.000.000, đóng tiền trọ. Tháng Bảy trả. Ký: Linh"
+    },
+    {
+     "t": "15/5 · Linh trả trước 200.000"
+    },
+    {
+     "t": "18/5 · Đi sau nó một khúc, tới đầu hẻm trọ. Có người đứng đó trước mình."
+    },
+    {
+     "t": "18/5 · Người đó thấy mình thì gật đầu chào."
+    },
+    {
+     "t": "7/6 · Mua đá 40.000"
+    },
+    {
+     "t": "7/6 · Ghé trọ. Đèn còn sáng. Thôi.",
+     "ink": "struck"
+    }
+   ]
+  },
+  {
+   "id": "trang_thao",
+   "kind": "web",
+   "title": "Khô cá lóc nhà làm, Thảo Cái Bè",
+   "site": "Chợ quê online",
+   "after": "gap_hau",
+   "find": [
+    "thảo",
+    "cái bè",
+    "khô cá",
+    "khô",
+    "quán mưa",
+    "bến xe",
+    "miền tây",
+    "0458 220 746"
+   ],
+   "lines": [
+    {
+     "t": "Khô nhà em phơi, không hàn the. Đứa nhỏ nhà em ăn được là ai cũng ăn được."
+    },
+    {
+     "t": "Hồi trước em làm Quán Mưa gần Sư phạm, khách quen ủng hộ em nha."
+    },
+    {
+     "t": "Sáng thứ Bảy em có lên bến xe miền Tây giao hàng, tiện chở con đi khám."
+    },
+    {
+     "t": "Đặt hàng gọi 0458 220 746."
+    }
+   ]
+  },
+  {
+   "id": "ve_xe",
+   "kind": "print",
+   "title": "Vé xe Thảo giữ",
+   "site": "Nhà xe Tám Lành",
+   "style": {
+    "form": "ve",
+    "hand": "thao"
+   },
+   "own": true,
+   "after": "gap_thao",
+   "lines": [
+    {
+     "t": "Bến xe Miền Tây → Cái Bè"
+    },
+    {
+     "t": "Thứ Sáu 07/06/2019 · chuyến 09:00"
+    },
+    {
+     "t": "01 khách · 01 thùng"
+    },
+    {
+     "t": "Về luôn.",
+     "side": "margin"
+    }
+   ]
+  },
+  {
+   "id": "anh_quan",
+   "kind": "photo",
+   "title": "Tấm ảnh gỡ khỏi tường",
+   "site": "Quán Mưa, tháng Ba. Bốn góc còn băng keo",
+   "own": true,
+   "after": "gap_thao",
+   "size": [
+    640,
+    360
+   ],
+   "style": {
+    "image": "ho_so/anh_quan.webp",
+    "tape": true
+   },
+   "lines": [
+    {
+     "t": "Ai cũng nhìn ống kính, trừ Linh. Cô quay đi đúng lúc bấm máy, về phía cây cột.",
+     "spot": [
+      252,
+      150,
+      40
+     ]
+    },
+    {
+     "t": "Hậu không nhìn ống kính. Hậu nhìn Linh.",
+     "spot": [
+      343,
+      142,
+      26
+     ]
+    },
+    {
+     "t": "Sau cây cột: nửa cái nón đen.",
+     "spot": [
+      430,
+      110,
+      24
+     ]
+    },
+    {
+     "t": "Bàn số bảy. Ly cà phê màu rất nhạt, nhiều sữa.",
+     "spot": [
+      448,
+      206,
+      26
+     ]
+    },
+    {
+     "t": "Cái ghế bàn bảy kéo ra, quay về phía quầy.",
+     "spot": [
+      474,
+      240,
+      26
+     ]
+    },
+    {
+     "t": "Mặt sau, chữ Thảo: “Linh xin gỡ. Nó nói: có nó trong đó.”",
+     "spot": [
+      40,
+      325,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trang_quan",
+   "kind": "web",
+   "title": "ThS. Nguyễn Minh Quân, phó trưởng khoa",
+   "site": "Đại học Sư phạm",
+   "after": "gap_thao",
+   "find": [
+    "quân",
+    "thầy quân",
+    "cố vấn",
+    "sư phạm",
+    "đà lạt",
+    "hội thảo",
+    "khoa"
+   ],
+   "lines": [
+    {
+     "t": "Cố vấn học tập khóa 44."
+    },
+    {
+     "t": "Phòng khoa ở tầng trệt, mở cửa giờ hành chính."
+    },
+    {
+     "t": "Báo cáo viên hội thảo Tâm lý học đường, Đà Lạt, 6–8/6/2019."
+    },
+    {
+     "t": "Được xét biên chế: tháng 7/2019."
+    }
+   ]
+  },
+  {
+   "id": "trang_tamsu",
+   "kind": "web",
+   "title": "Chuyện con nhỏ khóa 44 với thầy cố vấn",
+   "site": "Tâm sự Sư phạm · bản lưu",
+   "after": "gap_thao",
+   "find": [
+    "tâm sự",
+    "cố vấn",
+    "thầy quân",
+    "quân",
+    "khóa 44",
+    "k44",
+    "linh",
+    "sư phạm"
+   ],
+   "lines": [
+    {
+     "t": "Chiều nào cũng thấy vô phòng thầy, đóng cửa."
+    },
+    {
+     "t": "Bạn cùng lớp: chắc xin điểm chớ gì."
+    },
+    {
+     "t": "Bạn ẩn danh: xin điểm mà ôm theo xấp giấy in dày cộm?"
+    },
+    {
+     "t": "Bình luận đã khóa."
+    }
+   ]
+  },
+  {
+   "id": "anh_dalat",
+   "kind": "photo",
+   "title": "Ảnh hội thảo treo tường",
+   "site": "Đà Lạt",
+   "size": [
+    640,
+    360
+   ],
+   "style": {
+    "image": "ho_so/anh_dalat.webp"
+   },
+   "lines": [
+    {
+     "t": "Tấm phông: “Tâm lý học đường, Đà Lạt, 6–8/6/2019”.",
+     "spot": [
+      192,
+      114,
+      60
+     ]
+    },
+    {
+     "t": "Thầy Quân đứng trước micro. Ngoài cửa kính trời tối.",
+     "spot": [
+      208,
+      178,
+      36
+     ]
+    },
+    {
+     "t": "Bảng chương trình: “T6 7/6, 19:30, giao lưu. Dẫn: M. Quân”.",
+     "spot": [
+      412,
+      110,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "don_nhap",
+   "kind": "page",
+   "title": "Đơn trình báo, nháp lần ba",
+   "site": "Chữ Linh, bìa hồ sơ ố vàng",
+   "style": {
+    "hand": "linh",
+    "written": true,
+    "head": {
+     "title": "ĐƠN TRÌNH BÁO",
+     "to": "Kính gửi: Công an Phường Bảy"
+    },
+    "signs": [
+     {
+      "role": "Người trình báo",
+      "hand": "linh"
+     }
+    ]
+   },
+   "after": "mo_tu",
+   "lines": [
+    {
+     "t": "Tôi tên Trần Ngọc Linh, sinh viên năm nhất, khóa 44."
+    },
+    {
+     "t": "Người tôi trình báo: ……………………………………"
+    },
+    {
+     "t": "Chúng tôi quen nhau từ nhỏ.",
+     "ink": "struck"
+    },
+    {
+     "t": "Người này không bao giờ lớn tiếng. Vì vậy tôi rất khó giải thích."
+    },
+    {
+     "t": "Tôi đã đổi số nhiều lần. Người này dùng mười một số khác nhau."
+    },
+    {
+     "t": "Nhà mạng trả lời: các số đó chung một lô, giao cho tiệm tạp hoá ở Phường Bảy."
+    },
+    {
+     "t": "Người này biết giờ tôi học, giờ tôi tan ca, và tìm ra nhà mới của mẹ tôi sau mười bốn ngày."
+    },
+    {
+     "t": "Tôi không muốn bạn ấy bị bắt.",
+     "ink": "struck"
+    },
+    {
+     "t": "Tôi chỉ muốn được ngủ."
+    },
+    {
+     "t": "Chừng nào nộp mới điền. Mẹ thương nó.",
+     "side": "margin"
+    }
+   ]
+  },
+  {
+   "id": "tin_in",
+   "kind": "print",
+   "title": "Xấp tin nhắn in ra",
+   "site": "Linh đánh số từng số máy",
+   "style": {
+    "form": "kim",
+    "margin": "linh",
+    "hand": "linh"
+   },
+   "after": "mo_tu",
+   "mark": "xong_quan",
+   "lines": [
+    {
+     "t": "số 1 · 0452 113 018 · T5 14/2 18:20\nĐứng ngoài nè, ra lấy áo mưa đi."
+    },
+    {
+     "t": "số 2 · 0452 113 025 · T6 1/3 23:06\nĂn gì chưa."
+    },
+    {
+     "t": "số 3 · 0452 113 031 · T2 11/3 23:04\nHỏi cô chủ rồi, bà còn dọn quán."
+    },
+    {
+     "t": "số 4 · 0452 113 037 · CN 24/3 21:10\nGiận cũng được, tới nhà nhớ nhắn."
+    },
+    {
+     "t": "số 6 · 0452 113 058 · T4 17/4 06:55\nNay bà học cô Nga. Phòng đó lạnh, đem áo khoác."
+    },
+    {
+     "t": "số 9 · 0452 113 079 · T7 18/5 23:15\nCó anh kia đi theo bà. Tui chào ảnh rồi, đừng sợ."
+    },
+    {
+     "t": "số 11 · 0452 113 102 · T3 4/6 20:00\nTui có làm gì bà đâu."
+    },
+    {
+     "t": "Sau mỗi tin là một tin nữa. Chỉ có hai dấu chấm.",
+     "side": "margin"
+    }
+   ]
+  },
+  {
+   "id": "phieu_hoi",
+   "kind": "notes",
+   "title": "Hộp phiếu hỏi cuối giờ",
+   "site": "Cô Nga giữ theo năm",
+   "style": {
+    "form": "phieu",
+    "hand": "linh",
+    "written": true,
+    "margin": "nga"
+   },
+   "lines": [
+    {
+     "t": "17/4/2019 · Môn này có điểm chuyên cần không cô?",
+     "hand": "vy"
+    },
+    {
+     "t": "17/4/2019 · Nếu một người cứ làm khổ mình mà họ thật lòng không nghĩ mình sai, thì nói sao cho họ hiểu?"
+    },
+    {
+     "t": "24/4/2019 · Nhưng đường nào con đi thì bạn ấy cũng đã biết."
+    },
+    {
+     "t": "24/4/2019 · Làm sao để một người chịu nghe mình nói một lần cho hết?",
+     "hand": "khai"
+    },
+    {
+     "t": "Hai phiếu 24/4 lấy từ cùng một dãy bàn.",
+     "side": "margin"
+    },
+    {
+     "t": "2/5/2019 · Cô ơi quên thiệt với giả bộ quên khác nhau chỗ nào?"
+    }
+   ]
+  },
+  {
+   "id": "the_muon",
+   "kind": "web",
+   "title": "Sách quá hạn chưa trả",
+   "site": "Thư viện Đại học Sư phạm",
+   "after": "xong_quan",
+   "find": [
+    "thư viện",
+    "quá hạn",
+    "mượn sách",
+    "sách",
+    "tâm lý",
+    "tâm lý học",
+    "TL-0417",
+    "TL 0417",
+    "linh"
+   ],
+   "lines": [
+    {
+     "t": "VH-1102 · Tuyển tập truyện ngắn · hạn 20/5/2019 · đã đền"
+    },
+    {
+     "t": "TL-0417 · Tâm lý học đại cương · mượn 2/5/2019 · thẻ Trần Ngọc Linh · chưa trả"
+    },
+    {
+     "t": "GD-0093 · Giáo dục học · hạn 1/6/2019 · đã trả"
+    },
+    {
+     "t": "“Ghi chú: gia đình báo không tìm thấy sách TL-0417 trong đồ để lại.”"
+    }
+   ]
+  },
+  {
+   "id": "sach_tamly",
+   "kind": "page",
+   "title": "Tâm lý học đại cương",
+   "site": "Sách cũ, mất bìa",
+   "style": {
+    "form": "sach"
+   },
+   "lines": [
+    {
+     "t": "Trang lót có miếng giấy trắng dán đè lên một con dấu tròn."
+    },
+    {
+     "t": "Nhãn gáy, mực gần phai: TL-0417."
+    },
+    {
+     "t": "Trang 212 gạch chân: “Người bám theo thường tin là mình đang giữ cho người kia được yên.”"
+    },
+    {
+     "t": "Kẹp giữa trang 212 và 213: một tờ giấy dầu gói đồ ăn, gấp vuông."
+    }
+   ]
+  },
+  {
+   "id": "bai_1",
+   "kind": "post",
+   "title": "Bài 1",
+   "site": "Tâm sự Sư phạm · ẩn danh · T6 8/2/2019 23:40",
+   "own": true,
+   "after": "xong_nga",
+   "lines": [
+    {
+     "t": "Mình không ghét bạn ấy. Mình chỉ kể lại."
+    },
+    {
+     "t": "Lớp Văn khóa 44, cột nơ trắng, làm thêm ở quán nước gần cổng."
+    },
+    {
+     "t": "Có một người chờ bạn ấy, chờ rất lâu, còn bạn ấy thì đi với người khác."
+    }
+   ]
+  },
+  {
+   "id": "bai_2",
+   "kind": "post",
+   "title": "Bài 2",
+   "site": "Tâm sự Sư phạm · ẩn danh · T6 22/2/2019 23:52",
+   "own": true,
+   "after": "xong_nga",
+   "lines": [
+    {
+     "t": "Công bằng mà nói, bạn ấy học giỏi."
+    },
+    {
+     "t": "Giỏi thì được mượn tiền không trả, được khóc trước, được người ta tin."
+    },
+    {
+     "t": "Học phí còn thiếu ba triệu hai."
+    }
+   ]
+  },
+  {
+   "id": "bai_3",
+   "kind": "post",
+   "title": "Bài 3",
+   "site": "Tâm sự Sư phạm · ẩn danh · T6 8/3/2019 23:47",
+   "own": true,
+   "after": "xong_nga",
+   "lines": [
+    {
+     "t": "Mẹ bạn ấy bán chè, một mình nuôi con, chuyện đó đáng thương thiệt."
+    },
+    {
+     "t": "Thương mẹ thì phải khác, phải biết giữ mình, phải biết xấu hổ."
+    },
+    {
+     "t": "Bạn ấy sợ nhất là người ta biết nhà bạn ấy nghèo.."
+    }
+   ]
+  },
+  {
+   "id": "bai_4",
+   "kind": "post",
+   "title": "Bài 4",
+   "site": "Tâm sự Sư phạm · ẩn danh · T6 22/3/2019 23:45",
+   "own": true,
+   "after": "xong_nga",
+   "lines": [
+    {
+     "t": "Ai cũng có lúc yếu lòng, mình hiểu."
+    },
+    {
+     "t": "Nhưng chiều nào cũng vô phòng thầy cố vấn, đóng cửa, thì yếu lòng hơi nhiều."
+    },
+    {
+     "t": "Mất việc cũng đừng trách ai."
+    }
+   ]
+  },
+  {
+   "id": "tap_duc",
+   "kind": "page",
+   "title": "Cuốn tập quăn của Đức",
+   "site": "Truyện viết hồi lớp Mười một",
+   "style": {
+    "form": "vo",
+    "hand": "duc",
+    "written": true,
+    "margin": "nga"
+   },
+   "lines": [
+    {
+     "t": "Ông thầy không xấu. Ông chỉ dạy tụi tôi im lặng, dạy rất kỹ, dạy tới lúc không đứa nào khóc ra tiếng."
+    },
+    {
+     "t": "Nói cho công bằng, thằng đó có thương mẹ. Thương thì phải về, phải gọi, phải biết mắc cỡ."
+    },
+    {
+     "t": "Đêm nào cũng có một người chờ, chờ rất lâu, còn đèn thì tắt trước."
+    },
+    {
+     "t": "Cô chấm: Văn có giọng. Dấu câu sạch, không dư một chấm.",
+     "side": "margin"
+    }
+   ]
+  },
+  {
+   "id": "so_sim",
+   "kind": "ledger",
+   "title": "Sổ bán sim, tạp hoá đầu hẻm",
+   "site": "Lô 0452 113, năm 2019",
+   "style": {
+    "form": "so dau",
+    "hand": "chin",
+    "written": true
+   },
+   "after": "mo_so_sim",
+   "lines": [
+    {
+     "t": "9/1 · 018 · thằng nhỏ nón đen. Trả tiền lẻ, xếp cùng một chiều"
+    },
+    {
+     "t": "28/2 · 025 · nón đen. Mua thêm hai ổ mì"
+    },
+    {
+     "t": "9/3 · 031 · thằng mắt kiếng, nói mua giùm bạn"
+    },
+    {
+     "t": "20/3 · 037, 044 · nón đen"
+    },
+    {
+     "t": "12/5 · 079 · nón đen. Hỏi keo dán đồng hồ"
+    },
+    {
+     "t": "2/6 · 102 · nón đen. Bữa nay không nói gì"
+    }
+   ]
+  },
+  {
+   "id": "so_truc",
+   "kind": "ledger",
+   "title": "Sổ trực ký túc xá, tầng 3",
+   "site": "Thứ Sáu 7/6/2019",
+   "mark": "coi_so_truc",
+   "style": {
+    "hand": "duc",
+    "written": false,
+    "cols": [
+     "Giờ",
+     "Việc trong ca"
+    ],
+    "widths": "110px 1fr",
+    "head": {
+     "org": [
+      "ĐẠI HỌC SƯ PHẠM",
+      "BAN QUẢN LÝ KÝ TÚC XÁ"
+     ],
+     "no": "Mẫu: 04/KTX",
+     "title": "SỔ TRỰC",
+     "sub": "Tầng 3 · Thứ Sáu, ngày 07 tháng 6 năm 2019"
+    },
+    "signs": [
+     {
+      "role": "NGƯỜI TRỰC",
+      "hand": "duc",
+      "mark": "Đức"
+     },
+     {
+      "role": "TRƯỞNG BAN",
+      "name": "",
+      "hand": "nga",
+      "mark": "Hg",
+      "seal": "BAN QUẢN LÝ KÝ TÚC XÁ • SƯ PHẠM • "
+     }
+    ]
+   },
+   "after": "xong_nga",
+   "lines": [
+    {
+     "t": "18:00 · {Đức nhận ca.}"
+    },
+    {
+     "t": "22:30 · {Điểm danh đủ.}"
+    },
+    {
+     "t": "23:50 · {Máy bàn reo. Có người xin gặp Đức, không xưng tên. Đức nghe chừng nửa phút.}",
+     "hand": "nga"
+    },
+    {
+     "t": "23:55 · {Đức xin nước uống. Tay run.}",
+     "hand": "nga"
+    },
+    {
+     "t": "06:00 · {T7 8/6. Đức giao ca.}"
+    }
+   ]
+  },
+  {
+   "id": "khai_tu",
+   "kind": "print",
+   "title": "Trích lục khai tử",
+   "site": "Cô Hạnh đưa bản sao",
+   "own": true,
+   "after": "dieu_tra",
+   "style": {
+    "hand": "ho_tich",
+    "head": {
+     "org": [
+      "ỦY BAN NHÂN DÂN",
+      "PHƯỜNG BẢY"
+     ],
+     "no": "Số: …/TLKT-BS",
+     "date": "Phường Bảy, ngày 11 tháng 6 năm 2019",
+     "title": "TRÍCH LỤC KHAI TỬ",
+     "sub": "(Bản sao)"
+    },
+    "signs": [
+     {
+      "role": "NGƯỜI KÝ TRÍCH LỤC",
+      "note": "(Ký, ghi rõ họ tên, chức vụ, đóng dấu)",
+      "hand": "quan",
+      "mark": "Vân",
+      "name": "",
+      "seal": "UBND PHƯỜNG BẢY • TƯ PHÁP HỘ TỊCH • "
+     }
+    ]
+   },
+   "lines": [
+    {
+     "t": "Họ, chữ đệm, tên người chết: {TRẦN NGỌC LINH}"
+    },
+    {
+     "t": "Giới tính: {Nữ}.   Dân tộc: {Kinh}.   Quốc tịch: {Việt Nam}"
+    },
+    {
+     "t": "Đã chết vào lúc: {khoảng 22 giờ đến 24 giờ, ngày 07 tháng 6 năm 2019}"
+    },
+    {
+     "t": "Nơi chết: {Phòng số 2, nhà trọ khu phố 4, Phường Bảy}"
+    },
+    {
+     "t": "Nguyên nhân chết: {Ngạt, do treo cổ}"
+    },
+    {
+     "t": "Người đi khai tử: {Lê Thị Hạnh}.   Quan hệ: {Mẹ}"
+    }
+   ]
+  },
+  {
+   "id": "hop_dong",
+   "kind": "print",
+   "title": "Hợp đồng thuê phòng số 2",
+   "site": "Bà Sáu cất trong hộp bánh",
+   "style": {
+    "hand": "linh",
+    "margin": "sau",
+    "head": {
+     "title": "HỢP ĐỒNG THUÊ PHÒNG TRỌ"
+    },
+    "signs": [
+     {
+      "role": "BÊN A",
+      "hand": "sau",
+      "mark": "Sáu",
+      "name": "Nguyễn Thị Sáu"
+     },
+     {
+      "role": "BÊN B",
+      "hand": "linh",
+      "mark": "Linh",
+      "name": "Trần Ngọc Linh"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "t": "Hôm nay, ngày {01} tháng {4} năm {2019}, tại nhà trọ bà Sáu, hai bên gồm có:"
+    },
+    {
+     "t": "BÊN A (bên cho thuê): Bà {Nguyễn Thị Sáu}, chủ nhà trọ."
+    },
+    {
+     "t": "BÊN B (bên thuê): {Trần Ngọc Linh}. Nghề nghiệp: {sinh viên}."
+    },
+    {
+     "t": "Người liên hệ khi cần: {(để trống được không cô?)}"
+    },
+    {
+     "t": "Điều 1. Bên A cho Bên B thuê phòng số {2}, giá {1.200.000} đồng một tháng, cọc {500.000} đồng."
+    },
+    {
+     "t": "Điều 2. Khách tới thăm phải ghi tên vào sổ. Không tiếp khách sau 22 giờ."
+    },
+    {
+     "t": "Điều 3. Chìa khóa phòng gồm {02} chiếc: Bên B giữ {01}, Bên A giữ {01}. Không tự ý đánh thêm."
+    },
+    {
+     "t": "Điều 4. Thỏa thuận khác: {Con xin đổi ổ khóa mới, tiền con tự trả.}"
+    },
+    {
+     "t": "14/5 nó hỏi có ai mượn chìa của tui không. Đâu có ai.",
+     "side": "margin"
+    },
+    {
+     "t": "Tháng Sáu nó đóng trước rồi. Tiền cọc tui gửi lại má nó.",
+     "side": "margin"
+    }
+   ]
+  },
+  {
+   "id": "soi_day",
+   "kind": "photo",
+   "title": "Khúc dây bà Sáu giữ",
+   "site": "Trong hộp bánh, gói bằng giấy báo",
+   "own": true,
+   "after": "gap_sau",
+   "size": [
+    640,
+    360
+   ],
+   "style": {
+    "image": "ho_so/soi_day.webp"
+   },
+   "lines": [
+    {
+     "t": "Dây dù xanh, loại cột thùng sách. Hai đầu cắt bằng kéo.",
+     "spot": [
+      300,
+      176,
+      52
+     ]
+    },
+    {
+     "t": "Cái nút vẫn còn nguyên. Quấn ba vòng, không thấy đầu dây nằm đâu.",
+     "spot": [
+      336,
+      214,
+      40
+     ]
+    },
+    {
+     "t": "Miếng giấy, chữ bà Sáu: “Ghế trong gầm bàn. Ai đẩy vô?”",
+     "spot": [
+      128,
+      92,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "so_khach",
+   "kind": "print",
+   "title": "Sổ khách tới thăm",
+   "site": "Ai vô cũng phải tự ghi",
+   "mark": "so_khach",
+   "style": {
+    "hand": "sau",
+    "margin": "sau",
+    "cols": [
+     "Ngày",
+     "Giờ tới",
+     "Phòng",
+     "Khách ghi tên",
+     "Giờ về"
+    ],
+    "widths": "1.1fr .9fr .7fr 2fr .8fr",
+    "head": {
+     "org": [
+      "NHÀ TRỌ BÀ SÁU",
+      "KHU PHỐ 4, PHƯỜNG BẢY"
+     ],
+     "title": "SỔ THEO DÕI KHÁCH",
+     "sub": "Tháng 5, tháng 6 năm 2019"
+    }
+   },
+   "lines": [
+    {
+     "t": "{T7 4/5} · {19:05} · {2} · {Vy, bạn học} · {20:30}",
+     "hand": "vy"
+    },
+    {
+     "t": "{CN 19/5} · {09:10} · {4} · {Tuấn, em ruột} · {11:00}",
+     "hand": "minh"
+    },
+    {
+     "t": "{T4 22/5} · {18:40} · {1} · {Dì Út} · {19:15}",
+     "hand": "thao"
+    },
+    {
+     "t": "{T6 7/6} · {18:50} · {2} · {An, bạn học} · ",
+     "hand": "khai"
+    },
+    {
+     "t": "Cậu này ghi xong còn vuốt lại cái mép giấy.",
+     "side": "margin"
+    }
+   ]
+  },
+  {
+   "id": "trang_quat",
+   "kind": "web",
+   "title": "Quạt kêu lạch cạch ở nấc hai, sửa sao?",
+   "site": "Hỏi đáp điện máy",
+   "after": "dieu_tra",
+   "find": [
+    "quạt",
+    "minh",
+    "điện máy"
+   ],
+   "lines": [
+    {
+     "t": "Tra dầu cốt quạt. Kêu hoài thì đem tới Điện máy Minh, khu Đại học."
+    }
+   ]
+  },
+  {
+   "id": "trang_nut",
+   "kind": "web",
+   "title": "Sao đi ngang chỗ lạ mà thấy quen?",
+   "site": "Góc tâm lý",
+   "after": "dieu_tra",
+   "find": [
+    "ký ức",
+    "quên",
+    "mất trí nhớ",
+    "trí nhớ",
+    "mơ",
+    "tâm lý"
+   ],
+   "lines": [
+    {
+     "t": "Ai cũng có lúc vậy, thường do thiếu ngủ."
+    },
+    {
+     "t": "Nếu bạn biết trước sau khúc quẹo có gì thì nên hỏi lại mình đã tới đó chưa."
+    }
+   ]
+  },
+  {
+   "id": "trang_so",
+   "kind": "web",
+   "title": "Số lạ nhá máy lúc 23 giờ là ai?",
+   "site": "Diễn đàn số lạ",
+   "after": "gap_loan",
+   "find": [
+    "0452",
+    "0452 113",
+    "0452 113 018",
+    "0452 113 025",
+    "0452 113 031",
+    "số lạ",
+    "sim"
+   ],
+   "lines": [
+    {
+     "t": "Đầu 0452 113 là sim lô, bán ở tiệm tạp hoá, không cần giấy tờ."
+    },
+    {
+     "t": "Lô đó khóa hết từ 2020."
+    }
+   ]
+  }
+ ],
+ "hands": {
+  "linh": {
+   "size": 1,
+   "slant": 0.3,
+   "wide": 0.95,
+   "wobble": 0.05,
+   "pen": 0.15,
+   "round": 1.15,
+   "tall": 1.05,
+   "bar": 1,
+   "loop": true,
+   "ink": "#2b3f8c"
+  },
+  "toi": {
+   "size": 0.98,
+   "slant": 0,
+   "wide": 0.78,
+   "gap": 0.14,
+   "wobble": 0.035,
+   "pen": 0.181,
+   "round": 0.75,
+   "tall": 0.8,
+   "bar": 2,
+   "loop": false,
+   "drift": 0.01,
+   "ink": "#26262e"
+  },
+  "khai": {
+   "size": 0.98,
+   "slant": 0,
+   "wide": 0.78,
+   "gap": 0.14,
+   "wobble": 0.035,
+   "pen": 0.181,
+   "round": 0.75,
+   "tall": 0.8,
+   "bar": 2,
+   "loop": false,
+   "drift": 0.01,
+   "ink": "#26262e"
+  },
+  "duc": {
+   "size": 0.92,
+   "slant": 0.12,
+   "wide": 0.92,
+   "gap": 0.05,
+   "wobble": 0.02,
+   "pen": 0.143,
+   "round": 1.05,
+   "tall": 1.12,
+   "bar": 0.9,
+   "loop": true,
+   "drift": 0.01,
+   "ink": "#1f2f6a"
+  },
+  "loan": {
+   "size": 1.05,
+   "slant": 0.22,
+   "wide": 1.12,
+   "gap": 0.02,
+   "wobble": 0.07,
+   "pen": 0.181,
+   "round": 1.3,
+   "tall": 1.1,
+   "bar": 1.2,
+   "loop": true,
+   "ink": "#3a2a6a"
+  },
+  "hau": {
+   "size": 1,
+   "slant": -0.12,
+   "wide": 1.05,
+   "gap": 0.1,
+   "wobble": 0.15,
+   "pen": 0.226,
+   "round": 0.5,
+   "tall": 0.85,
+   "bar": 1.3,
+   "loop": false,
+   "drift": 0.12,
+   "ink": "#1d1d24"
+  },
+  "chin": {
+   "size": 1.02,
+   "slant": 0.06,
+   "wide": 1.1,
+   "gap": 0.08,
+   "wobble": 0.12,
+   "pen": 0.196,
+   "round": 1,
+   "tall": 0.9,
+   "bar": 1,
+   "loop": true,
+   "drift": 0.09,
+   "ink": "#23408c"
+  },
+  "sau": {
+   "size": 1.12,
+   "slant": 0.1,
+   "wide": 1.15,
+   "gap": 0.12,
+   "wobble": 0.2,
+   "pen": 0.196,
+   "round": 0.9,
+   "tall": 0.95,
+   "bar": 1.2,
+   "loop": true,
+   "drift": 0.14,
+   "ink": "#23408c"
+  },
+  "nga": {
+   "size": 0.92,
+   "slant": 0.38,
+   "wide": 0.85,
+   "gap": 0.03,
+   "wobble": 0.04,
+   "pen": 0.15,
+   "round": 1.2,
+   "tall": 1.15,
+   "bar": 1.1,
+   "loop": true,
+   "ink": "#a8322a"
+  },
+  "ho_tich": {
+   "size": 0.94,
+   "slant": 0.34,
+   "wide": 0.9,
+   "gap": 0.04,
+   "wobble": 0.03,
+   "pen": 0.15,
+   "round": 1.15,
+   "tall": 1.1,
+   "bar": 1.1,
+   "loop": true,
+   "ink": "#1f2a52"
+  },
+  "vy": {
+   "size": 0.95,
+   "slant": -0.05,
+   "wide": 1.12,
+   "gap": 0.1,
+   "wobble": 0.05,
+   "pen": 0.166,
+   "round": 1.4,
+   "tall": 0.75,
+   "bar": 0.9,
+   "loop": true,
+   "ink": "#5a3a8a"
+  },
+  "thao": {
+   "size": 1,
+   "slant": 0.18,
+   "wide": 1,
+   "gap": 0.06,
+   "wobble": 0.1,
+   "pen": 0.181,
+   "round": 1.1,
+   "tall": 0.95,
+   "bar": 1,
+   "loop": true,
+   "ink": "#23408c"
+  },
+  "minh": {
+   "size": 1,
+   "slant": 0.24,
+   "wide": 1,
+   "gap": 0.08,
+   "wobble": 0.09,
+   "pen": 0.196,
+   "round": 0.8,
+   "tall": 1,
+   "bar": 1.1,
+   "loop": false,
+   "ink": "#1d1d24"
+  },
+  "quan": {
+   "size": 0.95,
+   "slant": 0.5,
+   "wide": 0.8,
+   "gap": 0,
+   "wobble": 0.06,
+   "pen": 0.166,
+   "round": 1.2,
+   "tall": 1.25,
+   "bar": 1.5,
+   "loop": true,
+   "ink": "#1f2f6a"
+  }
+ },
+ "voices": {
+  "minh": "Minh nói",
+  "minh_trong": "Minh nói, trong tiệm",
+  "theo_vy": "Ảnh chụp lúc theo Vy",
+  "vy": "Vy nói",
+  "loan": "Cô Loan nói",
+  "hau": "Hậu nói",
+  "goi_thao": "Gọi cho Thảo",
+  "thao": "Thảo nói",
+  "quan": "Thầy Quân nói",
+  "nga": "Cô Nga nói",
+  "co_chin": "Tiệm tạp hoá",
+  "duc": "Đức nói",
+  "sau": "Bà Sáu nói",
+  "bun": "Cô bán bún nói",
+  "tu": "Bà Tư nói",
+  "an_ke": "An kể",
+  "me": "Mẹ nói"
+ },
+ "steps": [
+  {
+   "mark": "xong_minh",
+   "after": "gap_minh",
+   "from": [
+    "minh",
+    "so_linh",
+    "tin_minh"
+   ]
+  },
+  {
+   "mark": "xong_vy",
+   "after": "gap_vy",
+   "from": [
+    "vy",
+    "ghi_am"
+   ]
+  },
+  {
+   "mark": "xong_loan",
+   "after": "gap_loan",
+   "from": [
+    "so_xanh",
+    "loan",
+    "cham_cong"
+   ]
+  }
+ ],
+ "tags": [
+  "cùng một người",
+  "cùng một lúc",
+  "nói khác nhau",
+  "chưa hiểu"
+ ],
+ "asks": [
+  {
+   "id": "hau",
+   "after": "gap_hau",
+   "until": "xong_duc",
+   "ask": "Hậu kể hết chưa?",
+   "options": [
+    "Kể hết rồi",
+    "Còn giấu",
+    "Chưa dám nói"
+   ],
+   "mark": "xong_hau"
+  },
+  {
+   "id": "vy_ngoi",
+   "after": "gap_vy",
+   "until": "xong_duc",
+   "ask": "Vy bỏ chỗ ngồi vì cái gì?",
+   "options": [
+    "Tin mấy bài đăng",
+    "Sợ bị vạ lây",
+    "Có người biểu",
+    "Chưa dám nói"
+   ]
+  },
+  {
+   "id": "dau_hem",
+   "after": "gap_hau",
+   "until": "xong_ngankeo",
+   "ask": "Người đứng đầu hẻm là gì của Linh?",
+   "options": [
+    "Người lạ",
+    "Khách của quán",
+    "Người quen lâu năm",
+    "Chưa dám nói"
+   ]
+  },
+  {
+   "id": "an_mang",
+   "after": "gap_thao",
+   "until": "xong_ngankeo",
+   "ask": "Linh tự làm?",
+   "options": [
+    "Tự làm",
+    "Bị dồn tới đó",
+    "Có người làm",
+    "Chưa dám nói"
+   ],
+   "mark": "xong_thao"
+  },
+  {
+   "id": "ai_viet",
+   "after": "xong_nga",
+   "until": "xong_duc",
+   "ask": "Bốn bài đăng, ai viết?",
+   "options": [
+    "Vy",
+    "Minh",
+    "Hậu",
+    "Thầy Quân",
+    "Người chưa gặp",
+    "Nhiều người"
+   ]
+  },
+  {
+   "id": "hai_nguoi",
+   "after": "xong_duc",
+   "until": "xong_ngankeo",
+   "ask": "Người viết bài với người nhắn tin là một hay hai?",
+   "options": [
+    "Một",
+    "Hai",
+    "Chưa dám nói"
+   ]
+  },
+  {
+   "id": "cai_nut",
+   "after": "gap_sau",
+   "until": "xong_ngankeo",
+   "ask": "Cái nút đó, ai cột?",
+   "options": [
+    "Linh",
+    "Hậu",
+    "Minh",
+    "Thầy Quân",
+    "Bà Sáu",
+    "Chưa biết tên"
+   ]
+  },
+  {
+   "id": "ai_den",
+   "after": "gap_sau",
+   "until": "xong_ngankeo",
+   "ask": "Tối 7/6, ai ngồi trong phòng số 2?",
+   "options": [
+    "Minh",
+    "Hậu",
+    "Thầy Quân",
+    "Thảo",
+    "Vy",
+    "Chưa biết tên"
+   ],
+   "mark": "xong_tro"
+  }
+ ],
+ "grid": {
+  "after": "gap_loan",
+  "title": "Ai?",
+  "cols": [
+   "Minh",
+   "Vy",
+   "Hậu",
+   "Thảo",
+   "Thầy Quân",
+   "Cô Loan",
+   "Bà Sáu"
+  ],
+  "rows": [
+   "Biết chỗ ở của Linh",
+   "Biết giờ tan ca",
+   "Quen từ nhỏ",
+   "Gầy, đội nón",
+   "Tối 7/6 ở chỗ khác"
+  ]
+ },
+ "names": [
+  "khai",
+  "khải",
+  "toi",
+  "minh khai",
+  "nguyen khai",
+  "tui",
+  "tao"
+ ],
+ "numbers": [
+  {
+   "number": "0458220746",
+   "after": "gap_hau",
+   "until": "hen_thao",
+   "talk": "goi_thao"
+  },
+  {
+   "number": "0458220746",
+   "say": "Thảo: Thứ Bảy nha anh. Em ở ghế chờ."
+  },
+  {
+   "number": "0452113018",
+   "say": "Thuê bao này đã ngưng sử dụng."
+  },
+  {
+   "number": "0452113025",
+   "say": "Thuê bao này đã ngưng sử dụng."
+  },
+  {
+   "number": "0452113031",
+   "say": "Thuê bao này đã ngưng sử dụng."
+  },
+  {
+   "number": "0452113037",
+   "say": "Thuê bao này đã ngưng sử dụng."
+  },
+  {
+   "number": "0452113044",
+   "say": "Thuê bao này đã ngưng sử dụng."
+  },
+  {
+   "number": "0452113058",
+   "say": "Thuê bao này đã ngưng sử dụng."
+  },
+  {
+   "number": "0452113079",
+   "say": "Thuê bao này đã ngưng sử dụng."
+  },
+  {
+   "number": "0452113102",
+   "say": "Thuê bao này đã ngưng sử dụng."
+  }
+ ],
+ "blame": {
+  "after": "xong_minh",
+  "who": [
+   {
+    "id": "minh",
+    "name": "Minh"
+   },
+   {
+    "id": "vy",
+    "name": "Vy",
+    "after": "gap_vy"
+   },
+   {
+    "id": "loan",
+    "name": "Cô Loan",
+    "after": "gap_loan"
+   },
+   {
+    "id": "hau",
+    "name": "Hậu",
+    "after": "gap_hau"
+   },
+   {
+    "id": "quan",
+    "name": "Thầy Quân",
+    "after": "mo_tu"
+   }
+  ],
+  "when": [
+   "7/6 · chừng 8 giờ tối",
+   "7/6 · chừng 11 giờ đêm",
+   "7/6 · gần nửa đêm",
+   "8/6 · sáng sớm"
+  ],
+  "ways": [
+   {
+    "id": "rieng",
+    "name": "Nói riêng"
+   },
+   {
+    "id": "truocmat",
+    "name": "Nói trước mặt cả đám",
+    "cost": 18
+   },
+   {
+    "id": "dang",
+    "name": "Đăng lên kênh",
+    "cost": 35
+   }
+  ]
+ },
+ "visits": [
+  {
+   "talk": "ngoi_lai",
+   "mark": "ngoi_lai",
+   "needs": [
+    "nhau"
+   ],
+   "until": "dieu_tra"
+  },
+  {
+   "talk": "thue_phong",
+   "mark": "thue_phong",
+   "needs": [
+    "xong_vy"
+   ],
+   "until": "gap_loan",
+   "set": "canh_tro_chieu"
+  },
+  {
+   "talk": "hat",
+   "mark": "hat",
+   "needs": [
+    "thue_phong"
+   ],
+   "until": "gap_hau",
+   "set": "canh_karaoke"
+  },
+  {
+   "talk": "dem_nam",
+   "mark": "dem_nam",
+   "needs": [
+    "hat"
+   ],
+   "until": "xong_hau",
+   "set": "canh_tro_dem"
+  },
+  {
+   "talk": "an_di",
+   "mark": "an_di",
+   "needs": [
+    "xong_hau"
+   ],
+   "until": "gap_thao",
+   "set": "canh_tro_sang"
+  },
+  {
+   "talk": "no_trang",
+   "mark": "no_trang",
+   "needs": [
+    "an_di"
+   ],
+   "until": "gap_thao",
+   "set": "canh_pho_dem"
+  },
+  {
+   "talk": "an_ve",
+   "mark": "an_ve",
+   "needs": [
+    "an_di",
+    "gap_thao"
+   ]
+  },
+  {
+   "talk": "gia_ngu",
+   "mark": "gia_ngu",
+   "needs": [
+    "an_ve",
+    "xong_quan"
+   ],
+   "until": "pha_an",
+   "set": "canh_gia_ngu"
+  },
+  {
+   "talk": "go_vy",
+   "mark": "go_vy",
+   "needs": [
+    "xong_vy",
+    "xong_nga"
+   ],
+   "until": "buoc_vy_dang"
+  },
+  {
+   "talk": "pha_an",
+   "mark": "pha_an",
+   "needs": [
+    "xong_minh",
+    "tin_minh",
+    "xong_vy",
+    "xong_hau",
+    "xong_nga"
+   ]
+  },
+  {
+   "talk": "an_noi",
+   "mark": "an_noi",
+   "needs": [
+    "xong_tro",
+    "coi_vi"
+   ],
+   "set": "canh_noc"
+  }
+ ],
+ "nights": [
+  {
+   "id": "dem_1",
+   "after": "gap_hau",
+   "take": [
+    "tin_minh",
+    "loan",
+    "so_no",
+    "hau",
+    "so_xanh"
+   ]
+  },
+  {
+   "id": "dem_2",
+   "after": "xong_quan",
+   "take": [
+    "sach_tamly",
+    "the_muon",
+    "anh_quan",
+    "tin_in",
+    "so_sim",
+    "phieu_hoi"
+   ]
+  },
+  {
+   "id": "dem_3",
+   "after": "xong_duc",
+   "take": [
+    "so_khach",
+    "so_sim",
+    "sach_tamly",
+    "the_muon",
+    "so_truc",
+    "bai_3",
+    "don_nhap"
+   ]
+  }
+ ]
+}

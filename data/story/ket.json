@@ -1,0 +1,90 @@
+{
+ "wait": 9,
+ "lines": [
+  {
+   "text": "Bạn đã đi {walked} mét theo đường chỉ xanh.",
+   "need": "walked"
+  },
+  {
+   "text": "Không ai vẽ đường đó cho Khải. Chân nó nhớ.",
+   "need": "walked"
+  },
+  {
+   "text": "Bạn đã chọn {chosen} câu."
+  },
+  {
+   "text": "{swapped} câu, Khải nói ra câu khác.",
+   "need": "swapped"
+  },
+  {
+   "text": "{silent} lần, bạn để cho im lặng trả lời.",
+   "need": "silent"
+  },
+  {
+   "text": "Bạn đã thở giùm nó {breaths} lần.",
+   "need": "breaths"
+  },
+  {
+   "text": "Suốt mười hai năm, tối nào đứa này chưa nhắn “tới rồi” thì đứa kia chưa ngủ.",
+   "ket": "toi_nha mot_buoc cho_phai_toi"
+  },
+  {
+   "text": "Bữa nay, ai đang chờ bạn nhắn?",
+   "ket": "toi_nha mot_buoc cho_phai_toi"
+  },
+  {
+   "text": "Tới nhà nhớ nhắn.",
+   "last": true,
+   "ket": "toi_nha mot_buoc cho_phai_toi"
+  }
+ ],
+ "endings": [
+  {
+   "id": "do_duc",
+   "needs": [
+    "do_duc"
+   ],
+   "film": "ket_do_duc"
+  },
+  {
+   "id": "con_gian",
+   "needs": [
+    "dot_anh"
+   ],
+   "film": "ket_con_gian"
+  },
+  {
+   "id": "ve_mot_minh",
+   "needs": [
+    "di_trong_gian",
+    "gat_an"
+   ],
+   "film": "ket_ve_mot_minh",
+   "instead": "ket_nghia_trang"
+  },
+  {
+   "id": "ve_mot_minh",
+   "needs": [
+    "di_trong_gian",
+    "gat_an"
+   ],
+   "film": "ket_kho_mot_minh",
+   "instead": "ket_doi_mat"
+  },
+  {
+   "id": "cho_phai_toi",
+   "needs": [
+    "doi_duc",
+    "giu_anh"
+   ],
+   "film": "ket_cho_phai_toi"
+  },
+  {
+   "id": "mot_buoc",
+   "needs": [
+    "coi_vi"
+   ],
+   "film": "ket_mot_buoc"
+  }
+ ]
+}

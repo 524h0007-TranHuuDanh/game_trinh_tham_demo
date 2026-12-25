@@ -1,0 +1,26 @@
+{
+ "id": "duc_be",
+ "base": "duc",
+ "name": "Đức",
+ "height": 0.68,
+ "shape": {
+  "gender": 0,
+  "headSize": 1.4,
+  "legLength": 0.92,
+  "build": 1.12,
+  "neck": 0.8,
+  "bust": 0.5,
+  "hips": 0.85,
+  "buttocks": 0.85,
+  "waist": 1.15,
+  "belly": 1.1
+ },
+ "colors": {
+  "cloth": "#f4f2f1",
+  "clothShade": "#bdb6c4",
+  "shirt": "#f4f2f1",
+  "trousers": "#2f3a5c",
+  "trousersShade": "#1f2742"
+ },
+ "lines": []
+}

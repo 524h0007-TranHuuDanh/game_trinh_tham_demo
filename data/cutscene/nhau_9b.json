@@ -1,0 +1,467 @@
+{
+ "seconds": 20.74,
+ "map": "ban_nhau",
+ "lead": "detective_pho",
+ "start": [
+  1.15,
+  0
+ ],
+ "then": "phong_khai",
+ "back": true,
+ "done": "nhau",
+ "things": {
+  "lon": {
+   "shape": "can",
+   "size": [
+    6.4,
+    11.5,
+    6.4
+   ],
+   "color": "#9aa6ae",
+   "at": [
+    8.6,
+    5.4,
+    2.2
+   ],
+   "turn": [
+    0,
+    180,
+    -90
+   ],
+   "thumb": [
+    6,
+    3.6,
+    8.6
+   ]
+  }
+ },
+ "tracks": {
+  "turn": [
+   {
+    "t": 0,
+    "v": 0,
+    "ease": "hold"
+   }
+  ],
+  "watch": [
+   {
+    "t": 4.91,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 10.82,
+    "v": 1,
+    "ease": "hold"
+   }
+  ],
+  "gaze": [
+   {
+    "t": 4.91,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 10.82,
+    "v": 2,
+    "ease": "hold"
+   }
+  ],
+  "camera": [
+   {
+    "t": 0,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 0,
+    "v": [
+     0,
+     9,
+     2.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 4.91,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 8.62,
+    "v": [
+     -16,
+     9,
+     2.4
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 10.82,
+    "v": [
+     -16,
+     9,
+     2.4
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 13.04,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 15.84,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   }
+  ],
+  "aim": [
+   {
+    "t": 0,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 0,
+    "v": [
+     1.1,
+     0,
+     0.98
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 4.91,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 8.62,
+    "v": [
+     0.75,
+     0.72,
+     0.98
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 10.82,
+    "v": [
+     0.75,
+     0.72,
+     0.98
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 13.04,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 15.84,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   }
+  ],
+  "fade": [
+   {
+    "t": 17.84,
+    "v": 0,
+    "ease": "linear"
+   },
+   {
+    "t": 20.24,
+    "v": 1,
+    "ease": "linear"
+   }
+  ]
+ },
+ "poses": [
+  {
+   "t": 0,
+   "name": "Nhậu cầm lon"
+  },
+  {
+   "t": 13.04,
+   "name": "Nhậu cụng ly"
+  },
+  {
+   "t": 15.84,
+   "name": "Nhậu uống"
+  },
+  {
+   "t": 17.84,
+   "name": "Nhậu cầm lon"
+  }
+ ],
+ "events": [
+  {
+   "t": 0,
+   "hold": "lon"
+  },
+  {
+   "t": 0,
+   "say": "Tao chỉ muốn biết nó có ổn không. Thấy nó ổn là tao về. Mai đi."
+  },
+  {
+   "t": 4.56,
+   "hush": true
+  }
+ ],
+ "faces": [
+  {
+   "t": 0,
+   "face": "MIM_CUOI",
+   "amount": 0.6
+  },
+  {
+   "t": 0,
+   "face": "QUYET_TAM",
+   "amount": 0.85
+  },
+  {
+   "t": 13.04,
+   "face": "MIM_CUOI",
+   "amount": 0.85
+  },
+  {
+   "t": 15.84,
+   "face": "LIM_DIM",
+   "amount": 0.9
+  }
+ ],
+ "partner": {
+  "character": "an",
+  "at": [
+   -0.4,
+   -0.8
+  ],
+  "tracks": {
+   "turn": [
+    {
+     "t": 0,
+     "v": 48,
+     "ease": "hold"
+    }
+   ],
+   "watch": [
+    {
+     "t": 0,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 10.82,
+     "v": 1,
+     "ease": "hold"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "v": 0,
+     "ease": "hold"
+    },
+    {
+     "t": 10.82,
+     "v": 2,
+     "ease": "hold"
+    }
+   ]
+  },
+  "poses": [
+   {
+    "t": 0,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 4.91,
+    "name": "Nhậu vỗ đùi"
+   },
+   {
+    "t": 8.27,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 13.04,
+    "name": "Nhậu cụng ly"
+   },
+   {
+    "t": 15.84,
+    "name": "Nhậu uống"
+   },
+   {
+    "t": 17.84,
+    "name": "Nhậu cầm lon"
+   }
+  ],
+  "events": [
+   {
+    "t": 0,
+    "hold": "lon"
+   },
+   {
+    "t": 4.91,
+    "say": "MAI ĐI! Đứa nào trốn tao tới nhà lôi đầu."
+   },
+   {
+    "t": 8.27,
+    "hush": true
+   }
+  ],
+  "faces": [
+   {
+    "t": 0,
+    "face": "MIM_CUOI",
+    "amount": 0.6
+   },
+   {
+    "t": 4.91,
+    "face": "QUYET_TAM",
+    "amount": 0.85
+   },
+   {
+    "t": 15.84,
+    "face": "LIM_DIM",
+    "amount": 0.9
+   }
+  ]
+ },
+ "third": {
+  "character": "duc",
+  "at": [
+   -0.4,
+   0.8
+  ],
+  "tracks": {
+   "turn": [
+    {
+     "t": 0,
+     "v": -48,
+     "ease": "hold"
+    }
+   ],
+   "watch": [
+    {
+     "t": 0,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 4.91,
+     "v": 1,
+     "ease": "hold"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "v": 0,
+     "ease": "hold"
+    },
+    {
+     "t": 4.91,
+     "v": 1,
+     "ease": "hold"
+    }
+   ]
+  },
+  "poses": [
+   {
+    "t": 0,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 0,
+    "name": "Nhậu gục"
+   },
+   {
+    "t": 14.24,
+    "name": "Nhậu cụng ly"
+   },
+   {
+    "t": 15.84,
+    "name": "Nhậu uống"
+   },
+   {
+    "t": 17.84,
+    "name": "Nhậu cầm lon"
+   }
+  ],
+  "events": [
+   {
+    "t": 0,
+    "hold": "lon"
+   },
+   {
+    "t": 10.82,
+    "say": "…Ừ. Đi thì đi."
+   },
+   {
+    "t": 12.69,
+    "hush": true
+   }
+  ],
+  "faces": [
+   {
+    "t": 0,
+    "face": "MIM_CUOI",
+    "amount": 0.6
+   },
+   {
+    "t": 0,
+    "face": "MET_MOI",
+    "amount": 0.85
+   },
+   {
+    "t": 8.62,
+    "face": "RUNG_RUNG",
+    "amount": 0.85
+   },
+   {
+    "t": 10.82,
+    "face": "BUON",
+    "amount": 0.85
+   },
+   {
+    "t": 15.84,
+    "face": "LIM_DIM",
+    "amount": 0.9
+   }
+  ]
+ }
+}

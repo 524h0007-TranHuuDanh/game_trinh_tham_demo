@@ -1,0 +1,35 @@
+{
+ "mark": "",
+ "lines": [
+  {
+   "who": "Thầy Quân",
+   "text": "Em đủ bằng chứng thì ra phường.",
+   "need": "buoc_quan_rieng"
+  },
+  {
+   "who": "",
+   "text": "Thầy mở cửa, đứng đợi.",
+   "need": "buoc_quan_rieng"
+  },
+  {
+   "who": "",
+   "text": "Thầy Quân gọi bảo vệ. Không lớn tiếng.",
+   "need": "buoc_quan_truocmat"
+  },
+  {
+   "who": "Thầy Quân",
+   "text": "Mời mấy cậu này ra. Lần sau tới thì giữ lại.",
+   "need": "buoc_quan_truocmat"
+  },
+  {
+   "who": "",
+   "text": "Khoa ra thông báo. Trang trường khoá bình luận.",
+   "need": "buoc_quan_dang"
+  },
+  {
+   "who": "Cô Nga nhắn",
+   "text": "“Cậu có chắc không? Ổng có con đang học lớp Chín.”",
+   "need": "buoc_quan_dang"
+  }
+ ]
+}

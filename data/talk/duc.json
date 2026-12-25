@@ -1,0 +1,327 @@
+{
+ "mark": "xong_duc",
+ "lines": [
+  {
+   "who": "",
+   "text": "Đức đang rửa chén. Vòi nước mở lớn. An đứng dựa cửa bếp."
+  },
+  {
+   "who": "Đức",
+   "text": "Về rồi hả. Cơm còn trong nồi đó."
+  },
+  {
+   "show": [
+    {
+     "of": [
+      "bai_1",
+      "bai_2",
+      "bai_3",
+      "bai_4"
+     ],
+     "not": "dua_bai",
+     "lines": [
+      {
+       "text": "Đức liếc qua, rồi rửa lại cái chén vừa rửa xong.",
+       "mark": "dua_bai"
+      },
+      {
+       "who": "Đức",
+       "text": "Ờ, tao có đọc. Hồi đó cả trường đọc."
+      },
+      {
+       "who": "Đức",
+       "text": "Ai viết chẳng được. Câu ngắn thì đứa nào không viết được."
+      }
+     ]
+    },
+    {
+     "of": [
+      "bai_1",
+      "bai_2",
+      "bai_3",
+      "bai_4"
+     ],
+     "need": "dua_bai",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Mày đưa rồi. Rồi sao?"
+      }
+     ]
+    },
+    {
+     "of": [
+      "tap_duc"
+     ],
+     "not": "dua_bai",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Trời, mày còn giữ cuốn này. Dở ẹc."
+      },
+      {
+       "who": "",
+       "text": "Tay nó dừng lại dưới vòi nước."
+      }
+     ]
+    },
+    {
+     "of": [
+      "tap_duc"
+     ],
+     "need": "dua_bai",
+     "done": true,
+     "lines": [
+      {
+       "who": "",
+       "text": "Khải để hai thứ cạnh nhau trên bệ bếp. Không ai nói gì một lúc."
+      },
+      {
+       "who": "",
+       "text": "Cái chén tuột khỏi tay Đức, vỡ trong bồn."
+      },
+      {
+       "who": "",
+       "text": "An xách cổ áo Đức ấn vô tường, đúng cái kiểu năm lớp Bốn. Rồi nó khựng lại, và buông ra."
+      },
+      {
+       "who": "Đức",
+       "text": "Tao viết. Bốn bài. Bảy năm nay đêm nào tao cũng xóa lại một lần."
+      }
+     ]
+    },
+    {
+     "of": [
+      "tin_minh"
+     ],
+     "lines": [
+      {
+       "who": "",
+       "text": "Đức nhìn hai dấu chấm cuối câu rất lâu."
+      },
+      {
+       "who": "Đức",
+       "text": "…Ừ. Mấy tin gửi thằng sửa quạt là tao."
+      },
+      {
+       "who": "An",
+       "text": "Mày quen nó hồi nào?"
+      },
+      {
+       "who": "Đức",
+       "text": "Không quen. Tao chỉ cần nó đừng lại gần."
+      },
+      {
+       "who": "Đức",
+       "text": "Mấy tin khác thì đừng hỏi tao."
+      }
+     ]
+    },
+    {
+     "of": [
+      "so_sim"
+     ],
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Mắt kiếng thì cả phường này thiếu gì."
+      },
+      {
+       "who": "Đức",
+       "text": "…Tao có mua giùm một lần. Bạn nhờ thì mua."
+      },
+      {
+       "who": "An",
+       "text": "Bạn nào?"
+      },
+      {
+       "who": "",
+       "text": "Đức không trả lời. Nó nhìn Khải."
+      }
+     ]
+    },
+    {
+     "of": [
+      "so_truc"
+     ],
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Ai cho mày coi cái đó?"
+      },
+      {
+       "who": "An",
+       "text": "Ai gọi mày lúc mười một giờ năm mươi?"
+      },
+      {
+       "who": "Đức",
+       "text": "Nó không nói gì hết. Nó chỉ báo là về tới rồi."
+      }
+     ]
+    }
+   ],
+   "else": [
+    [
+     {
+      "who": "Đức",
+      "text": "Đưa tao coi cái này chi?"
+     }
+    ],
+    [
+     {
+      "who": "Đức",
+      "text": "Tao không biết. Mày lau giùm cái bàn đi."
+     }
+    ],
+    [
+     {
+      "who": "An",
+      "text": "Đưa thứ khác coi."
+     }
+    ]
+   ]
+  },
+  {
+   "who": "Đức",
+   "text": "Rồi. Giờ tao hỏi. Mày. Tối mùng bảy tháng Sáu, mày ở đâu?"
+  },
+  {
+   "choices": [
+    {
+     "text": "“Ở nhà.”",
+     "lines": [
+      {
+       "who": "Khải",
+       "text": "Tao ở nhà."
+      }
+     ]
+    },
+    {
+     "text": "“Tao không nhớ.”",
+     "lines": [],
+     "instead": "Tao ở nhà."
+    },
+    {
+     "text": "“Mày đừng có lảng.”",
+     "lines": [],
+     "instead": "Tao ở nhà."
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "An quay qua nhìn Khải, lâu hơn cần thiết."
+  },
+  {
+   "who": "Đức",
+   "text": "Đó. Giỏi vậy sao không điều tra cái đó?"
+  },
+  {
+   "who": "Khải",
+   "text": "Sao mày làm vậy?"
+  },
+  {
+   "who": "",
+   "text": "Đức nhìn nó rất lâu, và cái nhìn đó đổi dần, từ hối lỗi sang một thứ khác."
+  },
+  {
+   "who": "Đức",
+   "text": "Tao biết viết thôi. Mẹ nó bán chè, nó thiếu học phí bao nhiêu, nó sợ cái gì nhất… mấy cái đó tao đâu có biết."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Vậy ai nói cho mày?”",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Mày hỏi thiệt hả?"
+      },
+      {
+       "who": "Đức",
+       "text": "…Mày hỏi thiệt."
+      }
+     ]
+    },
+    {
+     "text": "“Mày đừng có kéo ai vô.”",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Được. Tao viết thì tao chịu."
+      },
+      {
+       "who": "Đức",
+       "text": "Mày quên đi. Mày quên giỏi lắm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Đức",
+   "text": "Mày ngừng đi. Tao xin mày. Tao mất việc, tao mất ngủ, tao nuốt cái này bảy năm…"
+  },
+  {
+   "choices": [
+    {
+     "text": "Dồn tiếp",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Được. Mày muốn tới cùng thì tao đi tới cùng.",
+       "mark": "don_duc"
+      }
+     ]
+    },
+    {
+     "text": "Tắt vòi nước, ngồi xuống nền bếp đợi",
+     "lines": [
+      {
+       "who": "",
+       "text": "Im rất lâu."
+      },
+      {
+       "who": "Đức",
+       "text": "…Mày không hỏi nữa hả."
+      },
+      {
+       "who": "Khải",
+       "text": "Chừng nào mày nói được thì nói."
+      },
+      {
+       "who": "",
+       "text": "Đức lau tay, cất dao lên giá, đủ năm cây.",
+       "mark": "doi_duc"
+      },
+      {
+       "who": "Đức",
+       "text": "Đừng mở cái ngăn đó một mình. Kêu tao."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Đức",
+   "text": "Tụi bây cứ đi tới cuối đi. Tới cuối thì có ba đứa mình ở đó, chớ có ai đâu."
+  },
+  {
+   "who": "",
+   "text": "An mở cửa. Đức đi ra, không lấy áo khoác."
+  },
+  {
+   "need": "don_duc",
+   "who": "",
+   "text": "Đi ngang giá dao, nó vuốt lại cho mấy cái cán thẳng hàng. Thiếu một cây."
+  },
+  {
+   "who": "",
+   "text": "An lượm từng miếng chén bể. Nó lượm rất kỹ, như sợ sót."
+  },
+  {
+   "who": "An",
+   "text": "Còn cái phòng trọ. Chưa ai vô lại đó."
+  }
+ ]
+}

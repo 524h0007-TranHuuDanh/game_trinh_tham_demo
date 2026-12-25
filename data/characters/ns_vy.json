@@ -1,0 +1,101 @@
+{
+  "base": "sau",
+  "id": "ns_vy",
+  "name": "Vy",
+  "shape": {
+    "build": 0.87,
+    "belly": 0.86,
+    "waist": 0.88,
+    "height": 0.95,
+    "hips": 0.98,
+    "headSize": 1.08
+  },
+  "wear": {
+    "trouserEase": 1.5,
+    "trouserFlare": 1.1
+  },
+  "colors": {
+    "cloth": "#e4e0da",
+    "clothShade": "#b7b0a6",
+    "shirt": "#e4e0da",
+    "trousers": "#2c2a36",
+    "trousersShade": "#1d1b25",
+    "trim": "#b7b0a6"
+  },
+  "headMesh": {
+    "hair": {
+      "wig": {
+        "colour": "#2c2226",
+        "shade": "#1d1619",
+        "shine": "#54444a",
+        "art": false
+      }
+    },
+    "gear": [
+      {
+        "rings": [
+          [
+            14,
+            7.8,
+            8.2,
+            -1.2
+          ],
+          [
+            7.25,
+            8.9,
+            9,
+            -1.4
+          ],
+          [
+            -0.8500000000000014,
+            8.7,
+            8.4,
+            -1.8
+          ],
+          [
+            -8.95,
+            8.1,
+            7,
+            -2.4
+          ],
+          [
+            -13,
+            6.6,
+            5.4,
+            -3
+          ]
+        ],
+        "span": 196,
+        "turn": 180,
+        "colour": "#2c2226",
+        "shade": "#1d1619",
+        "ink": "#17100f",
+        "over": 0
+      }
+    ]
+  },
+  "act": "CAM_MOT_TAY_XEM",
+  "holds": {
+    "right": {
+      "shape": "card",
+      "size": [
+        7,
+        14.5,
+        0.9
+      ],
+      "color": "#23232b",
+      "glow": "#7f8fc8",
+      "at": [
+        8.6,
+        2.1,
+        0.8
+      ],
+      "turn": [
+        0,
+        0,
+        -70
+      ]
+    }
+  },
+  "lines": []
+}

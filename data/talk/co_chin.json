@@ -1,0 +1,51 @@
+{
+ "mark": "mo_so_sim",
+ "lines": [
+  {
+   "who": "Cô chủ tiệm",
+   "text": "Mua gì em?"
+  },
+  {
+   "show": [
+    {
+     "of": [
+      "don_nhap:5",
+      "tin_in",
+      "so_xanh",
+      "tin_minh",
+      "trang_so"
+     ],
+     "done": true,
+     "lines": [
+      {
+       "who": "Cô chủ tiệm",
+       "text": "Số này lô của tiệm mình nè. Hồi đó má chồng chị còn, bả bán cái gì cũng ghi."
+      },
+      {
+       "who": "Cô chủ tiệm",
+       "text": "Chị mới về đây ba năm, chị đâu biết ai với ai."
+      },
+      {
+       "who": "",
+       "text": "Cô kéo dưới gầm quầy lên một cuốn tập bìa ố dầu, để đó cho coi."
+      }
+     ]
+    }
+   ],
+   "else": [
+    [
+     {
+      "who": "Cô chủ tiệm",
+      "text": "Cái này chị chịu. Có cái gì ghi số má không?"
+     }
+    ],
+    [
+     {
+      "who": "Cô chủ tiệm",
+      "text": "Thôi mua giùm chị gói mì đi."
+     }
+    ]
+   ]
+  }
+ ]
+}

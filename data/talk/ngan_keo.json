@@ -1,0 +1,161 @@
+{
+ "mark": "xong_ngankeo",
+ "lines": [
+  {
+   "who": "",
+   "text": "Cái điện thoại cũ nằm ngay ngắn, dây sạc quấn đúng ba vòng kế bên."
+  },
+  {
+   "choices": [
+    {
+     "text": "Cắm sạc",
+     "lines": [
+      {
+       "who": "",
+       "text": "Cái quạt kêu lạch cạch ở nấc số hai. Màn hình sáng."
+      }
+     ]
+    },
+    {
+     "text": "Đóng ngăn kéo lại",
+     "lines": [
+      {
+       "who": "",
+       "text": "Tay đóng được nửa chừng thì tự mở ra. Bàn tay nhớ. Nó cắm sạc. Màn hình sáng."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Linh · 18:02",
+   "text": "Qua đi. Nói lần cuối."
+  },
+  {
+   "who": "Tui · 18:05",
+   "text": "Ờ. Tui qua."
+  },
+  {
+   "who": "",
+   "text": "Mùi sữa. Nền gạch lạnh. Mấy thùng sách của Linh mới cột được một nửa.",
+   "cam": {
+    "vertigo": 0.35,
+    "hit": 0.3
+   }
+  },
+  {
+   "who": "Linh",
+   "text": "Ông về đi. Lần này tui không chờ ông nhắn nữa.",
+   "cam": {
+    "vertigo": 0.35
+   }
+  },
+  {
+   "who": "",
+   "text": "Cuộn dây cột thùng nằm kế bên. Tay nó cầm sợi dây từ lúc nào.",
+   "cam": {
+    "vertigo": 0.4,
+    "push": 0.15
+   }
+  },
+  {
+   "choices": [
+    {
+     "text": "nắm chặt",
+     "lines": [
+      {
+       "who": "",
+       "text": "Cái hất tay."
+      },
+      {
+       "who": "",
+       "text": "Hai bàn tay vẫn còn nắm."
+      }
+     ]
+    },
+    {
+     "text": "",
+     "lines": [
+      {
+       "who": "",
+       "text": "Bạn buông ra rồi."
+      },
+      {
+       "who": "",
+       "text": "Bảy năm trước thì không."
+      },
+      {
+       "who": "",
+       "text": "Cái hất tay."
+      }
+     ]
+    }
+   ],
+   "hold": 4,
+   "cam": {
+    "vertigo": 0.45,
+    "tilt": 5
+   }
+  },
+  {
+   "who": "",
+   "text": "Viên gạch mẻ góc cấn vô đầu gối.",
+   "cam": {
+    "tilt": 7,
+    "push": 0.3
+   }
+  },
+  {
+   "who": "",
+   "text": "Rồi im. Im tới mức nghe được cái quạt phòng bên.",
+   "cam": {
+    "tilt": 7,
+    "push": 0.36
+   }
+  },
+  {
+   "who": "",
+   "text": "Lúc đó trong phòng có thêm một người nữa. Người đó bình tĩnh lắm.",
+   "cam": {
+    "tilt": 3,
+    "push": 0.4
+   }
+  },
+  {
+   "who": "",
+   "text": "Người đó rửa hai cái ly, úp lên kệ. Gấp hai tờ giấy bánh mì cho vuông."
+  },
+  {
+   "who": "",
+   "text": "Người đó cột một cái nút, giấu đầu dây vô trong. Nút ba dạy, để giàn không sập."
+  },
+  {
+   "who": "",
+   "text": "Người đó làm cho căn phòng kể một chuyện khác."
+  },
+  {
+   "who": "",
+   "text": "Trước khi về, người đó đẩy cái ghế vô gầm bàn cho ngay. Quen tay."
+  },
+  {
+   "who": "Tui · 23:47",
+   "text": "Tui tới nhà rồi.",
+   "cam": {
+    "vertigo": 0.45,
+    "hit": 0.3
+   }
+  },
+  {
+   "who": "",
+   "text": "Tất cả về cùng một lúc, không thiếu một giây, đúng thứ tự."
+  },
+  {
+   "who": "",
+   "text": "Dưới cái điện thoại còn một chìa khóa nhỏ, buộc dây dù xanh. Cái nút không thấy đầu."
+  },
+  {
+   "who": "",
+   "text": "Dưới gầm cầu thang có một cánh cửa. Bảy năm ở đây, nó chưa từng hỏi cánh cửa đó để làm gì."
+  }
+ ]
+}

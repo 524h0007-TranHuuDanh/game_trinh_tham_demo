@@ -1,0 +1,6 @@
+build/
+shots/
+data/save/
+data/save_dev/
+.claude/settings.local.json
+*.log

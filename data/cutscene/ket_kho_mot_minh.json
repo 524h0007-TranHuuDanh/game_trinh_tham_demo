@@ -1,0 +1,31 @@
+{
+"seconds":34.544,"lead":"detective_pho","start":[0,0],"title":"Dưới gầm cầu thang","map":"kho_anh","then":"phong_khai","done":"xong_dung","back":true,
+"things":{"dao":{"shape":"card","size":[2.4,12,1.8],"at":[7.6,2.4,1],"turn":[90,52,0],"thumb":[6,3,5],"parts":[{"shape":"card","size":[2.6,12,1.9],"at":[0,0,0],"color":"#2a2024"},{"shape":"card","size":[4.6,15,0.4],"at":[0.6,13.5,0],"color":"#dfe7f0"},{"shape":"card","size":[3.4,4,0.4],"at":[0,22.5,0],"color":"#dfe7f0"},{"shape":"card","size":[1.8,3,0.4],"at":[-0.8,25.5,0],"color":"#e8eef6"}]}},
+"tracks":{
+ "place":[{"t":0,"v":[1.95,2.95,0],"ease":"hold"},{"t":7.024,"v":[1.95,2.95,0],"ease":"out"},{"t":7.524,"v":[2.3,2.35,0],"ease":"hold"}],
+ "turn":[{"t":0,"v":[180],"ease":"hold"},{"t":8.824,"v":[180],"ease":"inout"},{"t":9.124,"v":[40.601],"ease":"hold"}],
+ "fade":[{"t":0,"v":[1],"ease":"inout"},{"t":2.4,"v":[0],"ease":"hold"},{"t":31.544,"v":[0],"ease":"inout"},{"t":34.144,"v":[1],"ease":"hold"}],
+ "prop:kinh_2":[{"t":0,"v":[0,0,-4,0],"ease":"hold"}],
+ "prop:dao":[{"t":0,"v":[0,0,-4,0],"ease":"hold"}],
+ "mood":[{"t":0,"v":[0.6],"ease":"hold"}],
+ "impact":[{"t":7.024,"v":[0.8],"ease":"linear"},{"t":7.124,"v":[0.56],"ease":"linear"},{"t":7.294,"v":[0],"ease":"hold"}],
+ "rate":[{"t":7.024,"v":[0.2],"ease":"linear"},{"t":7.074,"v":[0.2],"ease":"linear"},{"t":7.194,"v":[1],"ease":"hold"}],
+ "camera":[{"t":0,"ease":"hold","v":[28.54,1.766,3.246]},{"t":8.824,"ease":"hold","v":[44.31,11.555,2.995]},{"t":23.43,"ease":"hold","v":[31.218,13.129,1.981]}],
+ "aim":[{"t":0,"ease":"hold","v":[0.9,2.3,1.2]},{"t":8.824,"ease":"hold","v":[1.75,2.8,0.95]},{"t":23.43,"ease":"hold","v":[2.2,2.45,1.15]}],
+ "shot":[{"t":0,"ease":"hold","v":[3.246,1.2,0]},{"t":8.824,"ease":"hold","v":[2.995,0.95,0]},{"t":23.43,"ease":"hold","v":[1.981,1.15,0]}]},
+
+ "poses":[{"t":7.024,"name":"Kết né"},{"t":8.824,"name":"Kết đứng lặng"}],
+
+ "events":[{"t":10.024,"voice":"Lưỡi dao trượt vô vách, cắt ngang lòng bàn tay nó."},{"t":14.024,"voice":""},{"t":24.83,"say":"Trời sáng tao đi."},{"t":26.766,"hush":true}],
+
+ "faces":[{"t":0,"face":"SO_HAI","amount":0.9},{"t":23.43,"face":"BUON","amount":0.8}],
+"partner":{"character":"duc","at":[-0.95,1.95],
+"tracks":{
+ "place":[{"t":0,"v":[-0.95,1.95,0],"ease":"hold"},{"t":7.024,"v":[-0.95,1.95,0],"ease":"in"},{"t":7.624,"v":[1.6,2.95,0],"ease":"hold"}],
+ "turn":[{"t":0,"v":[160],"ease":"inout"},{"t":0.01,"v":[160.974],"ease":"hold"}]},
+
+ "poses":[{"t":0,"name":"Kết cầm dao thủ"},{"t":7.024,"name":"Kết đâm dao"},{"t":8.224,"name":"Kết ngồi bệt ngước"}],
+
+ "events":[{"t":0,"hold":"dao"},{"t":2.4,"say":"Coi xong chưa?"},{"t":4.162,"hush":true},{"t":4.962,"say":"NHỚ RA RỒI HẢ!"},{"t":6.724,"hush":true},{"t":8.224,"hold":""},{"t":15.024,"say":"Tao không làm được."},{"t":17.076,"hush":true},{"t":18.276,"say":"Bảy năm tao giữ cho mày. Giữ một mình."},{"t":21.43,"hush":true},{"t":27.666,"say":"…Đi một mình đi."},{"t":29.544,"hush":true}],
+
+ "faces":[{"t":0,"face":"NGHIEN_RANG","amount":1},{"t":8.224,"face":"DAU_DON","amount":1},{"t":15.024,"face":"KHOC","amount":0.9}]}}

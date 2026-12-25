@@ -1,0 +1,594 @@
+{
+ "seconds": 29.38,
+ "map": "ban_nhau",
+ "lead": "detective_pho",
+ "start": [
+  1.15,
+  0
+ ],
+ "then": "phong_khai",
+ "things": {
+  "lon": {
+   "shape": "can",
+   "size": [
+    6.4,
+    11.5,
+    6.4
+   ],
+   "color": "#9aa6ae",
+   "at": [
+    8.6,
+    5.4,
+    2.2
+   ],
+   "turn": [
+    0,
+    180,
+    -90
+   ],
+   "thumb": [
+    6,
+    3.6,
+    8.6
+   ]
+  }
+ },
+ "tracks": {
+  "turn": [
+   {
+    "t": 0,
+    "v": 0,
+    "ease": "hold"
+   }
+  ],
+  "watch": [
+   {
+    "t": 3.6,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 9.28,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 19.04,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 26.2,
+    "v": 1,
+    "ease": "hold"
+   }
+  ],
+  "gaze": [
+   {
+    "t": 3.6,
+    "v": 2,
+    "ease": "hold"
+   },
+   {
+    "t": 9.28,
+    "v": 1,
+    "ease": "hold"
+   },
+   {
+    "t": 19.04,
+    "v": 2,
+    "ease": "hold"
+   },
+   {
+    "t": 26.2,
+    "v": 2,
+    "ease": "hold"
+   }
+  ],
+  "camera": [
+   {
+    "t": 0,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 0,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 3.6,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 9.28,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 14.53,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 17.24,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 19.04,
+    "v": [
+     0,
+     15,
+     4.3
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 26.2,
+    "v": [
+     -16,
+     9,
+     2.4
+    ],
+    "ease": "hold"
+   }
+  ],
+  "aim": [
+   {
+    "t": 0,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 0,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 3.6,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 9.28,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 14.53,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 17.24,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 19.04,
+    "v": [
+     0.85,
+     0,
+     0.72
+    ],
+    "ease": "hold"
+   },
+   {
+    "t": 26.2,
+    "v": [
+     0.75,
+     0.72,
+     0.98
+    ],
+    "ease": "hold"
+   }
+  ]
+ },
+ "poses": [
+  {
+   "t": 0,
+   "name": "Nhậu cầm lon"
+  },
+  {
+   "t": 17.24,
+   "name": "Nhậu vỗ đùi"
+  },
+  {
+   "t": 19.04,
+   "name": "Nhậu cầm lon"
+  }
+ ],
+ "events": [
+  {
+   "t": 0,
+   "hold": "lon"
+  },
+  {
+   "t": 0,
+   "say": "Bà chủ nhiệm lớp mình còn dạy không ta?"
+  },
+  {
+   "t": 3.25,
+   "hush": true
+  },
+  {
+   "t": 14.53,
+   "say": "Tại tao tưởng giờ Toán."
+  },
+  {
+   "t": 16.89,
+   "hush": true
+  }
+ ],
+ "faces": [
+  {
+   "t": 0,
+   "face": "MIM_CUOI",
+   "amount": 0.6
+  },
+  {
+   "t": 14.53,
+   "face": "CUOI_HIP",
+   "amount": 0.85
+  },
+  {
+   "t": 17.24,
+   "face": "CUOI_HIP",
+   "amount": 0.9
+  }
+ ],
+ "partner": {
+  "character": "an",
+  "at": [
+   -0.4,
+   -0.8
+  ],
+  "tracks": {
+   "turn": [
+    {
+     "t": 0,
+     "v": 48,
+     "ease": "hold"
+    }
+   ],
+   "watch": [
+    {
+     "t": 0,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 3.6,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 14.53,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 19.04,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 26.2,
+     "v": 1,
+     "ease": "hold"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "v": 0,
+     "ease": "hold"
+    },
+    {
+     "t": 3.6,
+     "v": 2,
+     "ease": "hold"
+    },
+    {
+     "t": 14.53,
+     "v": 0,
+     "ease": "hold"
+    },
+    {
+     "t": 19.04,
+     "v": 2,
+     "ease": "hold"
+    },
+    {
+     "t": 26.2,
+     "v": 2,
+     "ease": "hold"
+    }
+   ]
+  },
+  "poses": [
+   {
+    "t": 0,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 9.28,
+    "name": "Nhậu hò"
+   },
+   {
+    "t": 14.18,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 17.24,
+    "name": "Nhậu vỗ đùi"
+   },
+   {
+    "t": 19.04,
+    "name": "Nhậu cầm lon"
+   }
+  ],
+  "events": [
+   {
+    "t": 0,
+    "hold": "lon"
+   },
+   {
+    "t": 9.28,
+    "say": "Là mày đó Khải! Ngủ mà bị kêu dậy, đứng lên đọc luôn bảng cửu chương!"
+   },
+   {
+    "t": 14.18,
+    "hush": true
+   }
+  ],
+  "faces": [
+   {
+    "t": 0,
+    "face": "MIM_CUOI",
+    "amount": 0.6
+   },
+   {
+    "t": 9.28,
+    "face": "CUOI_HIP",
+    "amount": 0.85
+   },
+   {
+    "t": 17.24,
+    "face": "CUOI_HIP",
+    "amount": 0.9
+   },
+   {
+    "t": 23.9,
+    "face": "BINH_THUONG",
+    "amount": 0.85
+   }
+  ]
+ },
+ "third": {
+  "character": "duc",
+  "at": [
+   -0.4,
+   0.8
+  ],
+  "tracks": {
+   "turn": [
+    {
+     "t": 0,
+     "v": -48,
+     "ease": "hold"
+    }
+   ],
+   "watch": [
+    {
+     "t": 0,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 9.28,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 14.53,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 23.9,
+     "v": 0,
+     "ease": "hold"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "v": 0,
+     "ease": "hold"
+    },
+    {
+     "t": 9.28,
+     "v": 1,
+     "ease": "hold"
+    },
+    {
+     "t": 14.53,
+     "v": 0,
+     "ease": "hold"
+    }
+   ]
+  },
+  "poses": [
+   {
+    "t": 0,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 17.24,
+    "name": "Nhậu vỗ đùi"
+   },
+   {
+    "t": 19.04,
+    "name": "Nhậu cầm lon"
+   },
+   {
+    "t": 23.9,
+    "name": "Nhậu uống"
+   },
+   {
+    "t": 26.2,
+    "name": "Nhậu cầm lon"
+   }
+  ],
+  "events": [
+   {
+    "t": 0,
+    "hold": "lon"
+   },
+   {
+    "t": 3.6,
+    "say": "Về hưu rồi. Tết tao gặp ngoài chợ, bả hỏi: “Cái thằng ngủ trong giờ Văn đâu?”"
+   },
+   {
+    "t": 8.93,
+    "hush": true
+   },
+   {
+    "t": 19.04,
+    "say": "Bả còn hỏi tụi mày còn chơi chung không. Tao nói còn, bốn đứa…"
+   },
+   {
+    "t": 23.55,
+    "hush": true
+   },
+   {
+    "t": 26.2,
+    "say": "Tao nói còn. Còn y nguyên."
+   },
+   {
+    "t": 28.73,
+    "hush": true
+   }
+  ],
+  "faces": [
+   {
+    "t": 0,
+    "face": "MIM_CUOI",
+    "amount": 0.6
+   },
+   {
+    "t": 3.6,
+    "face": "CUOI_TUOI",
+    "amount": 0.85
+   },
+   {
+    "t": 17.24,
+    "face": "CUOI_HIP",
+    "amount": 0.9
+   },
+   {
+    "t": 19.04,
+    "face": "MIM_CUOI",
+    "amount": 0.85
+   },
+   {
+    "t": 23.9,
+    "face": "NGAP_NGUNG",
+    "amount": 0.85
+   },
+   {
+    "t": 26.2,
+    "face": "BUON",
+    "amount": 0.85
+   }
+  ]
+ },
+ "choices": [
+  {
+   "id": "nua",
+   "text": "“Còn cái kính quấn băng keo của mày nữa.”",
+   "next": "nhau_5"
+  },
+  {
+   "id": "lon",
+   "text": "(Xoay lon bia trên bàn)",
+   "next": "nhau_6"
+  },
+  {
+   "id": "cung",
+   "text": "Cụng ly",
+   "next": "nhau_cung"
+  },
+  {
+   "id": "dui",
+   "text": "Vỗ đùi cười",
+   "next": "nhau_dui"
+  },
+  {
+   "id": "ho",
+   "text": "Hò lên",
+   "next": "nhau_ho"
+  },
+  {
+   "id": "doi_d",
+   "text": "(Ghé ngồi xổm cạnh Đức)",
+   "next": "nhau_doi_d"
+  },
+  {
+   "id": "doi_a",
+   "text": "(Ghé ngồi xổm cạnh An)",
+   "next": "nhau_doi_a"
+  }
+ ]
+}

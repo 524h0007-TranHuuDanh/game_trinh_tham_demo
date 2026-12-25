@@ -1,0 +1,870 @@
+{
+ "camera": {
+  "yaw": -6,
+  "pitch": 6,
+  "fov": 26.45,
+  "distance": 4.3,
+  "target": [
+   1.8,
+   0,
+   0.86
+  ],
+  "follow": 0,
+  "sway": 0
+ },
+ "look": {
+  "skyTop": "#050506",
+  "skyBottom": "#0a090b",
+  "ambient": "#c0a8a0",
+  "key": "#ffd090",
+  "power": 2,
+  "fill": 0.04,
+  "light": [
+   0.5,
+   0.4,
+   -0.7
+  ],
+  "reach": 8,
+  "ground": "#121114",
+  "ink": {
+   "color": "#2a2140",
+   "strength": 0.4,
+   "width": 0.8
+  },
+  "person": 0.6,
+  "form": 0,
+  "cel": 5,
+  "paint": 4,
+  "vignette": 0.25,
+  "tint": "#d9d3ec",
+  "detail": 1.3
+ },
+ "begin": {
+  "pose": "stand"
+ },
+ "mood": {
+  "stand": "PHONG_DUNG",
+  "sit": "PHONG_NGOI",
+  "lie": "PHONG_NAM",
+  "smoke": "PHONG_HUT_THUOC",
+  "gaze": "PHONG_NGAM"
+ },
+ "items": {
+  "thuoc_la": {
+   "name": "Thuốc lá",
+   "icon": "cigarette",
+   "kind": "smoke",
+   "thing": "dieu_thuoc"
+  },
+  "dien_thoai": {
+   "name": "Điện thoại",
+   "icon": "phone",
+   "kind": "phone",
+   "panel": "phone",
+   "thing": "dien_thoai"
+  }
+ },
+ "things": {
+  "anh": {
+   "name": "Bức ảnh",
+   "moves": [
+    "khung_anh"
+   ],
+   "shape": "card",
+   "size": [
+    13.5,
+    10.5,
+    0.25
+   ],
+   "color": "#d9d3c8",
+   "image": "phong_khai/anh_cu.png",
+   "at": [
+    12.4,
+    4.6,
+    0.4
+   ],
+   "turn": [
+    0,
+    35,
+    0
+   ],
+   "carry": "Cầm một tay xem",
+   "take": "cam_len",
+   "put": "dat_xuong",
+   "pocket": "cat_tui",
+   "grips": {
+    "vat": {
+     "at": [
+      0.83,
+      1.86,
+      0.74
+     ],
+     "into": [
+      0,
+      0,
+      -1
+     ]
+    }
+   },
+   "thumb": [
+    9.6,
+    4.6,
+    2.4
+   ],
+   "watch": 1,
+   "touch": {
+    "use": "anh"
+   }
+  },
+  "dien_thoai": {
+   "name": "Điện thoại",
+   "shape": "card",
+   "size": [
+    7,
+    14.5,
+    0.9
+   ],
+   "color": "#23232b",
+   "glow": "#7f8fc8",
+   "at": [
+    8.6,
+    2.1,
+    0.8
+   ],
+   "turn": [
+    0,
+    0,
+    -70
+   ],
+   "carry": "Cầm một tay xem",
+   "take": "moc_tui",
+   "put": "cat_tui",
+   "watch": 1,
+   "touch": {
+    "item": "dien_thoai"
+   }
+  },
+  "dieu_thuoc": {
+   "name": "Điếu thuốc",
+   "shape": "stick",
+   "size": [
+    0.85,
+    8,
+    0.85
+   ],
+   "color": "#d8d2c8",
+   "ember": "#ff8a3c",
+   "at": [
+    14,
+    -1.5,
+    1.7
+   ],
+   "turn": [
+    90,
+    0,
+    0
+   ],
+   "tip": [
+    14,
+    -5.5,
+    1.7
+   ],
+   "take": "cham_thuoc",
+   "put": "dap_tan",
+   "pocket": "cat_tui",
+   "grips": {
+    "vat": {
+     "at": [
+      0.45,
+      1.92,
+      0.78
+     ],
+     "into": [
+      0,
+      0,
+      -1
+     ]
+    }
+   },
+   "watch": 0.3,
+   "touch": {
+    "item": "thuoc_la"
+   }
+  },
+  "bat_lua": {
+   "name": "Bật lửa",
+   "shape": "stick",
+   "size": [
+    1.8,
+    5.5,
+    1.1
+   ],
+   "color": "#7c4a3a",
+   "flame": "#ffb45a",
+   "at": [
+    7,
+    2.2,
+    1
+   ],
+   "turn": [
+    0,
+    0,
+    -90
+   ],
+   "watch": 1
+  },
+  "sach": {
+   "name": "Cuốn sách",
+   "shape": "card",
+   "size": [
+    13,
+    19,
+    2.2
+   ],
+   "color": "#57494a",
+   "at": [
+    13,
+    2.6,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "carry": "Cầm sách đọc",
+   "take": "lay_sach",
+   "put": "dat_xuong",
+   "pocket": "dat_xuong",
+   "grips": {
+    "vat": {
+     "at": [
+      2.6,
+      -0.12,
+      0.92
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ]
+    }
+   },
+   "watch": 1,
+   "touch": {
+    "use": "ke_sach"
+   }
+  },
+  "ly_ca_phe": {
+   "name": "Ly cà phê",
+   "moves": [
+    "ly_ca_phe"
+   ],
+   "shape": "cup",
+   "size": [
+    9.2,
+    10.5,
+    7.2
+   ],
+   "color": "#b9aa98",
+   "fill": "#3a2218",
+   "at": [
+    8.8,
+    6.4,
+    2.4
+   ],
+   "turn": [
+    0,
+    180,
+    -90
+   ],
+   "steam": [
+    8.8,
+    6.1,
+    8.2
+   ],
+   "carry": "Cầm ly",
+   "take": "nhac_ly",
+   "put": "dat_ly",
+   "spots": {
+    "ban": {
+     "at": [
+      0.64,
+      2.05,
+      0.77
+     ],
+     "into": [
+      1,
+      0,
+      0
+     ],
+     "base": [
+      0.68,
+      2.06,
+      0.72
+     ],
+     "stand": [
+      0.5,
+      1.42
+     ]
+    },
+    "bau": {
+     "at": [
+      2.77,
+      1.11,
+      0.85
+     ],
+     "into": [
+      0.45,
+      -0.89,
+      0
+     ],
+     "base": [
+      2.79,
+      1.07,
+      0.8
+     ],
+     "stand": [
+      2.36,
+      0.66
+     ]
+    }
+   },
+   "approach": "quay_ve",
+   "thumb": [
+    6,
+    3.6,
+    9.6
+   ],
+   "watch": 0.4,
+   "touch": {
+    "idle": {
+     "sit": "Ngồi nhâm nhi cà phê",
+     "gaze": "Ngắm cửa sổ cầm ly"
+    }
+   }
+  },
+  "thu_bong": {
+   "name": "Thú bông",
+   "moves": [
+    "gau_bong"
+   ],
+   "shape": "doll",
+   "size": [
+    22,
+    24,
+    14
+   ],
+   "color": "#cdc4bf",
+   "parts": [
+    {
+     "at": [
+      0,
+      4,
+      0
+     ],
+     "r": [
+      9.6,
+      7.6,
+      6.6
+     ],
+     "color": "#cdc4bf"
+    },
+    {
+     "at": [
+      -7.4,
+      10.4,
+      -0.5
+     ],
+     "r": [
+      3.3,
+      3.3,
+      2
+     ],
+     "color": "#c3bab5"
+    },
+    {
+     "at": [
+      7.4,
+      10.4,
+      -0.5
+     ],
+     "r": [
+      3.3,
+      3.3,
+      2
+     ],
+     "color": "#c3bab5"
+    },
+    {
+     "at": [
+      0,
+      -6.4,
+      0
+     ],
+     "r": [
+      5.4,
+      5,
+      4.4
+     ],
+     "color": "#cdc4bf"
+    },
+    {
+     "at": [
+      -6,
+      -5,
+      1.6
+     ],
+     "r": [
+      2.2,
+      3,
+      2.2
+     ],
+     "color": "#c3bab5"
+    },
+    {
+     "at": [
+      6,
+      -5,
+      1.6
+     ],
+     "r": [
+      2.2,
+      3,
+      2.2
+     ],
+     "color": "#c3bab5"
+    },
+    {
+     "at": [
+      -3,
+      -10.4,
+      2.6
+     ],
+     "r": [
+      2.6,
+      2.2,
+      3.4
+     ],
+     "color": "#c3bab5"
+    },
+    {
+     "at": [
+      3,
+      -10.4,
+      2.6
+     ],
+     "r": [
+      2.6,
+      2.2,
+      3.4
+     ],
+     "color": "#c3bab5"
+    },
+    {
+     "at": [
+      -3.3,
+      4.4,
+      6.2
+     ],
+     "r": [
+      0.8,
+      1.2,
+      0.6
+     ],
+     "color": "#2a2226"
+    },
+    {
+     "at": [
+      3.3,
+      4.4,
+      6.2
+     ],
+     "r": [
+      0.8,
+      1.2,
+      0.6
+     ],
+     "color": "#2a2226"
+    },
+    {
+     "at": [
+      -1.3,
+      1.6,
+      6.3
+     ],
+     "r": [
+      1.1,
+      0.4,
+      0.5
+     ],
+     "color": "#4a3a3c"
+    },
+    {
+     "at": [
+      0,
+      2.2,
+      6.4
+     ],
+     "r": [
+      0.7,
+      0.4,
+      0.5
+     ],
+     "color": "#4a3a3c"
+    },
+    {
+     "at": [
+      1.3,
+      1.6,
+      6.3
+     ],
+     "r": [
+      1.1,
+      0.4,
+      0.5
+     ],
+     "color": "#4a3a3c"
+    },
+    {
+     "at": [
+      -5.8,
+      2,
+      5.1
+     ],
+     "r": [
+      1.7,
+      1,
+      0.6
+     ],
+     "color": "#d9b4b4"
+    },
+    {
+     "at": [
+      5.8,
+      2,
+      5.1
+     ],
+     "r": [
+      1.7,
+      1,
+      0.6
+     ],
+     "color": "#d9b4b4"
+    }
+   ],
+   "at": [
+    9,
+    12,
+    0
+   ],
+   "turn": [
+    90,
+    0,
+    0
+   ],
+   "take": "nhac_thu",
+   "put": "dat_thu",
+   "watch": 1,
+   "approach": "quay_ve",
+   "spots": {
+    "giuong": {
+     "at": [
+      1.18,
+      -0.06,
+      0.66
+     ],
+     "into": [
+      0,
+      0,
+      -1
+     ],
+     "base": [
+      1.18,
+      -0.08,
+      0.5
+     ],
+     "stand": [
+      1.2,
+      0.27
+     ]
+    }
+   }
+  },
+  "coc_nong": {
+   "name": "Ly cà phê mới pha",
+   "shape": "cup",
+   "size": [
+    9.2,
+    10.5,
+    7.2
+   ],
+   "at": [
+    8.8,
+    6.4,
+    2.4
+   ],
+   "turn": [
+    0,
+    180,
+    -90
+   ],
+   "thumb": [
+    6,
+    3.6,
+    9.6
+   ],
+   "carry": "Cầm ly",
+   "color": "#c9b79c",
+   "fill": "#3a2218",
+   "consume": {
+    "pose": "Ngồi nhâm nhi cà phê",
+    "seconds": 14,
+    "restore": {
+     "tinh_tao": 28,
+     "tinh_than": 8
+    }
+   }
+  },
+  "tra_sua": {
+   "name": "Trà sữa",
+   "shape": "cup",
+   "size": [
+    9.2,
+    10.5,
+    7.2
+   ],
+   "at": [
+    8.8,
+    6.4,
+    2.4
+   ],
+   "turn": [
+    0,
+    180,
+    -90
+   ],
+   "thumb": [
+    6,
+    3.6,
+    9.6
+   ],
+   "carry": "Cầm ly",
+   "color": "#d9d4c4",
+   "fill": "#b98a5e",
+   "consume": {
+    "pose": "Ngồi nhâm nhi cà phê",
+    "seconds": 12,
+    "restore": {
+     "no": 10,
+     "tinh_than": 18
+    }
+   }
+  },
+  "hop_com": {
+   "name": "Hộp cơm tấm",
+   "shape": "card",
+   "size": [
+    12,
+    15,
+    7
+   ],
+   "at": [
+    8.8,
+    4,
+    2.4
+   ],
+   "turn": [
+    0,
+    0,
+    -70
+   ],
+   "carry": "Cầm một tay xem",
+   "color": "#e8dcc0",
+   "consume": {
+    "pose": "Ngồi ăn",
+    "seconds": 16,
+    "restore": {
+     "no": 45,
+     "tinh_than": 6
+    }
+   }
+  },
+  "to_pho": {
+   "name": "Tô phở mang về",
+   "shape": "card",
+   "size": [
+    12,
+    15,
+    7
+   ],
+   "at": [
+    8.8,
+    4,
+    2.4
+   ],
+   "turn": [
+    0,
+    0,
+    -70
+   ],
+   "carry": "Cầm một tay xem",
+   "color": "#c9d8e0",
+   "consume": {
+    "pose": "Ngồi ăn",
+    "seconds": 18,
+    "restore": {
+     "no": 55,
+     "tinh_than": 8
+    }
+   }
+  }
+ },
+ "idle": {},
+ "lights": [],
+ "panels": {
+  "phone": {
+   "contacts": [
+    {
+     "name": "Linh"
+    },
+    {
+     "name": "Đức"
+    },
+    {
+     "name": "An"
+    },
+    {
+     "name": "Mẹ"
+    }
+   ]
+  }
+ },
+ "objects": {
+  "ns_hanh": {
+   "name": "ns_hanh",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "…"
+   ],
+   "at": [
+    2.55,
+    0.05,
+    1
+   ],
+   "size": [
+    0.4,
+    0.4,
+    1
+   ],
+   "stand": [
+    -4.6,
+    0
+   ],
+   "cast": "ns_hanh",
+   "face": 0,
+   "feel": "DIU_DANG",
+   "act": "CHAP_TAY"
+  },
+  "khai_be": {
+   "name": "khai_be",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "…"
+   ],
+   "at": [
+    1.4,
+    -0.4,
+    1
+   ],
+   "size": [
+    0.4,
+    0.4,
+    1
+   ],
+   "stand": [
+    -4.6,
+    0
+   ],
+   "cast": "khai_be",
+   "face": 26,
+   "feel": "CUOI_HIP",
+   "act": "CAM_MOT_TAY_XEM",
+   "holds": {
+    "right": {
+     "shape": "cup",
+     "size": [
+      7,
+      8,
+      7
+     ],
+     "color": "#dfe3e6",
+     "fill": "#8a5a44",
+     "at": [
+      9,
+      4,
+      1
+     ],
+     "turn": [
+      0,
+      0,
+      -70
+     ]
+    }
+   }
+  },
+  "linh_be": {
+   "name": "linh_be",
+   "verb": "Nhìn",
+   "action": "say",
+   "who": "Khải",
+   "says": [
+    "…"
+   ],
+   "at": [
+    1.4,
+    0.36,
+    1
+   ],
+   "size": [
+    0.4,
+    0.4,
+    1
+   ],
+   "stand": [
+    -4.6,
+    0
+   ],
+   "cast": "linh_be",
+   "face": -22,
+   "feel": "CUOI_TUOI",
+   "act": "CAM_MOT_TAY_XEM",
+   "holds": {
+    "right": {
+     "shape": "cup",
+     "size": [
+      7,
+      8,
+      7
+     ],
+     "color": "#dfe3e6",
+     "fill": "#8a5a44",
+     "at": [
+      9,
+      4,
+      1
+     ],
+     "turn": [
+      0,
+      0,
+      -70
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "mark": "giup_2",
+ "lines": [
+  {
+   "who": "",
+   "text": "An tấp chiếc xe mượn vô lề. Đức ngồi giữa, ôm cái ba lô, đúng chỗ hồi nhỏ."
+  },
+  {
+   "who": "An",
+   "text": "Lên. Ba đứa một xe, công an thổi thì thằng Đức khóc."
+  },
+  {
+   "who": "",
+   "text": "Chạy vòng ba quán cũ, hỏi bảy người. An hỏi, Đức ghi, Khải nhìn mặt người ta."
+  },
+  {
+   "who": "Đức",
+   "text": "Con nhỏ đó về quê thì phải bán gì để sống. Bán gì thì cũng phải đăng lên mạng."
+  },
+  {
+   "who": "An",
+   "text": "Má. Thằng này có ích thiệt."
+  },
+  {
+   "who": "",
+   "text": "Điện thoại An reo. Khách quen. Nó coi số rồi bỏ lại vô túi."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Bắt máy đi, mối của mày mà.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "An dạ một tiếng, nhái giọng con nít. Không ai cười."
+      }
+     ],
+     "instead": "Kệ đi. Chạy qua ký túc xá một vòng nữa."
+    },
+    {
+     "text": "“Bữa nay vậy đủ rồi, về đi.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Mày nói “một chỗ thôi” ba lần rồi đó."
+      }
+     ],
+     "instead": "Còn một chỗ nữa. Một chỗ thôi."
+    },
+    {
+     "text": "“Tụi bây đói chưa?”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Đói từ hồi trưa. Tao đợi mày hỏi."
+      },
+      {
+       "who": "",
+       "text": "Ba đứa ăn chung hai tô. Đức nhường miếng chả, An gắp trả lại."
+      }
+     ]
+    }
+   ],
+   "limit": 9,
+   "silence": [
+    {
+     "who": "An",
+     "text": "Im là đồng ý chạy tiếp hả? Ờ. Chạy."
+    }
+   ]
+  },
+  {
+   "who": "Đức",
+   "text": "Sếp tao hỏi sao tuần này trễ ba bài."
+  },
+  {
+   "who": "An",
+   "text": "Rồi mày nói sao?"
+  },
+  {
+   "who": "Đức",
+   "text": "Tao nói nhà có người bệnh."
+  },
+  {
+   "who": "",
+   "text": "Nó nhìn Khải lúc nói câu đó. Nhìn trong kính chiếu hậu, không quay đầu lại."
+  }
+ ]
+}

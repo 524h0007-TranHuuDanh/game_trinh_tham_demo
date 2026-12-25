@@ -1,0 +1,43 @@
+{
+  "roles": {
+    "neutral": "BINH_THUONG",
+    "idle": "Thư thả",
+    "walk": "DI",
+    "run": "CHAY",
+    "jump": "NHAY",
+    "stopsOnWalk": "PLANTED",
+    "talk": "NOI_CHUYEN",
+    "talkFace": "NGHI_NGO"
+  },
+  "meanings": {
+    "GREETING": {"name":"chào hỏi"},
+    "ADDRESSING": {"name":"hướng về người khác"},
+    "HIDING_FACE": {"name":"giấu mặt"},
+    "BREAKDOWN": {"name":"suy sụp"},
+    "SAD": {"name":"buồn"},
+    "HAPPY": {"name":"vui"},
+    "AFRAID": {"name":"sợ"},
+    "ANGRY": {"name":"giận"},
+    "FOCUSED": {"name":"tập trung"},
+    "IN_PAIN": {"name":"đau đớn"},
+    "HELPING": {"name":"giúp đỡ"},
+    "INVITING": {"name":"mời gọi"},
+    "MOVING": {"name":"đi lại"},
+    "RUNNING": {"name":"chạy"},
+    "PLANTED": {"name":"đứng trụ"},
+    "POLITE": {"name":"lễ phép"},
+    "AGREEING": {"name":"đồng ý"},
+    "REFUSING": {"name":"từ chối"}
+  },
+  "situations": {
+    "COMPANY": {"name":"Có người bên cạnh","locks":[]},
+    "RIGHT_HAND_BUSY": {"name":"Tay phải đang cầm đồ","locks":["HAND_RIGHT"]},
+    "LEFT_HAND_BUSY": {"name":"Tay trái đang cầm đồ","locks":["HAND_LEFT"]},
+    "HOSPITAL": {"name":"Trong bệnh viện","locks":[]},
+    "DANGER": {"name":"Nguy hiểm","locks":[]},
+    "TIED": {"name":"Bị trói tay","locks":["HAND_RIGHT","HAND_LEFT"]},
+    "MUST_BE_QUIET": {"name":"Phải im lặng","locks":[]},
+    "FUNERAL": {"name":"Trong tang lễ","locks":[]}
+  },
+  "timing": {"eyes":0,"brows":0.1,"mouth":0.28,"skin":0.45}
+}

@@ -1,0 +1,18 @@
+{
+  "seconds": 30,
+  "tracks": {
+    "turn": [{"t": 0, "v": 0}, {"t": 17.6, "v": 0, "ease": "inout"}, {"t": 18.4, "v": 40}, {"t": 30, "v": 40}],
+    "look": [{"t": 0, "v": null}, {"t": 6, "v": [110, 150, 70]}, {"t": 9, "v": null}],
+    "bone:CHEST": [{"t": 0, "v": null}, {"t": 9.5, "v": [0, 30, 0], "ease": "hold"}, {"t": 12, "v": null}],
+    "move": [{"t": 0, "v": null}, {"t": 12.5, "v": [0, 1], "ease": "hold"}, {"t": 14, "v": null}],
+    "handRight": [{"t": 0, "v": null}, {"t": 18.8, "v": [-55, 105, 28]}, {"t": 21, "v": null}]
+  },
+  "poses": [
+    {"t": 21.5, "name": "Ngồi ghế"},
+    {"t": 25, "name": ""},
+    {"t": 27, "name": "Giật mình"}
+  ],
+  "events": [
+    {"t": 27, "act": "NGAC_NHIEN"}
+  ]
+}

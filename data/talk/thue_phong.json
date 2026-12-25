@@ -1,0 +1,129 @@
+{
+ "mark": "thue_phong",
+ "lines": [
+  {
+   "who": "",
+   "text": "An bấm chuông, quăng cái ba lô vô. Chiều đó ba đứa qua cầu."
+  },
+  {
+   "who": "",
+   "text": "Phòng trên gác, ngay đối diện Quán Mưa: hai tấm chiếu, cái quạt nấc hai kêu lạch cạch, cửa sổ còn song sắt."
+  },
+  {
+   "who": "An",
+   "text": "Đây. Ba đêm, hai trăm rưỡi một đêm, chủ nhà tin người."
+  },
+  {
+   "who": "Đức",
+   "text": "Mày đóng tiệm ba bữa để đi ngủ chiếu?"
+  },
+  {
+   "who": "An",
+   "text": "Để thằng này khỏi nằm trong cái phòng tối của nó ba bữa. Chiếu thì chiếu."
+  },
+  {
+   "who": "",
+   "text": "Đức đứng ở cửa sổ, nhìn xuống quán. Nó kéo rèm lại."
+  },
+  {
+   "who": "An",
+   "text": "Luật. Chín giờ trở đi cấm nhắc chữ L. Đứa nào nhắc trả tiền ốc."
+  },
+  {
+   "who": "Đức",
+   "text": "Vậy thằng Khải trả tới Tết."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Chơi.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Nói là phải giữ nghe con."
+      }
+     ]
+    },
+    {
+     "text": "“Tao không hứa.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Biết mà. Nên tao đem theo tiền ít thôi."
+      }
+     ]
+    },
+    {
+     "text": "“Mới sáu giờ. Hỏi tiếp đi.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "An quăng cái gối vô mặt nó. Đức cười, lần đầu trong ngày."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "Khải cầm tiền của cả đám đi chợ đêm."
+  },
+  {
+   "choices": [
+    {
+     "text": "Mua ốc len xào dừa",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Trời đất, mày còn nhớ.",
+       "mark": "quy_an"
+      }
+     ]
+    },
+    {
+     "text": "Mua mì gói trứng",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "…Mày nhớ tao ăn cái này hả.",
+       "mark": "quy_duc"
+      }
+     ]
+    },
+    {
+     "text": "Mua hai ổ bánh mì",
+     "lines": [
+      {
+       "who": "",
+       "text": "Trả tiền xong mới thấy tay mình cầm hai ổ."
+      },
+      {
+       "who": "",
+       "text": "An nhìn hai ổ, rồi nhìn Khải, rồi không nói gì."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "Trải báo lên chiếu. An lột ốc bằng tăm, lột xong con nào đẩy qua con đó."
+  },
+  {
+   "who": "An",
+   "text": "Hồi nhỏ thằng Đức ăn ốc bị mắc cái mày, khóc."
+  },
+  {
+   "who": "Đức",
+   "text": "Tao khóc vì mày cười."
+  },
+  {
+   "who": "An",
+   "text": "Ờ thì tao cười. Giờ tao lột giùm rồi nè."
+  },
+  {
+   "who": "",
+   "text": "Ngoài cửa sổ, đèn Quán Mưa bật. Không ai nhắc chữ nào."
+  }
+ ]
+}

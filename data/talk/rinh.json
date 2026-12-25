@@ -1,0 +1,104 @@
+{
+ "mark": "rinh",
+ "lines": [
+  {
+   "need": "buoc_vy",
+   "who": "Vy",
+   "text": "Ông nêu tên tui xong rồi còn đi theo tui?"
+  },
+  {
+   "who": "An",
+   "text": "Cúi xuống. Cúi nữa. Cái đầu mày cao quá.",
+   "feel": "NGHIEM_NGHI"
+  },
+  {
+   "who": "Đức",
+   "text": "Sao không vô hỏi thẳng cho rồi?",
+   "feel": "KHO_CHIU"
+  },
+  {
+   "who": "An",
+   "text": "Hỏi thẳng thì cổ đóng cửa cái rầm như thằng Minh. Phải coi cổ đi đâu, gặp ai trước đã.",
+   "feel": "QUYET_TAM"
+  },
+  {
+   "who": "An",
+   "text": "Tao cá là thằng sửa quạt. Nhắc tên con nhỏ cái mặt nó đổi màu.",
+   "feel": "NGHI_NGO"
+  },
+  {
+   "choices": [
+    {
+     "text": "“Tao đi đầu. Tụi bây cách tao vài bước.”",
+     "lines": [
+      {
+       "who": "Khải",
+       "text": "Cách cổ hai chục bước. Đừng nhìn gáy người ta, nhìn gót giày. Người ta biết khi bị nhìn gáy."
+      },
+      {
+       "who": "An",
+       "text": "Sao mày rành vậy?",
+       "feel": "NGHI_NGO"
+      },
+      {
+       "who": "Khải",
+       "text": "…Coi phim."
+      }
+     ]
+    },
+    {
+     "text": "“Tụi mình giống ba thằng ăn trộm quá.”",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Giống thiệt.",
+       "feel": "CUOI_GUONG"
+      },
+      {
+       "who": "An",
+       "text": "Vậy nên mới phải cúi. Cách bao nhiêu thì vừa?"
+      },
+      {
+       "who": "Khải",
+       "text": "Hai chục bước. Nhìn gót giày thôi, đừng nhìn gáy."
+      },
+      {
+       "who": "An",
+       "text": "Coi phim cho cố vô."
+      }
+     ]
+    },
+    {
+     "text": "“Đức có gì ăn không?”",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Có gói bánh tráng.",
+       "feel": "XAU_HO"
+      },
+      {
+       "who": "An",
+       "text": "Rình người ta mà ăn bánh tráng? Nghe rột rột cả con đường!",
+       "act": "BIT_MIENG",
+       "feel": "GIAN"
+      },
+      {
+       "who": "Khải",
+       "text": "Cách cổ hai chục bước thì không nghe đâu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Đức",
+   "text": "Có chuyện gì thì chụp hình lại. Máy mày còn chỗ chừng năm tấm.",
+   "act": "CAM_MOT_TAY_XEM"
+  },
+  {
+   "who": "An",
+   "text": "Ra rồi kìa! Áo trắng.",
+   "feel": "NGAC_NHIEN"
+  }
+ ]
+}

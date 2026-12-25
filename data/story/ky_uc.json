@@ -1,0 +1,377 @@
+{
+ "spots": [
+  {
+   "id": "dau_hem",
+   "map": "pho",
+   "at": [
+    0.5,
+    11.4
+   ],
+   "r": 1.6,
+   "lines": [
+    "Khải ngó ra đầu hẻm. Chiều nào cũng ngó.",
+    "Không ai sắp về cả."
+   ]
+  },
+  {
+   "id": "toi_nha",
+   "map": "pho",
+   "at": [
+    -4.5,
+    68
+   ],
+   "r": 3,
+   "lines": [
+    "Một người mẹ: Đi đâu thì đi, tới nhà nhớ nhắn nghe chưa.",
+    "Khải đứng lại giữa lề đường một lúc."
+   ]
+  },
+  {
+   "id": "cong_truong",
+   "map": "pho",
+   "at": [
+    -4.5,
+    76
+   ],
+   "r": 2.4,
+   "after": "nhau",
+   "lines": [
+    "Phượng chưa tới mùa. Cây bàng ngoài cổng người ta cưa rồi, còn cái gốc."
+   ]
+  },
+  {
+   "id": "re_bang",
+   "map": "pho",
+   "at": [
+    -4.4,
+    79.2
+   ],
+   "r": 2.2,
+   "after": "lech_bang",
+   "lines": [
+    "Khải: Ủa. Mình đang đi đâu mà rẽ qua đây?",
+    "Cái gốc bàng. Hai chân tự đứng lại đúng một chỗ."
+   ]
+  },
+  {
+   "id": "re_cau",
+   "map": "pho",
+   "at": [
+    -3.1,
+    111
+   ],
+   "r": 2.2,
+   "after": "lech_cau",
+   "lines": [
+    "Lan can chỗ này tróc sơn một khoảng, vừa đúng hai bàn tay.",
+    "Phải đứng đây nhiều lắm mới tróc được vậy."
+   ]
+  },
+  {
+   "id": "qua_cau",
+   "map": "pho",
+   "at": [
+    0,
+    102
+   ],
+   "r": 4,
+   "after": "dieu_tra",
+   "lines": [
+    "Khải: Lạ. Ở đây hoài mà chưa qua cây cầu này.",
+    "An: Má mày không cho. Chở mày là bả đi vòng cả cây số."
+   ]
+  },
+  {
+   "id": "cot_den",
+   "map": "pho",
+   "at": [
+    -4.2,
+    156.9
+   ],
+   "r": 3,
+   "after": "xong_vy",
+   "lines": [
+    "Đứng dưới cột đèn này coi được nguyên cái quầy.",
+    "Ai đứng đây thì người trong quán khó mà thấy."
+   ]
+  },
+  {
+   "id": "ky_tuc",
+   "map": "pho",
+   "at": [
+    3.9,
+    199.1
+   ],
+   "r": 2.6,
+   "after": "gap_hau",
+   "lines": [
+    "Cầu thang ký túc xá kế bên. Bậc thứ ba hơi lún.",
+    "Đêm nào đi lên cũng nghe tiếng."
+   ]
+  },
+  {
+   "id": "hai_o",
+   "map": "pho",
+   "at": [
+    24,
+    171.3
+   ],
+   "r": 3,
+   "after": "xong_duc",
+   "lines": [
+    "Chị bán bánh mì: Hai ổ hả em? Hồi trước có cậu chiều nào cũng mua hai ổ.",
+    "Khải: Một thôi.",
+    "Tay nó đã cầm hai."
+   ]
+  },
+  {
+   "id": "dem_1",
+   "map": "phong_khai",
+   "at": [
+    2.3,
+    0.6
+   ],
+   "r": 1.2,
+   "after": "dem_1",
+   "lines": [
+    "Khải ngủ gục trên ghế hồi nào không hay. Đèn chỗ tấm bảng còn bật."
+   ]
+  },
+  {
+   "id": "dem_2",
+   "map": "phong_khai",
+   "at": [
+    2.3,
+    0.6
+   ],
+   "r": 1.2,
+   "after": "dem_2",
+   "lines": [
+    "Lại ngủ quên. Cổ mỏi muốn gãy."
+   ]
+  },
+  {
+   "id": "dem_3",
+   "map": "phong_khai",
+   "at": [
+    2.3,
+    0.6
+   ],
+   "r": 1.2,
+   "after": "dem_3",
+   "lines": [
+    "Ba giờ sáng. Khải đứng trước tấm bảng, không nhớ mình ra khỏi giường."
+   ]
+  },
+  {
+   "id": "so_khach",
+   "map": "pho",
+   "at": [
+    23.3,
+    180.7
+   ],
+   "r": 2.2,
+   "after": "so_khach",
+   "lines": [
+    "An: Tháng Sáu năm đó tao đang chở hàng ngoài Quy Nhơn. Tới Tết mới về.",
+    "Khải gấp cuốn sổ lại, hơi nhanh."
+   ]
+  },
+  {
+   "id": "tap_hoa",
+   "map": "pho",
+   "at": [
+    3,
+    21.95
+   ],
+   "r": 2,
+   "after": "gap_loan",
+   "lines": [
+    "Khải: Tiệm này hồi đó có bà già bán, cái gì cũng ghi sổ.",
+    "An: Mày nhớ dai dữ. Tao còn không nhớ mặt bả."
+   ]
+  },
+  {
+   "id": "toi_roi",
+   "map": "phong_khai",
+   "at": [
+    1.3,
+    0.65
+   ],
+   "r": 0.5,
+   "after": "nhau",
+   "lines": [
+    "Khải: …Tới rồi.",
+    "Nó đứng chờ chừng ba giây."
+   ]
+  },
+  {
+   "id": "dong_ho",
+   "map": "nha_linh",
+   "at": [
+    0.25,
+    -26.4
+   ],
+   "r": 1.3,
+   "lines": [
+    "Trên đầu tủ, cái đồng hồ đứng kim quay mặt vô trong.",
+    "Khải không cần lật cũng biết kính nứt."
+   ]
+  },
+  {
+   "id": "lo_than",
+   "map": "nha_linh",
+   "at": [
+    1.15,
+    -16.6
+   ],
+   "r": 1.2,
+   "lines": [
+    "Cô Hạnh: Hồi lớp Chín nó ôm cái điện thoại của bác, mặt đỏ như cái lò than."
+   ]
+  },
+  {
+   "id": "ran_1",
+   "map": "pho",
+   "at": [
+    2.6,
+    14.8
+   ],
+   "r": 3.2,
+   "after": "xong_minh",
+   "until": "ran_1",
+   "before": "gap_vy",
+   "talk": "ran_1"
+  },
+  {
+   "id": "ran_1_duong",
+   "map": "pho",
+   "at": [
+    -1.5,
+    15.8
+   ],
+   "r": 3.4,
+   "after": "xong_minh",
+   "until": "ran_1",
+   "before": "gap_vy",
+   "talk": "ran_1"
+  },
+  {
+   "id": "giup_1",
+   "map": "pho",
+   "at": [
+    2.6,
+    14.8
+   ],
+   "r": 3.2,
+   "after": "xong_vy",
+   "until": "giup_1",
+   "before": "gap_loan",
+   "talk": "giup_1"
+  },
+  {
+   "id": "giup_1_duong",
+   "map": "pho",
+   "at": [
+    -1.5,
+    15.8
+   ],
+   "r": 3.4,
+   "after": "xong_vy",
+   "until": "giup_1",
+   "before": "gap_loan",
+   "talk": "giup_1"
+  },
+  {
+   "id": "ran_2",
+   "map": "pho",
+   "at": [
+    2.6,
+    14.8
+   ],
+   "r": 3.2,
+   "after": "gap_loan",
+   "until": "ran_2",
+   "before": "gap_thao",
+   "talk": "ran_2"
+  },
+  {
+   "id": "ran_2_duong",
+   "map": "pho",
+   "at": [
+    -1.5,
+    15.8
+   ],
+   "r": 3.4,
+   "after": "gap_loan",
+   "until": "ran_2",
+   "before": "gap_thao",
+   "talk": "ran_2"
+  },
+  {
+   "id": "ran_3",
+   "map": "pho",
+   "at": [
+    2.6,
+    14.8
+   ],
+   "r": 3.2,
+   "after": "xong_thao",
+   "until": "ran_3",
+   "before": "xong_quan",
+   "talk": "ran_3"
+  },
+  {
+   "id": "ran_3_duong",
+   "map": "pho",
+   "at": [
+    -1.5,
+    15.8
+   ],
+   "r": 3.4,
+   "after": "xong_thao",
+   "until": "ran_3",
+   "before": "xong_quan",
+   "talk": "ran_3"
+  },
+  {
+   "id": "ran_4",
+   "map": "pho",
+   "at": [
+    2.6,
+    14.8
+   ],
+   "r": 3.2,
+   "after": "gap_sau",
+   "until": "ran_4",
+   "before": "xong_me",
+   "talk": "ran_4"
+  },
+  {
+   "id": "ran_4_duong",
+   "map": "pho",
+   "at": [
+    -1.5,
+    15.8
+   ],
+   "r": 3.4,
+   "after": "gap_sau",
+   "until": "ran_4",
+   "before": "xong_me",
+   "talk": "ran_4"
+  },
+  {
+   "id": "giup_2",
+   "map": "pho",
+   "at": [
+    0,
+    178
+   ],
+   "r": 3.6,
+   "after": "gap_hau",
+   "until": "giup_2",
+   "before": "hen_thao",
+   "talk": "giup_2"
+  }
+ ]
+}

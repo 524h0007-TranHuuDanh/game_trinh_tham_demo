@@ -1,0 +1,708 @@
+{
+ "beats": [
+  {
+   "id": "an_day",
+   "kind": "message",
+   "day": 1,
+   "mark": "nhau",
+   "from": "An",
+   "text": "Dậy chưa con? Chín giờ xuống đầu hẻm, thằng Đức đứng chờ rồi đó.",
+   "words": [
+    [
+     "Dậy",
+     "Đang",
+     "Chưa"
+    ],
+    [
+     "rồi",
+     "nè",
+     "dậy"
+    ],
+    [
+     "tới liền",
+     "chờ xíu",
+     "cái đã"
+    ]
+   ],
+   "answer": "Lẹ. Nó đứng hút gió nãy giờ."
+  },
+  {
+   "id": "duc_dem",
+   "kind": "message",
+   "day": 1,
+   "mark": "anh_tho",
+   "from": "Đức",
+   "text": "Về tới chưa.. Đừng nghĩ nhiều. Ngủ đi..",
+   "words": [
+    [
+     "Ừ",
+     "Tao",
+     "Đức ơi"
+    ],
+    [
+     "về rồi",
+     "không ngủ được",
+     "muốn biết"
+    ],
+    [
+     "ngủ đi",
+     "đừng giỡn nha",
+     "đừng giận nữa nha"
+    ]
+   ],
+   "answer": "Ừ. Ngủ.",
+   "answers": {
+    "đừng giận nữa": "…Đừng nói câu đó với tao.",
+    "đừng giỡn": "Tao có giỡn đâu.",
+    "muốn biết": "Biết để làm gì. Ngủ."
+   }
+  },
+  {
+   "id": "co_hanh",
+   "kind": "message",
+   "day": 1,
+   "mark": "dieu_tra",
+   "from": "Cô Hạnh",
+   "text": "Cô Hạnh đây con. Đồ nó còn gửi bên nhà trọ cũ một thùng, cô đi không nổi. Con rảnh thì lấy giùm cô.",
+   "words": [
+    [
+     "Dạ",
+     "Để",
+     "Con"
+    ],
+    [
+     "con",
+     "mai",
+     "đi"
+    ],
+    [
+     "lấy liền",
+     "ghé lấy",
+     "nghe cô"
+    ]
+   ],
+   "answer": "Cô cảm ơn. Bà chủ trọ tên Sáu."
+  },
+  {
+   "id": "may_trang",
+   "kind": "chat",
+   "day": 1,
+   "from": "mây_trắng",
+   "text": "Anh vẫn thức khuya vậy à?"
+  },
+  {
+   "id": "tam_anh",
+   "kind": "message",
+   "day": 2,
+   "from": "Cô Hạnh",
+   "text": "Con còn giữ tấm hình hồi cấp ba không? Cô kiếm hoài không ra tấm nào nó cười.",
+   "replies": [
+    {
+     "id": "con",
+     "text": "Dạ còn. Con để trên bàn.",
+     "bond": 2,
+     "answer": "Ừ. Vậy là có người giữ."
+    },
+    {
+     "id": "ai",
+     "text": "Dạ tấm nào cô?",
+     "bond": 0,
+     "answer": "Tấm hai đứa đứng dưới cây bàng đó con."
+    },
+    {
+     "id": "quen",
+     "text": "Dạ con không nhớ để đâu.",
+     "bond": -2,
+     "answer": "Ừ. Thôi, không sao."
+    }
+   ],
+   "hour": 19,
+   "mark": "dieu_tra"
+  },
+  {
+   "id": "net_but",
+   "kind": "photo",
+   "day": 3,
+   "after": "tam_anh",
+   "wait": 1,
+   "back": "đợi ở cổng sau, 5 giờ",
+   "date": "Ngày cuối năm cấp ba",
+   "note": "Mặt sau tấm ảnh hình như có một dòng chữ mờ"
+  },
+  {
+   "id": "nhac_com",
+   "kind": "chat",
+   "day": 3,
+   "after": "tam_anh",
+   "from": "mây_trắng",
+   "text": "Chơi gì thì chơi, nhớ ăn cơm nha."
+  },
+  {
+   "id": "hom_do",
+   "kind": "message",
+   "day": 4,
+   "from": "Cô Hạnh",
+   "text": "Hồi hai đứa cãi nhau ngoài cổng trường, nó về không ăn cơm. Nó có nói gì với con trước đó không?",
+   "replies": [
+    {
+     "id": "khong",
+     "text": "Dạ có nhắn mà con không đọc. Con xin lỗi cô.",
+     "bond": 3,
+     "answer": "Bữa đó cô nằm viện. Nó sợ, mà nó không chịu nói với ai."
+    },
+    {
+     "id": "gion",
+     "text": "Dạ tại con giỡn.",
+     "bond": 0,
+     "answer": "Ừ. Bữa đó cô nằm viện. Con đâu có biết."
+    },
+    {
+     "id": "cai",
+     "text": "Dạ nó hất con ra trước.",
+     "bond": -3,
+     "answer": "Ừ. Chắc nó mệt. Bữa đó cô nằm viện."
+    }
+   ],
+   "after": "net_but",
+   "wait": 1
+  },
+  {
+   "id": "tin_cu",
+   "kind": "photo",
+   "day": 5,
+   "after": "hom_do",
+   "wait": 1,
+   "back": "đợi ở cổng sau, 5 giờ.\nMẹ tui đang nằm viện. Bữa nay đừng giỡn nha.",
+   "date": "Một tin chưa từng mở",
+   "note": "Giờ nhìn tấm ảnh thấy khác hẳn"
+  },
+  {
+   "id": "ve_truong",
+   "kind": "message",
+   "day": 6,
+   "from": "Cô Hạnh",
+   "text": "Cuối tuần cô về trường cũ lấy lại cuốn học bạ của nó.",
+   "replies": [
+    {
+     "id": "hen",
+     "text": "Con đi với cô nha.",
+     "bond": 2,
+     "answer": "Để cô coi lại ngày."
+    },
+    {
+     "id": "chuc",
+     "text": "Cô đi đường cẩn thận.",
+     "bond": 0,
+     "answer": "Ừ. Con cũng ráng ăn uống."
+    }
+   ],
+   "after": "tin_cu"
+  },
+  {
+   "id": "gap_lai",
+   "kind": "message",
+   "day": 7,
+   "from": "Cô Hạnh",
+   "text": "Ừ, đi với cô. Sân trường, chiều thứ Bảy. Ăn gì trước đi rồi tới.",
+   "after": "ve_truong",
+   "wait": 1,
+   "bondMin": 5
+  },
+  {
+   "id": "hen_lai",
+   "kind": "photo",
+   "day": 7,
+   "after": "gap_lai",
+   "back": "Lần này đừng trễ.",
+   "date": "Chiều thứ bảy",
+   "note": "Khải viết thêm một dòng sau tấm ảnh"
+  },
+  {
+   "id": "giu_ky_niem",
+   "kind": "message",
+   "day": 7,
+   "from": "Cô Hạnh",
+   "text": "Thôi cô đi một mình được rồi. Con sống cho tốt nha.",
+   "after": "ve_truong",
+   "wait": 1,
+   "bondBelow": 5
+  },
+  {
+   "id": "nhom_doi_ten",
+   "kind": "message",
+   "day": 1,
+   "mark": "dieu_tra",
+   "from": "Hội Cóc Ngâm · An",
+   "text": "Đổi tên nhóm rồi nha. Thám tử Khải, bảo kê An, còn thằng Đức làm cái gì đó.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Đức làm hung thủ.",
+     "bond": 0,
+     "answer": "Đức: Giỡn hoài."
+    },
+    {
+     "id": "c2",
+     "text": "Đức làm thư ký.",
+     "bond": 0,
+     "answer": "Đức: Ờ. Tao viết cho."
+    }
+   ]
+  },
+  {
+   "id": "nhom_coc",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_minh",
+   "from": "Hội Cóc Ngâm · An",
+   "text": "Má tao gửi nửa ký cóc. Đứa nào trễ tao ăn hết.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Để phần tao!",
+     "bond": 0,
+     "answer": "An: Để rồi. Tủ lạnh, ngăn dưới. Thằng Đức ăn lén hai trái."
+    },
+    {
+     "id": "c2",
+     "text": "Đang bận.",
+     "bond": 0,
+     "answer": "An: Ờ. Để phần trong tủ lạnh."
+    }
+   ]
+  },
+  {
+   "id": "nhom_vy_1",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_vy",
+   "from": "Vy",
+   "text": "Về tới chưa? Ba ông rình dở vậy chắc đi về cũng dở.\nQua Quán Mưa thì để ý mấy cái bàn. Linh hồi đó né một cái.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Bàn nào?",
+     "bond": 0,
+     "answer": "Vy: Biết thì tui nói rồi."
+    },
+    {
+     "id": "c2",
+     "text": "Tới rồi.",
+     "bond": 0,
+     "answer": "Vy: Ờ. …Ai dạy ông nhắn kiểu đó vậy?"
+    }
+   ],
+   "not": "buoc_vy_dang"
+  },
+  {
+   "id": "nhom_vy_2",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_loan",
+   "from": "Vy",
+   "text": "Hồi đó có ông pha chế hay đứng ngó Linh.\nTui không nói ổng xấu. Tui nói ổng ngó. Ngó thì chắc thấy.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Ổng giờ ở đâu?",
+     "bond": 0,
+     "answer": "Vy: Đi dọc con đường đó, ngửi mùi cà phê."
+    },
+    {
+     "id": "c2",
+     "text": "Cảm ơn bà.",
+     "bond": 0,
+     "answer": "Vy: Khỏi. Tui nợ nó, không phải nợ ông."
+    }
+   ],
+   "not": "buoc_vy_dang"
+  },
+  {
+   "id": "nhom_vy_3",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_hau",
+   "from": "Vy",
+   "text": "Nhỏ Thảo hồi đó bán đồ khô trên mạng. Tui nhớ mùi chớ không nhớ tên trang.\nÔng gõ thử coi.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Gõ gì?",
+     "bond": 0,
+     "answer": "Vy: Gõ cái gì nó bán đó. Trời ơi."
+    },
+    {
+     "id": "c2",
+     "text": "Để tui thử.",
+     "bond": 0,
+     "answer": "Vy: Thử đi."
+    }
+   ],
+   "not": "buoc_vy_dang"
+  },
+  {
+   "id": "nhom_vy_4",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_thao",
+   "from": "Vy",
+   "text": "Tui coi lại hình lớp. Tấm nào Linh cũng đứng kế một chỗ trống.\nPhóng lớn lên thì không phải trống. Có người vừa né ra khỏi hình.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Ai?",
+     "bond": 0,
+     "answer": "Vy: Thấy được cái vai thôi."
+    },
+    {
+     "id": "c2",
+     "text": "Gửi tui coi.",
+     "bond": 0,
+     "answer": "Vy: Tui… để tui kiếm lại đã."
+    }
+   ],
+   "not": "buoc_vy_dang"
+  },
+  {
+   "id": "nhom_vy_5",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_duc",
+   "from": "Vy",
+   "text": "Tui nghe chuyện ông Đức rồi.\nTui cũng đổi chỗ ngồi. Tui có hơn gì ai.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Bà khác.",
+     "bond": 0,
+     "answer": "Vy: Khác chỗ nào? Nói coi."
+    },
+    {
+     "id": "c2",
+     "text": "…",
+     "bond": 0,
+     "answer": "Đã xem."
+    }
+   ],
+   "not": "buoc_vy_dang"
+  },
+  {
+   "id": "nhom_vy_6",
+   "kind": "message",
+   "day": 1,
+   "mark": "gap_sau",
+   "from": "Vy",
+   "text": "Khải. Linh nói người kia lúc nào cũng cách nó hai chục bước.\nBữa đó núp ở phòng giao dịch, ông biểu thằng An cách mấy bước?",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Hai chục.",
+     "bond": 0,
+     "answer": "Đã xem."
+    },
+    {
+     "id": "c2",
+     "text": "Không nhớ.",
+     "bond": 0,
+     "answer": "Đã xem."
+    }
+   ],
+   "not": "buoc_vy_dang"
+  },
+  {
+   "id": "nhom_toi_dau",
+   "kind": "message",
+   "day": 1,
+   "mark": "gap_loan",
+   "from": "Hội Cóc Ngâm · Đức",
+   "text": "Tụi bây hỏi tới đâu rồi?",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Tới quán nước.",
+     "bond": 0,
+     "answer": "Đức: Bả còn giữ sổ hả?"
+    },
+    {
+     "id": "c2",
+     "text": "Hỏi chi?",
+     "bond": 0,
+     "answer": "Đức: Hỏi cho biết."
+    }
+   ]
+  },
+  {
+   "id": "nhom_nhac_gio",
+   "kind": "message",
+   "day": 1,
+   "mark": "ran_2",
+   "from": "An",
+   "text": "Mai 6 giờ nha. Tao không nhắc nữa đâu.\n(Tao nhắc đó.)",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Tới liền.",
+     "bond": 0,
+     "answer": "Má tao nghe mày tới bả đi mua thêm vịt."
+    },
+    {
+     "id": "c2",
+     "text": "Để tao coi.",
+     "bond": 0,
+     "answer": "Ờ. Coi."
+    }
+   ],
+   "expires": "gap_thao",
+   "missed": "Khỏi trả lời cũng được. Biết rồi."
+  },
+  {
+   "id": "nhom_com_nguoi",
+   "kind": "message",
+   "day": 1,
+   "mark": "gap_thao",
+   "from": "An",
+   "text": "Má tao chờ mày tới chín giờ. Bả không nói gì hết.\nNên tao nói giùm.",
+   "not": "di_gio"
+  },
+  {
+   "id": "nhom_hop_com",
+   "kind": "message",
+   "day": 1,
+   "mark": "gap_thao",
+   "from": "An",
+   "text": "Má tao đưa hộp cơm biểu đem cho mày. Tao để trước cửa. Không gõ, sợ mày đang bận.",
+   "needs": "di_gio"
+  },
+  {
+   "id": "nhom_may_dem",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_thao",
+   "from": "Hội Cóc Ngâm · An",
+   "text": "Ê. Ba giờ sáng phòng mày còn đèn.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Sao mày biết?",
+     "bond": 0,
+     "answer": "An: Tao đi ngang."
+    },
+    {
+     "id": "c2",
+     "text": "Sắp ngủ.",
+     "bond": 0,
+     "answer": "An: Hôm qua mày cũng nói sắp."
+    }
+   ]
+  },
+  {
+   "id": "nhom_tra_tiem",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_thao",
+   "from": "An",
+   "text": "Chủ mặt bằng cho tới cuối tháng.\nThôi kệ. Lo chuyện mày trước.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Tao phụ mày kiếm chỗ.",
+     "bond": 0,
+     "answer": "Ờ. Để xong vụ này đã."
+    },
+    {
+     "id": "c2",
+     "text": "Vụ này sắp xong rồi.",
+     "bond": 0,
+     "answer": "Mày nói câu đó hồi tháng trước."
+    }
+   ]
+  },
+  {
+   "id": "nhom_goi_nho",
+   "kind": "message",
+   "day": 1,
+   "mark": "ran_3",
+   "from": "An",
+   "text": "Cuộc gọi nhỡ (3)"
+  },
+  {
+   "id": "nhom_duc_go",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_quan",
+   "from": "Đức",
+   "text": "Khải. Nếu chuyện này tìm hoài không ra, mày chịu nổi không?",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Chịu.",
+     "bond": 0,
+     "answer": "Ừ. Mày lúc nào cũng nói chịu."
+    },
+    {
+     "id": "c2",
+     "text": "Sao hỏi vậy?",
+     "bond": 0,
+     "answer": "Thôi. Không có gì."
+    }
+   ]
+  },
+  {
+   "id": "nhom_duc_viec",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_nga",
+   "from": "Đức",
+   "text": "Tao ngồi nhà ba bữa rồi. Rảnh quá không biết làm gì.\nMày ngủ được không?",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Cũng được.",
+     "bond": 0,
+     "answer": "Đã xem."
+    },
+    {
+     "id": "c2",
+     "text": "Mày ổn không?",
+     "bond": 0,
+     "answer": "Bữa nay mày mới hỏi câu đó."
+    }
+   ]
+  },
+  {
+   "id": "nhom_roi_nhom",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_duc",
+   "from": "Hội Cóc Ngâm",
+   "text": "Đức đã rời nhóm."
+  },
+  {
+   "id": "nhom_con_hai",
+   "kind": "message",
+   "day": 1,
+   "mark": "dung_tro",
+   "from": "Hội Cóc Ngâm · An",
+   "text": "Nhóm còn hai đứa, để chi nữa.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Còn tao với mày mà.",
+     "bond": 0,
+     "answer": "Đã xem."
+    },
+    {
+     "id": "c2",
+     "text": "…",
+     "bond": 0,
+     "answer": "Đã xem."
+    }
+   ]
+  },
+  {
+   "id": "nhom_duc_cuoi",
+   "kind": "message",
+   "day": 1,
+   "mark": "gap_sau",
+   "from": "Đức",
+   "text": "Mày tìm ra thì tao cũng hết. Mày có nghĩ tới khúc đó không?"
+  },
+  {
+   "id": "nhom_duc_coi_giay",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_loan",
+   "from": "Đức",
+   "text": "Phòng mày ẩm, giấy tờ mốc hết.\nĐưa tao giữ giùm xấp đó cho.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Thôi, để tao giữ.",
+     "bond": 0,
+     "answer": "Ừ. Tuỳ mày. Mốc thì đừng kêu."
+    },
+    {
+     "id": "c2",
+     "text": "Để tao coi.",
+     "bond": 0,
+     "answer": "Tối tao ghé lấy. Có nấu mì."
+    }
+   ]
+  },
+  {
+   "id": "nhom_duc_moi",
+   "kind": "message",
+   "day": 1,
+   "mark": "dung_tro",
+   "from": "Đức",
+   "text": "Tao mới hỏi được: thằng Minh dọn tiệm trong đêm.\nMày dí nó đi, chậm là mất dấu.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Ai nói mày?",
+     "bond": 0,
+     "answer": "Người ta nói. Mày đi hay không?"
+    },
+    {
+     "id": "c2",
+     "text": "Để mai tao qua.",
+     "bond": 0,
+     "answer": "Mai nó đi rồi."
+    }
+   ]
+  },
+  {
+   "id": "nhom_duc_nhau",
+   "kind": "message",
+   "day": 1,
+   "mark": "dung_tro",
+   "from": "Đức",
+   "text": "Nhậu không? Sinh nhật mày tao chưa bù.\nSáng nay luôn, tao xin nghỉ rồi.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Sáng nay tao kẹt.",
+     "bond": 0,
+     "answer": "Kẹt gì? Đi gặp ai?"
+    },
+    {
+     "id": "c2",
+     "text": "Để bữa khác.",
+     "bond": 0,
+     "answer": "Bữa khác của mày là bảy năm."
+    }
+   ],
+   "expires": "gap_sau"
+  },
+  {
+   "id": "nhom_duc_mat_to",
+   "kind": "message",
+   "day": 1,
+   "mark": "gap_sau",
+   "from": "Đức",
+   "text": "Đêm qua tao ngủ lại, có dọn giùm cái sọt rác.\nMấy tờ rách tao bỏ luôn nha.",
+   "replies": [
+    {
+     "id": "c1",
+     "text": "Tờ nào?",
+     "bond": 0,
+     "answer": "Giấy rách thì tờ nào chẳng là tờ rách."
+    },
+    {
+     "id": "c2",
+     "text": "…",
+     "bond": 0,
+     "answer": "Đã xem."
+    }
+   ]
+  },
+  {
+   "id": "nhom_dang_nhap",
+   "kind": "message",
+   "day": 1,
+   "mark": "xong_me",
+   "from": "An",
+   "text": "An đang nhập…"
+  }
+ ]
+}

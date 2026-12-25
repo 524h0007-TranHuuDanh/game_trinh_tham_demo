@@ -1,0 +1,1 @@
+{"id":"anh_bia","theme":"CINEMA","spawn":[-4.6,0,0],"placements":[{"id":"troi_sang_1","model":"troi_sang","position":[0,0,0],"yaw":0,"scale":1,"clip":"","phase":0}],"layers":[],"view":[],"bounds":[],"look":{"density":0.008,"vignette":0.2,"skyBottom":"#f6ecd0","key":"#fff0d8","reach":8,"skyTop":"#a4cade","ground":"#6a5a54","ambient":"#d8d0cc"}}

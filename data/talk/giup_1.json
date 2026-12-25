@@ -1,0 +1,63 @@
+{
+ "mark": "giup_1",
+ "lines": [
+  {
+   "who": "",
+   "text": "Đức ngồi trên bậc tiệm, ôm một xấp giấy photo. Quầng mắt nó xanh lè."
+  },
+  {
+   "who": "Đức",
+   "text": "Hai đêm. Tao lục báo cũ, rồi năn nỉ thằng bạn làm báo cho photo cái biên bản."
+  },
+  {
+   "who": "An",
+   "text": "Thư ký bữa nay siêng dữ. Có đòi lương không?"
+  },
+  {
+   "who": "Đức",
+   "text": "Đòi ly cà phê mày thiếu tao từ Tết."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Cảm ơn mày nghen Đức.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Đức gãi cổ. Nó không quen được cảm ơn."
+      },
+      {
+       "who": "Đức",
+       "text": "Cảm ơn gì. Hồi đó mày đứng dậy năm lần, tao mới đi photo có một lần."
+      }
+     ]
+    },
+    {
+     "text": "“Trong đó có gì?”",
+     "lines": [
+      {
+       "who": "Đức",
+       "text": "Thì giấy tờ. Người ta ghi vậy thì nó là vậy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "Đức",
+   "text": "Có một dòng mờ, chắc máy photo dơ. Tao đọc không ra."
+  },
+  {
+   "who": "",
+   "text": "Nó nói câu đó trước khi có ai lật tới trang hai."
+  },
+  {
+   "who": "An",
+   "text": "Ê đứng sát vô. Chụp một tấm. Ba thám tử."
+  },
+  {
+   "who": "",
+   "text": "Trong tấm hình, hai đứa cười. Đứa thứ ba đang nhìn xấp giấy."
+  }
+ ]
+}

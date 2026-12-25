@@ -1,0 +1,39 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "paperstage",
+      "runtimeExecutable": "java",
+      "runtimeArgs": [
+        "-Xms64m",
+        "-Xmx1g",
+        "-XX:+UseG1GC",
+        "-XX:MinHeapFreeRatio=10",
+        "-XX:MaxHeapFreeRatio=30",
+        "-XX:G1PeriodicGCInterval=30000",
+        "-cp",
+        "build/classes",
+        "dev.paperstage.App"
+      ],
+      "port": 8090
+    },
+    {
+      "name": "paperstage-8091",
+      "runtimeExecutable": "java",
+      "runtimeArgs": [
+        "-Xms64m",
+        "-Xmx1g",
+        "-XX:+UseG1GC",
+        "-XX:MinHeapFreeRatio=10",
+        "-XX:MaxHeapFreeRatio=30",
+        "-XX:G1PeriodicGCInterval=30000",
+        "-Dport=8091",
+        "-Dpaperstage.save=save_dev",
+        "-cp",
+        "build/classes",
+        "dev.paperstage.App"
+      ],
+      "port": 8091
+    }
+  ]
+}

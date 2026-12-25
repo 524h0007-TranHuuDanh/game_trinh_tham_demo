@@ -1,0 +1,35 @@
+{
+ "mark": "",
+ "lines": [
+  {
+   "who": "",
+   "text": "Hậu đứng im. Rồi nó lặng lẽ gấp ghế, chằng thùng đá lên xe.",
+   "need": "buoc_hau_rieng"
+  },
+  {
+   "who": "Hậu",
+   "text": "Tui đợi bảy năm coi có ai hỏi. Hỏi kiểu này thì thôi.",
+   "need": "buoc_hau_rieng"
+  },
+  {
+   "who": "",
+   "text": "Hậu nhìn quanh mấy người khách.",
+   "need": "buoc_hau_truocmat"
+  },
+  {
+   "who": "Hậu",
+   "text": "Anh nói xong chưa? Nói xong thì tránh cho tui dắt xe.",
+   "need": "buoc_hau_truocmat"
+  },
+  {
+   "who": "",
+   "text": "Người ta kéo tới chỗ xe cà phê quay phim.",
+   "need": "buoc_hau_dang"
+  },
+  {
+   "who": "",
+   "text": "Hôm sau góc đường đó trống.",
+   "need": "buoc_hau_dang"
+  }
+ ]
+}

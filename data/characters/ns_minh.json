@@ -1,0 +1,33 @@
+{
+  "base": "an",
+  "id": "ns_minh",
+  "name": "Minh",
+  "act": "KHOANH_TAY",
+  "shape": {
+    "height": 0.97,
+    "build": 0.94
+  },
+  "wear": {
+    "longSleeves": false,
+    "sleeve": 23
+  },
+  "colors": {
+    "cloth": "#c9a24e",
+    "clothShade": "#987633",
+    "shirt": "#c9a24e",
+    "trousers": "#33303a",
+    "trousersShade": "#222028",
+    "tee": "#e2dccd"
+  },
+  "headMesh": {
+    "hair": {
+      "wig": {
+        "colour": "#3b2a22",
+        "shade": "#291c17",
+        "shine": "#6a5044",
+        "art": false
+      }
+    }
+  },
+  "lines": []
+}

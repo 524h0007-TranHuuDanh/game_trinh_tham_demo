@@ -1,0 +1,111 @@
+{
+ "mark": "an_di",
+ "lines": [
+  {
+   "who": "",
+   "text": "Sáng, ba cái điện thoại reo gần như cùng lúc."
+  },
+  {
+   "who": "An",
+   "text": "Dạ… Má con sao? …Nằm viện hồi nào? …Dạ con về."
+  },
+  {
+   "who": "Đức",
+   "text": "Sếp tao. Bốn ngày không nộp bài."
+  },
+  {
+   "who": "",
+   "text": "Điện thoại Khải: “Chủ nhà: Tiền phòng hai tháng rồi nghe con.”"
+  },
+  {
+   "who": "Đức",
+   "text": "Đó. Má mày nằm viện, tao sắp mất việc, nó sắp bị đuổi. Vì cái gì? Vì một người chết bảy năm rồi."
+  },
+  {
+   "who": "An",
+   "text": "Ăn nói cho đàng hoàng."
+  },
+  {
+   "who": "Đức",
+   "text": "Tao nói đàng hoàng rồi đó. Về đi An. Má mày quan trọng hơn chuyện ma."
+  },
+  {
+   "who": "",
+   "text": "An quay qua Khải. Nó đợi."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Về với má đi. Tao lo được.”",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Lo được cái gì. …Thôi được. Tối nhắn tao. Về tới phải nhắn."
+      }
+     ]
+    },
+    {
+     "text": "“Một bữa nữa thôi.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "An đứng hình."
+      },
+      {
+       "who": "An",
+       "text": "Ờ. Không kéo.",
+       "mark": "di_trong_gian"
+      }
+     ],
+     "instead": "Mày muốn đi thì đi, tao có kéo mày theo đâu."
+    },
+    {
+     "text": "Dúi cho An tiền phòng còn lại",
+     "lines": [
+      {
+       "who": "An",
+       "text": "Mày còn nợ tiền nhà mà đưa tao?",
+       "mark": "quy_an"
+      },
+      {
+       "who": "",
+       "text": "Nó cầm, rồi để lại một nửa trên chiếu."
+      }
+     ]
+    }
+   ],
+   "limit": 8,
+   "silence": [
+    {
+     "who": "An",
+     "text": "Ờ. Im tức là hiểu rồi.",
+     "mark": "di_trong_gian"
+    }
+   ]
+  },
+  {
+   "who": "An",
+   "text": "Tao kéo mày qua đây cho mày quên. Mày thì nhờ tao qua đây để nhớ."
+  },
+  {
+   "who": "",
+   "text": "Đức đi sau. Tới cầu thang nó dừng."
+  },
+  {
+   "who": "Đức",
+   "text": "Mày cũng về đi. Tao chở."
+  },
+  {
+   "who": "Khải",
+   "text": "Mày về trước."
+  },
+  {
+   "who": "Đức",
+   "text": "…Tới nhà nhớ nhắn."
+  },
+  {
+   "who": "",
+   "text": "Nó nói xong, mặt trắng ra, đi luôn. Cửa đóng. Lần đầu từ tối sinh nhật, Khải ở một mình."
+  }
+ ]
+}

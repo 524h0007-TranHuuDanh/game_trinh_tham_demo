@@ -1,0 +1,41 @@
+{
+ "mark": "go_vy",
+ "lines": [
+  {
+   "who": "",
+   "text": "Vy hẹn ở ghế đá trước phòng giao dịch. Cô mở ví, đẩy ra một cái cùi vé."
+  },
+  {
+   "who": "Vy",
+   "text": "Tui giữ nó bảy năm. Để coi hoài cho biết mình tệ cỡ nào."
+  },
+  {
+   "who": "",
+   "text": "Vé phim suất mười giờ mười lăm đêm, ngày 7/6."
+  },
+  {
+   "choices": [
+    {
+     "text": "“Bà không có lỗi.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Vy khóc. Khóc xong cô nói: “Còn gì nhớ ra tui nhắn ông.”",
+       "mark": "vy_tin"
+      }
+     ]
+    },
+    {
+     "text": "“Phải chi bữa đó bà ừ.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Vy đứng dậy. Tin nhắn sau đó không gửi đi được nữa.",
+       "mark": "vy_chan"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

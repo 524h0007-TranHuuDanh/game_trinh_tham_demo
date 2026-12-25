@@ -1,0 +1,56 @@
+map.new pho_co
+map.theme cinema
+map.bounds -1.2 1.2 -6.5 6.5
+map.view 5 13 3
+map.spawn at=0,-0.7,0
+kit.add tk_troi at=24,0,-1.6
+kit.add tk_nen at=3,0,0.004
+kit.add tk_nha_kem at=8,-14.88,0
+kit.add tk_nha_cam at=8.05,-11.16,0
+kit.add tk_quan_hien at=8,-7.44,0
+kit.add tk_tang_xanh at=8,-7.44,3.05
+kit.add tk_nha_kem at=8.05,-3.72,0
+kit.add tk_nha_cam at=8,0.00,0
+kit.add tk_nha_kem at=8.05,3.72,0
+kit.add tk_quan_hien at=8,7.44,0
+kit.add tk_tang_xanh at=8,7.44,3.05
+kit.add tk_nha_cam at=8.05,11.16,0
+kit.add tk_nha_kem at=8,14.88,0
+kit.add tk_day_co at=7.6,-6,3.4
+kit.add tk_day_co at=7.6,6,3.4
+kit.add tk_rao at=6.4,-8.4,0
+kit.add tk_rao at=6.4,-7.2,0
+kit.add tk_rao at=6.4,-6,0
+kit.add tk_rao at=6.4,-4.8,0
+kit.add tk_rao at=6.4,-3.6,0
+kit.add tk_rao at=6.4,-2.4,0
+kit.add tk_rao at=6.4,-1.2,0
+kit.add tk_rao at=6.4,0,0
+kit.add tk_rao at=6.4,1.2,0
+kit.add tk_rao at=6.4,2.4,0
+kit.add tk_rao at=6.4,3.6,0
+kit.add tk_rao at=6.4,4.8,0
+kit.add tk_rao at=6.4,6,0
+kit.add tk_rao at=6.4,7.2,0
+kit.add tk_rao at=6.4,8.4,0
+kit.add tk_cay_xanh at=5.4,-10,0
+kit.add tk_cay_xanh at=5.4,10,0 id=cay_phai
+kit.add tk_sap_nau at=4.6,-7.2,0
+kit.add tk_sap_do at=4.6,-3.3,0
+kit.add tk_sap_xanh at=4.6,3.3,0
+kit.add tk_sap_nau at=4.6,7.2,0
+kit.add tk_den at=4.2,-5.3,0
+kit.add tk_den at=4.2,-1.45,0
+kit.add tk_den at=4.2,1.45,0
+kit.add tk_den at=4.2,5.3,0
+kit.add tk_tono at=4.1,-5.5,0
+kit.add tk_chau at=3.9,-3.9,0
+kit.add tk_gio at=3.9,-2,0
+kit.add tk_bao at=3.9,2,0
+kit.add tk_bang at=3.8,4.6,0
+kit.add tk_thung at=4,8.9,0
+kit.add tk_ghe at=4,0,0
+kit.add tk_bien at=4,-9,0
+kit.add tk_chau at=-2.2,-5,0 id=truoc_1
+kit.add tk_bui at=-2.4,7.4,0 id=truoc_2
+kit.add tk_bui at=-2.2,-3.9,0 id=truoc_3

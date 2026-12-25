@@ -1,0 +1,100 @@
+{
+  "base": "duc",
+  "id": "khach_2",
+  "name": "Cậu sinh viên",
+  "shape": {
+    "build": 0.96,
+    "waist": 0.98,
+    "belly": 0.94,
+    "height": 1,
+    "headSize": 1.05
+  },
+  "wear": {
+    "longSleeves": false,
+    "sleeve": 24,
+    "cuffs": false
+  },
+  "colors": {
+    "cloth": "#d6cfc0",
+    "clothShade": "#ada493",
+    "shirt": "#d6cfc0",
+    "trousers": "#3c465c",
+    "trousersShade": "#2a3244",
+    "tee": "#4b5a78"
+  },
+  "headMesh": {
+    "hair": {
+      "wig": {
+        "colour": "#2e2a30",
+        "shade": "#1f1c22",
+        "shine": "#4a454e",
+        "art": false
+      }
+    },
+    "gear": [
+      {
+        "rings": [
+          [
+            6.9,
+            7.1,
+            9.1,
+            0.4
+          ],
+          [
+            5.6,
+            7.3,
+            10.4,
+            0.4
+          ],
+          [
+            3.4,
+            6.9,
+            10.2,
+            0.4
+          ],
+          [
+            1,
+            5.9,
+            9,
+            0.4
+          ],
+          [
+            -0.5,
+            4.8,
+            7.6,
+            0.4
+          ]
+        ],
+        "span": 150,
+        "colour": "#dfe5e8",
+        "shade": "#b4bfc6",
+        "over": 1.6,
+        "outline": 0.08
+      }
+    ]
+  },
+  "act": "CAM_MOT_TAY_XEM",
+  "holds": {
+    "right": {
+      "shape": "card",
+      "size": [
+        7,
+        14.5,
+        0.9
+      ],
+      "color": "#23232b",
+      "glow": "#7f8fc8",
+      "at": [
+        8.6,
+        2.1,
+        0.8
+      ],
+      "turn": [
+        0,
+        0,
+        -70
+      ]
+    }
+  },
+  "lines": []
+}

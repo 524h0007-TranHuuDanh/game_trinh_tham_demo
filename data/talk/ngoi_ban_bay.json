@@ -1,0 +1,39 @@
+{
+ "mark": "ngoi_ban_bay",
+ "lines": [
+  {
+   "who": "",
+   "text": "Khải đi một mạch tới cái bàn góc sau cây cột, kéo cái ghế quay ra quầy, ngồi xuống."
+  },
+  {
+   "who": "An",
+   "text": "Uống gì?"
+  },
+  {
+   "choices": [
+    {
+     "text": "“Cà phê sữa. Nhiều sữa.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Khải không nhìn bảng."
+      }
+     ]
+    },
+    {
+     "text": "“Gì cũng được.”",
+     "lines": [
+      {
+       "who": "",
+       "text": "Lúc ly bưng ra, nó tự với tay múc thêm hai muỗng sữa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "",
+   "text": "Sau quầy, cô Loan gỡ kính xuống lau, đeo vô, rồi nhìn nữa."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "khai_c2",
+ "base": "detective_hs",
+ "name": "Khải",
+ "height": 0.95,
+ "shape": {
+  "gender": 0,
+  "headSize": 1.2,
+  "legLength": 1,
+  "build": 0.92,
+  "neck": 0.78,
+  "bust": 0.5,
+  "hips": 0.85,
+  "buttocks": 0.85,
+  "waist": 1.05,
+  "shoulders": 1.06
+ },
+ "lines": []
+}

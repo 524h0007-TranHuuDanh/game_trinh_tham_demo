@@ -1,0 +1,135 @@
+{
+ "home": "phong_ngu",
+ "zones": {
+  "phong_ngu": {
+   "name": "Phòng Khải",
+   "area": [
+    -0.75,
+    2.6,
+    -1.2,
+    1.68
+   ],
+   "fog": {
+    "color": "#030205"
+   }
+  },
+  "tang_duoi": {
+   "name": "Tầng dưới",
+   "area": [
+    -0.95,
+    2.66,
+    -12.049999999999999,
+    -8
+   ],
+   "camera": {
+    "yaw": 15,
+    "pitch": 26,
+    "fov": 26.45,
+    "distance": 8.3,
+    "target": [
+     1.35,
+     -10.25,
+     1.12
+    ],
+    "follow": 0.3,
+    "sway": 2
+   },
+   "models": [
+    "nha_duoi",
+    "cau_thang",
+    "am_sang",
+    "ly_bep",
+    "tivi_sang",
+    "canh_chinh",
+    "canh_len",
+    "canh_ve_sinh",
+    "duc_bep",
+    "an_bep",
+    "gia_dao_du",
+    "gia_dao_thieu"
+   ],
+   "stairs": {
+    "foot": [
+     2.45,
+     -8.799999999999999,
+     0
+    ],
+    "top": [
+     2.45,
+     -11.75,
+     2.6
+    ]
+   },
+   "fog": {
+    "color": "#030205"
+   }
+  },
+  "ve_sinh": {
+   "name": "Nhà vệ sinh",
+   "area": [
+    -0.1,
+    2.6,
+    -19.05,
+    -16.65
+   ],
+   "camera": {
+    "yaw": 15,
+    "pitch": 26,
+    "fov": 26.45,
+    "distance": 6,
+    "target": [
+     1.7,
+     -17.85,
+     0.85
+    ],
+    "follow": 0.2,
+    "sway": 2
+   },
+   "models": [
+    "ve_sinh",
+    "rem_tam",
+    "nuoc_tam",
+    "canh_ra"
+   ],
+   "fog": {
+    "color": "#030205"
+   }
+  },
+  "them": {
+   "name": "Bậc thềm",
+   "area": [
+    -0.5,
+    2.6,
+    -27.4,
+    -24.3
+   ],
+   "camera": {
+    "yaw": 15,
+    "pitch": 22,
+    "fov": 26.45,
+    "distance": 6.6,
+    "target": [
+     1.7,
+     -25.9,
+     1
+    ],
+    "follow": 0.2,
+    "sway": 2
+   },
+   "models": [
+    "them",
+    "shipper_nguoi",
+    "canh_vao"
+   ],
+   "fog": {
+    "color": "#030205"
+   }
+  },
+  "khung_an": {
+   "name": "Khung va chạm ẩn",
+   "models": [
+    "doc_thang"
+   ]
+  }
+ }
+}

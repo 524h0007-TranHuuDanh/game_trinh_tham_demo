@@ -1,0 +1,1514 @@
+{
+  "gender": {
+    "name": "Nữ – Nam",
+    "group": "Vóc người",
+    "ends": [
+      "nữ",
+      "nam"
+    ],
+    "neutral": 0,
+    "min": 0,
+    "max": 1,
+    "moves": [
+      {
+        "toward": {
+          "height": 1.08,
+          "body": {
+            "shoulder": [
+              15.3,
+              135.4,
+              -1
+            ],
+            "hand": 0.93,
+            "armUpper": 28.8,
+            "armLower": 26.2,
+            "legUpper": 43.2,
+            "legLower": 43.2,
+            "torso": [
+              [
+                154,
+                4.5,
+                4.2,
+                4.5
+              ],
+              [
+                145.5,
+                4.6,
+                3.7,
+                5.1
+              ],
+              [
+                142.3,
+                6.2,
+                3.6,
+                5.9
+              ],
+              [
+                140,
+                9.6,
+                3.9,
+                6.6
+              ],
+              [
+                137.6,
+                12.5,
+                4.9,
+                7.5
+              ],
+              [
+                135,
+                14.2,
+                6,
+                8.2
+              ],
+              [
+                131,
+                14.4,
+                7.5,
+                8.7
+              ],
+              [
+                127,
+                13.5,
+                8.3,
+                8.6
+              ],
+              [
+                123,
+                12.4,
+                8.5,
+                7.9
+              ],
+              [
+                119,
+                11.4,
+                8.1,
+                7.1
+              ],
+              [
+                115,
+                10.7,
+                7.7,
+                6.4
+              ],
+              [
+                111,
+                10.3,
+                7.3,
+                6
+              ],
+              [
+                107,
+                10.4,
+                7.1,
+                6
+              ],
+              [
+                103,
+                10.9,
+                7,
+                6.5
+              ],
+              [
+                99,
+                11.7,
+                7.1,
+                7.4
+              ],
+              [
+                95,
+                12.4,
+                7.1,
+                8.3
+              ],
+              [
+                90,
+                13,
+                7,
+                8.8
+              ],
+              [
+                85,
+                13.1,
+                6.7,
+                8.4
+              ],
+              [
+                82,
+                12,
+                6,
+                7
+              ],
+              [
+                78.5,
+                9.2,
+                4.6,
+                5.2
+              ]
+            ],
+            "leg": [
+              [
+                97,
+                4,
+                4,
+                5
+              ],
+              [
+                91,
+                6,
+                6.3,
+                7.4
+              ],
+              [
+                85,
+                6.9,
+                7.3,
+                7.9
+              ],
+              [
+                77,
+                6.8,
+                7.5,
+                7.1
+              ],
+              [
+                68,
+                6,
+                7.1,
+                6.3
+              ],
+              [
+                59.5,
+                5.1,
+                6.2,
+                5.3
+              ],
+              [
+                52,
+                4.45,
+                5.2,
+                4.9
+              ],
+              [
+                47,
+                4.25,
+                4.75,
+                5.05
+              ],
+              [
+                42,
+                4.27,
+                4.11,
+                5.76
+              ],
+              [
+                36,
+                4.57,
+                3.36,
+                6.51
+              ],
+              [
+                29,
+                4.39,
+                3.22,
+                6.54
+              ],
+              [
+                20,
+                3.35,
+                2.86,
+                5.06
+              ],
+              [
+                13,
+                2.72,
+                2.88,
+                3.88
+              ],
+              [
+                8,
+                2.68,
+                3.12,
+                3.57
+              ],
+              [
+                4.5,
+                2.8,
+                3.36,
+                3.58
+              ]
+            ],
+            "arm": [
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                4.55
+              ],
+              [
+                10,
+                4.55
+              ],
+              [
+                18,
+                4.15
+              ],
+              [
+                25,
+                3.7
+              ],
+              [
+                29,
+                3.65
+              ],
+              [
+                34,
+                3.75
+              ],
+              [
+                40,
+                3.25
+              ],
+              [
+                47,
+                2.6
+              ],
+              [
+                54,
+                2.3
+              ]
+            ],
+            "bust": [
+              6.6,
+              128,
+              2.8,
+              4.6
+            ],
+            "upper": {
+              "blend": 1
+            },
+            "muscle": 1
+          }
+        }
+      }
+    ]
+  },
+  "build": {
+    "name": "Gầy – đầy",
+    "group": "Vóc người",
+    "min": 0.85,
+    "max": 1.25,
+    "moves": [
+      {
+        "rows": "body.torso",
+        "at": 110,
+        "spread": 400,
+        "columns": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "rows": "body.leg",
+        "at": 50,
+        "spread": 400,
+        "columns": [
+          1,
+          2,
+          3
+        ],
+        "by": 0.8
+      },
+      {
+        "rows": "body.arm",
+        "at": 20,
+        "spread": 400,
+        "columns": [
+          1
+        ],
+        "by": 0.8
+      }
+    ]
+  },
+  "anime": {
+    "name": "Mặt thật – anime",
+    "group": "Vóc người",
+    "ends": [
+      "thật",
+      "anime"
+    ],
+    "neutral": 0,
+    "min": 0,
+    "max": 1,
+    "moves": [
+      {
+        "toward": {
+          "headMesh": {
+            "skull": {
+              "landmarks": {
+                "đỉnh sọ": {
+                  "to": [
+                    0,
+                    19,
+                    -0.8
+                  ]
+                },
+                "đỉnh sọ trước": {
+                  "to": [
+                    0,
+                    17.6,
+                    3.4
+                  ]
+                },
+                "đỉnh sọ sau": {
+                  "to": [
+                    0,
+                    17.6,
+                    -5
+                  ]
+                },
+                "trán trên": {
+                  "to": [
+                    0,
+                    15.4,
+                    5.4
+                  ]
+                },
+                "trán": {
+                  "to": [
+                    0,
+                    12.6,
+                    6.7
+                  ]
+                },
+                "giữa hai mày": {
+                  "to": [
+                    0,
+                    10.6,
+                    6.9
+                  ]
+                },
+                "gốc mũi": {
+                  "to": [
+                    0,
+                    7.9,
+                    6.4
+                  ]
+                },
+                "sống mũi": {
+                  "to": [
+                    0,
+                    6.7,
+                    7.2
+                  ]
+                },
+                "đầu mũi": {
+                  "to": [
+                    0,
+                    5.7,
+                    8.15
+                  ]
+                },
+                "dưới mũi": {
+                  "to": [
+                    0,
+                    4.3,
+                    7.2
+                  ]
+                },
+                "môi trên": {
+                  "to": [
+                    0,
+                    3.35,
+                    7.1
+                  ]
+                },
+                "khe môi trên": {
+                  "to": [
+                    0,
+                    2.84,
+                    6.78
+                  ]
+                },
+                "khe môi dưới": {
+                  "to": [
+                    0,
+                    2.845,
+                    6.77
+                  ]
+                },
+                "môi dưới": {
+                  "to": [
+                    0,
+                    2.3,
+                    6.75
+                  ]
+                },
+                "rãnh cằm": {
+                  "to": [
+                    0,
+                    1.75,
+                    6.4
+                  ]
+                },
+                "cằm": {
+                  "to": [
+                    0,
+                    0.9,
+                    6.25
+                  ]
+                },
+                "đáy cằm": {
+                  "to": [
+                    0,
+                    0.1,
+                    5.6
+                  ]
+                },
+                "gầm cằm": {
+                  "to": [
+                    0,
+                    0.9,
+                    2.4
+                  ]
+                },
+                "khoé mắt trong": {
+                  "to": [
+                    1.75,
+                    7.1,
+                    5.5
+                  ]
+                },
+                "khoé mắt ngoài": {
+                  "to": [
+                    5.1,
+                    7.6,
+                    3.7
+                  ]
+                },
+                "mi trên": {
+                  "to": [
+                    3.35,
+                    8.55,
+                    5.35
+                  ]
+                },
+                "mi dưới": {
+                  "to": [
+                    3.35,
+                    6.25,
+                    5.1
+                  ]
+                },
+                "dưới mắt": {
+                  "to": [
+                    3.3,
+                    5.15,
+                    5
+                  ]
+                },
+                "trên mắt": {
+                  "to": [
+                    3.3,
+                    9.7,
+                    5.95
+                  ]
+                },
+                "bầu mũi": {
+                  "to": [
+                    0.5,
+                    5.7,
+                    7.35
+                  ]
+                },
+                "cánh mũi": {
+                  "to": [
+                    0.75,
+                    4.95,
+                    6.65
+                  ]
+                },
+                "gốc cánh mũi": {
+                  "to": [
+                    1.1,
+                    6.2,
+                    6
+                  ]
+                },
+                "khoé miệng": {
+                  "to": [
+                    0.95,
+                    2.88,
+                    6.35
+                  ]
+                },
+                "đuôi mày": {
+                  "to": [
+                    4.5,
+                    10.5,
+                    4.9
+                  ]
+                },
+                "gò má": {
+                  "to": [
+                    4.2,
+                    4.9,
+                    4.1
+                  ]
+                },
+                "góc hàm": {
+                  "to": [
+                    4.12,
+                    2.9,
+                    0.6
+                  ]
+                },
+                "thân hàm": {
+                  "to": [
+                    2.55,
+                    1.45,
+                    3.7
+                  ]
+                },
+                "cạnh cằm": {
+                  "to": [
+                    1,
+                    0.42,
+                    5.4
+                  ]
+                },
+                "tai trên": {
+                  "to": [
+                    6.5,
+                    7.7,
+                    -1.1
+                  ]
+                },
+                "dái tai": {
+                  "to": [
+                    5.4,
+                    3.5,
+                    -0.1
+                  ]
+                },
+                "trước tai": {
+                  "to": [
+                    5.8,
+                    5.7,
+                    0.4
+                  ]
+                },
+                "sau tai": {
+                  "to": [
+                    7,
+                    6.3,
+                    -2.2
+                  ]
+                },
+                "thái dương": {
+                  "to": [
+                    6.05,
+                    12,
+                    1.6
+                  ]
+                },
+                "sọ bên": {
+                  "to": [
+                    6.45,
+                    13.6,
+                    -2.4
+                  ]
+                },
+                "vai sọ": {
+                  "to": [
+                    4.6,
+                    17.3,
+                    -1.4
+                  ]
+                },
+                "sau sọ": {
+                  "to": [
+                    0,
+                    11.6,
+                    -8.6
+                  ]
+                },
+                "gáy": {
+                  "to": [
+                    0,
+                    3.6,
+                    -5.2
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "height": {
+    "name": "Chiều cao",
+    "group": "Thân",
+    "min": 0.8,
+    "max": 1.2,
+    "moves": [
+      {
+        "values": [
+          "height"
+        ]
+      }
+    ]
+  },
+  "neck": {
+    "name": "Cổ",
+    "group": "Thân",
+    "min": 0.75,
+    "max": 1.3,
+    "moves": [
+      {
+        "rows": "body.torso",
+        "at": 149,
+        "spread": 6,
+        "columns": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "values": [
+          "body.neck"
+        ]
+      }
+    ]
+  },
+  "shoulders": {
+    "name": "Vai",
+    "group": "Thân",
+    "min": 0.8,
+    "max": 1.25,
+    "moves": [
+      {
+        "values": [
+          "body.shoulder.0"
+        ]
+      },
+      {
+        "rows": "body.torso",
+        "at": 136,
+        "spread": 5,
+        "columns": [
+          1
+        ]
+      }
+    ]
+  },
+  "trapezius": {
+    "name": "Cầu vai",
+    "group": "Thân",
+    "min": 0.75,
+    "max": 1.3,
+    "moves": [
+      {
+        "rows": "body.torso",
+        "at": 141,
+        "spread": 3.5,
+        "columns": [
+          1
+        ]
+      }
+    ]
+  },
+  "chest": {
+    "name": "Lồng ngực",
+    "group": "Thân",
+    "min": 0.8,
+    "max": 1.25,
+    "moves": [
+      {
+        "rows": "body.torso",
+        "at": 126,
+        "spread": 7,
+        "columns": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "back": {
+    "name": "Lưng dày",
+    "group": "Thân",
+    "min": 0.8,
+    "max": 1.25,
+    "moves": [
+      {
+        "rows": "body.torso",
+        "at": 130,
+        "spread": 8,
+        "columns": [
+          3
+        ]
+      }
+    ]
+  },
+  "bust": {
+    "name": "Khối ngực",
+    "group": "Thân",
+    "min": 0.5,
+    "max": 1.5,
+    "moves": [
+      {
+        "values": [
+          "body.bust.2"
+        ],
+        "by": 0.6
+      },
+      {
+        "values": [
+          "body.bust.3"
+        ],
+        "by": 0.4
+      }
+    ]
+  },
+  "bustHeight": {
+    "name": "Ngực cao thấp",
+    "group": "Thân",
+    "min": 0.97,
+    "max": 1.03,
+    "moves": [
+      {
+        "values": [
+          "body.bust.1"
+        ]
+      }
+    ]
+  },
+  "bustGap": {
+    "name": "Ngực cách nhau",
+    "group": "Thân",
+    "min": 0.85,
+    "max": 1.25,
+    "moves": [
+      {
+        "values": [
+          "body.bust.0"
+        ]
+      }
+    ]
+  },
+  "waist": {
+    "name": "Eo",
+    "group": "Thân",
+    "min": 0.75,
+    "max": 1.35,
+    "moves": [
+      {
+        "rows": "body.torso",
+        "at": 110,
+        "spread": 7,
+        "columns": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "belly": {
+    "name": "Bụng",
+    "group": "Thân",
+    "min": 0.8,
+    "max": 1.4,
+    "moves": [
+      {
+        "rows": "body.torso",
+        "at": 108,
+        "spread": 9,
+        "columns": [
+          2
+        ]
+      }
+    ]
+  },
+  "waistBack": {
+    "name": "Eo sau",
+    "group": "Thân",
+    "min": 0.8,
+    "max": 1.3,
+    "moves": [
+      {
+        "rows": "body.torso",
+        "at": 107,
+        "spread": 8,
+        "columns": [
+          3
+        ]
+      }
+    ]
+  },
+  "lowerBelly": {
+    "name": "Eo dưới",
+    "group": "Thân",
+    "min": 0.8,
+    "max": 1.25,
+    "moves": [
+      {
+        "rows": "body.torso",
+        "at": 104,
+        "spread": 4,
+        "columns": [
+          1
+        ]
+      }
+    ]
+  },
+  "hips": {
+    "name": "Hông",
+    "group": "Thân",
+    "min": 0.8,
+    "max": 1.25,
+    "moves": [
+      {
+        "rows": "body.torso",
+        "at": 88,
+        "spread": 9,
+        "columns": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "rows": "body.leg",
+        "at": 89,
+        "spread": 9,
+        "columns": [
+          1,
+          2,
+          3
+        ],
+        "by": 0.6
+      }
+    ]
+  },
+  "lowerHips": {
+    "name": "Hông dưới",
+    "group": "Thân",
+    "min": 0.8,
+    "max": 1.3,
+    "moves": [
+      {
+        "rows": "body.torso",
+        "at": 81,
+        "spread": 4,
+        "columns": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "buttocks": {
+    "name": "Mông",
+    "group": "Thân",
+    "min": 0.8,
+    "max": 1.25,
+    "moves": [
+      {
+        "rows": "body.torso",
+        "at": 90,
+        "spread": 8,
+        "columns": [
+          3
+        ]
+      },
+      {
+        "rows": "body.leg",
+        "at": 88,
+        "spread": 8,
+        "columns": [
+          3
+        ],
+        "by": 0.6
+      }
+    ]
+  },
+  "thighs": {
+    "name": "Đùi",
+    "group": "Chân",
+    "min": 0.75,
+    "max": 1.3,
+    "moves": [
+      {
+        "rows": "body.leg",
+        "at": 72,
+        "spread": 13,
+        "columns": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "knees": {
+    "name": "Đầu gối",
+    "group": "Chân",
+    "min": 0.8,
+    "max": 1.25,
+    "moves": [
+      {
+        "rows": "body.leg",
+        "at": 50,
+        "spread": 7,
+        "columns": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "calves": {
+    "name": "Bắp chân",
+    "group": "Chân",
+    "min": 0.75,
+    "max": 1.35,
+    "moves": [
+      {
+        "rows": "body.leg",
+        "at": 34,
+        "spread": 11,
+        "columns": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "calfDepth": {
+    "name": "Bắp chân dày",
+    "group": "Chân",
+    "min": 0.65,
+    "max": 1.25,
+    "moves": [
+      {
+        "rows": "body.leg",
+        "at": 30,
+        "spread": 10,
+        "columns": [
+          3
+        ]
+      }
+    ]
+  },
+  "ankles": {
+    "name": "Cổ chân",
+    "group": "Chân",
+    "min": 0.8,
+    "max": 1.35,
+    "moves": [
+      {
+        "rows": "body.leg",
+        "at": 10,
+        "spread": 8,
+        "columns": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "legLength": {
+    "name": "Chân dài",
+    "group": "Chân",
+    "min": 0.92,
+    "max": 1.06,
+    "moves": [
+      {
+        "values": [
+          "body.legUpper",
+          "body.legLower"
+        ]
+      }
+    ]
+  },
+  "upperArms": {
+    "name": "Bắp tay",
+    "group": "Tay",
+    "min": 0.75,
+    "max": 1.35,
+    "moves": [
+      {
+        "rows": "body.arm",
+        "at": 10,
+        "spread": 12,
+        "columns": [
+          1
+        ]
+      }
+    ]
+  },
+  "muscles": {
+    "name": "Cơ bắp tay",
+    "group": "Tay",
+    "min": 0,
+    "max": 2,
+    "moves": [
+      {
+        "values": [
+          "body.muscle"
+        ]
+      }
+    ]
+  },
+  "forearms": {
+    "name": "Cẳng tay",
+    "group": "Tay",
+    "min": 0.75,
+    "max": 1.3,
+    "moves": [
+      {
+        "rows": "body.arm",
+        "at": 36,
+        "spread": 13,
+        "columns": [
+          1
+        ]
+      }
+    ]
+  },
+  "wrists": {
+    "name": "Cổ tay",
+    "group": "Tay",
+    "min": 0.75,
+    "max": 1.3,
+    "moves": [
+      {
+        "rows": "body.arm",
+        "at": 52,
+        "spread": 7,
+        "columns": [
+          1
+        ]
+      }
+    ]
+  },
+  "armLength": {
+    "name": "Tay dài",
+    "group": "Tay",
+    "min": 0.92,
+    "max": 1.06,
+    "moves": [
+      {
+        "values": [
+          "body.armUpper",
+          "body.armLower"
+        ]
+      }
+    ]
+  },
+  "hands": {
+    "name": "Bàn tay",
+    "group": "Tay",
+    "min": 0.8,
+    "max": 1.25,
+    "moves": [
+      {
+        "values": [
+          "body.hand"
+        ]
+      }
+    ]
+  },
+  "crown": {
+    "name": "Đỉnh sọ",
+    "group": "Đầu",
+    "min": 0.85,
+    "max": 1.15,
+    "moves": [
+      {
+        "points": [
+          "đỉnh sọ",
+          "đỉnh sọ trước",
+          "đỉnh sọ sau",
+          "trán trên",
+          "vai sọ"
+        ],
+        "axes": [
+          0,
+          1,
+          0
+        ],
+        "around": [
+          "trán"
+        ]
+      }
+    ]
+  },
+  "faceFat": {
+    "name": "Mặt béo – gầy",
+    "group": "Mặt",
+    "min": 0.8,
+    "max": 1.5,
+    "moves": [
+      {
+        "points": [
+          "góc hàm"
+        ],
+        "axes": [
+          0.45,
+          0,
+          0
+        ],
+        "shift": [
+          0,
+          0.5,
+          1
+        ]
+      },
+      {
+        "points": [
+          "thân hàm"
+        ],
+        "axes": [
+          1,
+          0,
+          0
+        ],
+        "shift": [
+          0,
+          0.7,
+          2.2
+        ]
+      },
+      {
+        "points": [
+          "cạnh cằm"
+        ],
+        "axes": [
+          1.7,
+          0,
+          0
+        ],
+        "shift": [
+          0,
+          0.1,
+          0.1
+        ]
+      },
+      {
+        "points": [
+          "gò má"
+        ],
+        "axes": [
+          0.4,
+          0,
+          0
+        ],
+        "shift": [
+          0,
+          -1,
+          1.8
+        ]
+      },
+      {
+        "points": [
+          "trước tai"
+        ],
+        "axes": [
+          0.25,
+          0,
+          0
+        ]
+      },
+      {
+        "points": [
+          "khoé miệng"
+        ],
+        "shift": [
+          0.1,
+          0,
+          0.7
+        ]
+      },
+      {
+        "points": [
+          "gầm cằm"
+        ],
+        "shift": [
+          0,
+          -1.2,
+          0.3
+        ]
+      },
+      {
+        "points": [
+          "dưới mắt"
+        ],
+        "shift": [
+          0,
+          0.2,
+          0.7
+        ]
+      }
+    ]
+  },
+  "jaw": {
+    "name": "Hàm ngang",
+    "group": "Mặt",
+    "min": 0.8,
+    "max": 1.25,
+    "moves": [
+      {
+        "points": [
+          "góc hàm",
+          "thân hàm",
+          "cạnh cằm"
+        ],
+        "axes": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "cheeks": {
+    "name": "Gò má",
+    "group": "Mặt",
+    "min": 0.85,
+    "max": 1.15,
+    "moves": [
+      {
+        "points": [
+          "gò má"
+        ],
+        "axes": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "chin": {
+    "name": "Cằm dài",
+    "group": "Mặt",
+    "min": 0.7,
+    "max": 1.4,
+    "moves": [
+      {
+        "points": [
+          "rãnh cằm",
+          "cằm",
+          "đáy cằm",
+          "cạnh cằm"
+        ],
+        "axes": [
+          0,
+          1,
+          0
+        ],
+        "around": [
+          "khe môi dưới"
+        ]
+      }
+    ]
+  },
+  "eyes": {
+    "name": "Cỡ mắt",
+    "group": "Mặt",
+    "min": 0.7,
+    "max": 1.25,
+    "moves": [
+      {
+        "points": [
+          "khoé mắt trong",
+          "khoé mắt ngoài",
+          "mi trên",
+          "mi dưới"
+        ],
+        "axes": [
+          1,
+          1,
+          0
+        ],
+        "around": [
+          "khoé mắt trong",
+          "khoé mắt ngoài",
+          "mi trên",
+          "mi dưới"
+        ]
+      }
+    ]
+  },
+  "eyeGap": {
+    "name": "Khoảng cách mắt",
+    "group": "Mặt",
+    "min": 0.85,
+    "max": 1.15,
+    "moves": [
+      {
+        "points": [
+          "khoé mắt trong",
+          "khoé mắt ngoài",
+          "mi trên",
+          "mi dưới",
+          "trên mắt",
+          "dưới mắt"
+        ],
+        "shift": [
+          3.3,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "nose": {
+    "name": "Mũi nhô",
+    "group": "Mặt",
+    "min": 0.5,
+    "max": 1.6,
+    "moves": [
+      {
+        "points": [
+          "sống mũi",
+          "đầu mũi",
+          "dưới mũi",
+          "bầu mũi"
+        ],
+        "axes": [
+          0,
+          0,
+          1
+        ],
+        "around": [
+          "gốc cánh mũi"
+        ]
+      }
+    ]
+  },
+  "mouth": {
+    "name": "Miệng rộng",
+    "group": "Mặt",
+    "min": 0.7,
+    "max": 1.4,
+    "moves": [
+      {
+        "points": [
+          "khoé miệng"
+        ],
+        "axes": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "ears": {
+    "name": "Tai",
+    "group": "Mặt",
+    "min": 0.7,
+    "max": 1.3,
+    "moves": [
+      {
+        "points": [
+          "tai trên",
+          "dái tai",
+          "sau tai"
+        ],
+        "axes": [
+          1,
+          1,
+          1
+        ],
+        "around": [
+          "trước tai"
+        ]
+      }
+    ]
+  },
+  "headWidth": {
+    "name": "Đầu rộng",
+    "group": "Đầu",
+    "min": 0.9,
+    "max": 1.1,
+    "moves": [
+      {
+        "points": [
+          "*"
+        ],
+        "axes": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "headSize": {
+    "name": "Cỡ đầu",
+    "group": "Đầu",
+    "min": 0.8,
+    "max": 1.45,
+    "moves": [
+      {
+        "values": [
+          "headMesh.scale"
+        ]
+      }
+    ]
+  },
+  "hairLength": {
+    "name": "Tóc dài",
+    "group": "Tóc",
+    "min": 0.4,
+    "max": 1.5,
+    "moves": [
+      {
+        "values": [
+          "headMesh.hair.locks.length"
+        ]
+      }
+    ]
+  },
+  "hairVolume": {
+    "name": "Lọn tóc dày",
+    "group": "Tóc",
+    "min": 0.6,
+    "max": 1.5,
+    "moves": [
+      {
+        "values": [
+          "headMesh.hair.locks.width"
+        ]
+      }
+    ]
+  },
+  "hairWave": {
+    "name": "Tóc gợn",
+    "group": "Tóc",
+    "min": 0,
+    "max": 4,
+    "moves": [
+      {
+        "values": [
+          "headMesh.hair.locks.wave"
+        ]
+      }
+    ]
+  }
+}

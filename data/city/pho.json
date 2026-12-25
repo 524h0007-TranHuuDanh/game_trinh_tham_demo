@@ -1,0 +1,447 @@
+{
+ "title": "Phường Bảy và khu Đại học",
+ "metres": 2.1,
+ "walk": 80,
+ "nodes": {
+  "nha": [
+   52.2,
+   118.5
+  ],
+  "d_nha": [
+   42,
+   118.5
+  ],
+  "tiem": [
+   52.2,
+   115.5
+  ],
+  "d_tiem": [
+   42,
+   115.5
+  ],
+  "cho": [
+   52.2,
+   100.7
+  ],
+  "d_cho": [
+   42,
+   100.7
+  ],
+  "me": [
+   52.2,
+   100.8
+  ],
+  "d_me": [
+   42,
+   100.8
+  ],
+  "linh": [
+   52.2,
+   93.2
+  ],
+  "d_linh": [
+   42,
+   93.2
+  ],
+  "dien_may": [
+   52.2,
+   40.2
+  ],
+  "d_dien_may": [
+   42,
+   40.2
+  ],
+  "bank": [
+   52.2,
+   41.9
+  ],
+  "d_bank": [
+   42,
+   41.9
+  ],
+  "nuoc": [
+   52.2,
+   47.9
+  ],
+  "d_nuoc": [
+   42,
+   47.9
+  ],
+  "cafe": [
+   52.2,
+   35.4
+  ],
+  "d_cafe": [
+   42,
+   35.4
+  ],
+  "ben": [
+   52.2,
+   21.6
+  ],
+  "d_ben": [
+   42,
+   21.6
+  ],
+  "tap_hoa": [
+   52.2,
+   112.7
+  ],
+  "d_tap_hoa": [
+   42,
+   112.7
+  ],
+  "dh": [
+   52.2,
+   32.9
+  ],
+  "d_dh": [
+   42,
+   32.9
+  ],
+  "tro": [
+   72.6,
+   39.7
+  ],
+  "d_tro": [
+   42,
+   39.7
+  ],
+  "s_a": [
+   72.6,
+   107.9
+  ],
+  "s_b": [
+   72.6,
+   33.6
+  ],
+  "t_a": [
+   42,
+   107.9
+  ],
+  "t_b": [
+   42,
+   33.6
+  ]
+ },
+ "streets": [
+  {
+   "name": "Đường Bờ Kênh",
+   "path": [
+    "d_nha",
+    "d_tiem",
+    "d_tap_hoa",
+    "t_a",
+    "d_me",
+    "d_cho",
+    "d_linh",
+    "d_nuoc",
+    "d_bank",
+    "d_dien_may",
+    "d_tro",
+    "d_cafe",
+    "t_b",
+    "d_dh",
+    "d_ben"
+   ]
+  },
+  {
+   "name": "Hẻm 7",
+   "path": [
+    "d_nha",
+    "nha"
+   ]
+  },
+  {
+   "name": "Hẻm 14",
+   "path": [
+    "d_tiem",
+    "tiem"
+   ]
+  },
+  {
+   "name": "Hẻm 45",
+   "path": [
+    "d_cho",
+    "cho"
+   ]
+  },
+  {
+   "name": "Hẻm 45",
+   "path": [
+    "d_me",
+    "me"
+   ]
+  },
+  {
+   "name": "Hẻm 61",
+   "path": [
+    "d_linh",
+    "linh"
+   ]
+  },
+  {
+   "name": "Hẻm 174",
+   "path": [
+    "d_dien_may",
+    "dien_may"
+   ]
+  },
+  {
+   "name": "Hẻm 170",
+   "path": [
+    "d_bank",
+    "bank"
+   ]
+  },
+  {
+   "name": "Hẻm 158",
+   "path": [
+    "d_nuoc",
+    "nuoc"
+   ]
+  },
+  {
+   "name": "Hẻm 184",
+   "path": [
+    "d_cafe",
+    "cafe"
+   ]
+  },
+  {
+   "name": "Hẻm 214",
+   "path": [
+    "d_ben",
+    "ben"
+   ]
+  },
+  {
+   "name": "Hẻm 20",
+   "path": [
+    "d_tap_hoa",
+    "tap_hoa"
+   ]
+  },
+  {
+   "name": "Hẻm 190",
+   "path": [
+    "d_dh",
+    "dh"
+   ]
+  },
+  {
+   "name": "Hẻm 175",
+   "path": [
+    "d_tro",
+    "tro"
+   ]
+  },
+  {
+   "name": "Hẻm 112",
+   "path": [
+    "t_a",
+    "s_a"
+   ]
+  },
+  {
+   "name": "Hẻm 47",
+   "path": [
+    "t_b",
+    "s_b",
+    "tro"
+   ],
+   "avoid": 4
+  }
+ ],
+ "places": [
+  {
+   "id": "nha",
+   "name": "Phòng trọ",
+   "node": "nha",
+   "note": "Chỗ mình ở.",
+   "at": [
+    4.15,
+    7.4
+   ],
+   "go": {
+    "nha_linh": "cua_ve"
+   }
+  },
+  {
+   "id": "tiem",
+   "name": "Tiệm sửa xe An",
+   "node": "tiem",
+   "note": "Đầu hẻm.",
+   "at": [
+    4.15,
+    13.8
+   ],
+   "go": {
+    "phong_khai": "di_nhau"
+   }
+  },
+  {
+   "id": "cho",
+   "name": "Chợ Lò Gốm",
+   "node": "cho",
+   "note": "Bánh ướt ngon, đông từ năm giờ.",
+   "at": [
+    -4.75,
+    45.25
+   ],
+   "go": {
+    "phong_khai": "ra_pho"
+   }
+  },
+  {
+   "id": "me",
+   "name": "Nhà mẹ",
+   "node": "me",
+   "note": "Lâu rồi chưa ghé.",
+   "at": [
+    3.05,
+    45.1
+   ],
+   "go": {
+    "phong_khai": "ra_pho"
+   }
+  },
+  {
+   "id": "linh",
+   "name": "Nhà cô Hạnh",
+   "node": "linh",
+   "note": "Đức ghim chỗ này vào nhóm chat.",
+   "at": [
+    2.6,
+    61.2
+   ],
+   "go": {
+    "phong_khai": "di_nha_linh"
+   },
+   "after": "nhau"
+  },
+  {
+   "id": "dien_may",
+   "name": "Điện máy Minh",
+   "node": "dien_may",
+   "note": "Minh giờ bán đồ điện.",
+   "at": [
+    3.35,
+    173.95
+   ],
+   "go": {
+    "phong_khai": "ra_pho"
+   },
+   "after": "dieu_tra"
+  },
+  {
+   "id": "bank",
+   "name": "Phòng giao dịch",
+   "node": "bank",
+   "note": "Vy làm ở đây.",
+   "at": [
+    -3.75,
+    170.4
+   ],
+   "go": {
+    "phong_khai": "ra_pho"
+   },
+   "after": "xong_minh"
+  },
+  {
+   "id": "nuoc",
+   "name": "Quán Mưa",
+   "node": "nuoc",
+   "note": "Linh từng làm ở đây.",
+   "at": [
+    4.15,
+    157.7
+   ],
+   "go": {
+    "phong_khai": "ra_pho"
+   },
+   "after": "dieu_tra"
+  },
+  {
+   "id": "cafe",
+   "name": "Xe cà phê Hậu",
+   "node": "cafe",
+   "note": "Người pha chế cũ.",
+   "at": [
+    3.35,
+    184.25
+   ],
+   "go": {
+    "phong_khai": "ra_pho"
+   },
+   "after": "xong_loan"
+  },
+  {
+   "id": "ben",
+   "name": "Bến xe miền Tây",
+   "node": "ben",
+   "note": "Thứ Bảy, ghế chờ.",
+   "at": [
+    3.35,
+    213.65
+   ],
+   "go": {
+    "phong_khai": "ra_pho"
+   },
+   "after": "hen_thao"
+  },
+  {
+   "id": "tap_hoa",
+   "name": "Tạp hoá đầu hẻm",
+   "node": "tap_hoa",
+   "note": "Bán đủ thứ, có sim.",
+   "at": [
+    3.35,
+    19.8
+   ],
+   "go": {
+    "phong_khai": "ra_pho"
+   },
+   "after": "nhau"
+  },
+  {
+   "id": "dh",
+   "name": "Đại học Sư phạm",
+   "node": "dh",
+   "note": "Trường của Linh.",
+   "at": [
+    4.15,
+    189.5
+   ],
+   "go": {
+    "phong_khai": "ra_pho"
+   },
+   "after": "dieu_tra"
+  },
+  {
+   "id": "tro",
+   "name": "Trọ bà Sáu",
+   "node": "tro",
+   "note": "Phòng số 2.",
+   "at": [
+    24.15,
+    175.15
+   ],
+   "go": {
+    "phong_khai": "ra_pho"
+   },
+   "after": "dieu_tra"
+  }
+ ],
+ "home": {
+  "phong_khai": "nha",
+  "ban_nhau": "tiem",
+  "nha_linh": "linh",
+  "pho": "nha",
+  "tro_linh": "tro",
+  "quan_mua": "nuoc",
+  "tiem_minh": "dien_may",
+  "phong_quan": "dh",
+  "giang_duong": "dh"
+ }
+}

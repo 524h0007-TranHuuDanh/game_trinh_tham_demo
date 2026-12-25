@@ -1,0 +1,56 @@
+{
+  "base": "sau",
+  "id": "ns_chin",
+  "name": "Cô Chín",
+  "shape": {
+    "build": 1.08,
+    "belly": 1.1,
+    "waist": 0.98,
+    "height": 0.9
+  },
+  "wear": {
+    "trouserEase": 1.5,
+    "trouserFlare": 1.1
+  },
+  "colors": {
+    "cloth": "#a86a7a",
+    "clothShade": "#7f4c5a",
+    "shirt": "#a86a7a",
+    "trousers": "#3a3440",
+    "trousersShade": "#27232c",
+    "trim": "#7f4c5a"
+  },
+  "headMesh": {
+    "hair": {
+      "wig": {
+        "colour": "#2a1f1a",
+        "shade": "#1b1411",
+        "shine": "#54433a",
+        "art": false
+      }
+    }
+  },
+  "act": "QUAT_MAT",
+  "holds": {
+    "right": {
+      "shape": "card",
+      "size": [
+        19,
+        17,
+        0.5
+      ],
+      "color": "#c9a566",
+      "at": [
+        17,
+        1.5,
+        1.5
+      ],
+      "turn": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "lines": []
+}

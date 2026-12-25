@@ -1,0 +1,363 @@
+{
+ "name": "Khải",
+ "start": "16:00",
+ "speed": 1,
+ "patience": 20,
+ "needs": {
+  "suc": {
+   "name": "sức",
+   "start": 70,
+   "perHour": -4
+  },
+  "no": {
+   "name": "no",
+   "start": 60,
+   "perHour": -4
+  },
+  "tinh_tao": {
+   "name": "tỉnh táo",
+   "start": 65,
+   "perHour": -5
+  },
+  "tinh_than": {
+   "name": "tinh thần",
+   "start": 45,
+   "perHour": -3
+  },
+  "ve_sinh": {
+   "name": "vệ sinh",
+   "start": 70,
+   "perHour": -2
+  }
+ },
+ "activities": {
+  "ngu": {
+   "name": "ngủ",
+   "use": "giuong",
+   "pose": "Nằm ngủ",
+   "hours": 10,
+   "restore": {
+    "suc": 14,
+    "tinh_tao": 16,
+    "tinh_than": 5
+   },
+   "wakes": false
+  },
+  "nam_nuong": {
+   "name": "nằm nướng lướt điện thoại",
+   "use": "giuong",
+   "pose": "Nằm lướt điện thoại",
+   "hours": 0.6,
+   "weight": 1.5,
+   "restore": {
+    "tinh_than": 6,
+    "suc": 4
+   }
+  },
+  "ngam_thu": {
+   "name": "ngắm thú bông",
+   "use": "thu_bong",
+   "stays": false,
+   "hours": 0.2,
+   "weight": 0.6,
+   "restore": {
+    "tinh_than": 40
+   }
+  },
+  "cua_so": {
+   "name": "ngắm cửa sổ",
+   "use": "cua_so",
+   "hours": 0.6,
+   "weight": 1,
+   "restore": {
+    "tinh_than": 16
+   }
+  },
+  "lam_viec": {
+   "name": "ngồi máy",
+   "use": "ghe",
+   "pose": "Ngồi gõ phím",
+   "hours": 1.5,
+   "weight": 2.5,
+   "restore": {
+    "tinh_than": -2
+   },
+   "pay": 30
+  },
+  "ca_phe": {
+   "name": "uống cà phê",
+   "use": "ghe",
+   "pose": "Ngồi nhâm nhi cà phê",
+   "hours": 0.4,
+   "weight": 0.8,
+   "restore": {
+    "tinh_tao": 22
+   }
+  },
+  "luot": {
+   "name": "lướt điện thoại",
+   "use": "ghe",
+   "pose": "Ngồi lướt điện thoại",
+   "hours": 0.5,
+   "weight": 1,
+   "restore": {
+    "tinh_than": 14
+   }
+  },
+  "ra_cua": {
+   "name": "mở cửa ra hóng gió",
+   "use": "cua_chinh",
+   "stays": false,
+   "hours": 0.4,
+   "weight": 0.9,
+   "restore": {
+    "tinh_than": 14
+   }
+  },
+  "dat_com": {
+   "name": "đặt cơm",
+   "order": "com_tam",
+   "cost": 35,
+   "below": {
+    "no": 55
+   },
+   "stays": false,
+   "hours": 0.05,
+   "weight": 3
+  },
+  "nhan_hang": {
+   "name": "xuống nhận đồ",
+   "use": "shipper",
+   "stays": false,
+   "hours": 0.05,
+   "then": "an_com"
+  },
+  "an_com": {
+   "name": "ngồi ăn uống",
+   "use": "ghe",
+   "hours": 0.5
+  },
+  "pha_ca_phe": {
+   "name": "pha cà phê",
+   "use": "am_nuoc",
+   "all": true,
+   "below": {
+    "tinh_tao": 65
+   },
+   "stays": false,
+   "hours": 0.1,
+   "weight": 1.4,
+   "then": "an_com"
+  },
+  "tam": {
+   "name": "đi tắm",
+   "use": "voi_sen",
+   "all": true,
+   "below": {
+    "ve_sinh": 55
+   },
+   "stays": false,
+   "hours": 0.1,
+   "weight": 2.5
+  },
+  "danh_rang": {
+   "name": "đánh răng",
+   "use": "bon_rua",
+   "all": true,
+   "below": {
+    "ve_sinh": 75
+   },
+   "stays": false,
+   "hours": 0.05,
+   "weight": 0.8
+  },
+  "don_rac": {
+   "name": "dọn rác",
+   "use": "rac_san",
+   "all": true,
+   "stays": false,
+   "hours": 0.05,
+   "weight": 0.5,
+   "restore": {
+    "ve_sinh": 4
+   }
+  },
+  "xem_tv": {
+   "name": "xem tivi",
+   "use": "sofa",
+   "hours": 0.8,
+   "weight": 0.9,
+   "restore": {
+    "tinh_than": 22,
+    "suc": 3
+   }
+  }
+ },
+ "schedule": [
+  {
+   "from": "06:00",
+   "to": "16:00",
+   "do": [
+    "ngu"
+   ],
+   "set": {
+    "rem": true,
+    "cong_tac": false
+   }
+  },
+  {
+   "from": "16:00",
+   "to": "18:00",
+   "do": [
+    "nam_nuong",
+    "ngam_thu",
+    "ca_phe",
+    "luot",
+    "dat_com",
+    "tam",
+    "xem_tv",
+    "don_rac",
+    "danh_rang",
+    "pha_ca_phe"
+   ],
+   "set": {
+    "rem": true
+   }
+  },
+  {
+   "from": "18:00",
+   "to": "21:00",
+   "do": [
+    "cua_so",
+    "ca_phe",
+    "ngam_thu",
+    "luot",
+    "nam_nuong",
+    "ra_cua",
+    "dat_com",
+    "tam",
+    "xem_tv",
+    "pha_ca_phe"
+   ],
+   "set": {
+    "rem": false,
+    "cong_tac": true
+   }
+  },
+  {
+   "from": "21:00",
+   "to": "02:00",
+   "do": [
+    "lam_viec",
+    "ca_phe",
+    "dat_com",
+    "pha_ca_phe",
+    "tam",
+    "danh_rang",
+    "xem_tv"
+   ],
+   "set": {
+    "cong_tac": true
+   }
+  },
+  {
+   "from": "02:00",
+   "to": "06:00",
+   "do": [
+    "lam_viec",
+    "nam_nuong",
+    "cua_so",
+    "ngam_thu",
+    "luot",
+    "dat_com",
+    "danh_rang",
+    "tam",
+    "xem_tv"
+   ],
+   "set": {
+    "cong_tac": false
+   }
+  }
+ ],
+ "wallet": 150,
+ "delivery": {
+  "patience": 1,
+  "activity": "nhan_hang",
+  "arrived": "Chuông cửa: shipper tới rồi",
+  "calling": "Shipper gọi: “Anh ơi em đang đứng ngoài cửa”",
+  "left": "Shipper đợi lâu quá nên bỏ về rồi",
+  "menu": [
+   {
+    "id": "com_tam",
+    "name": "Cơm tấm sườn",
+    "price": 35,
+    "hours": 0.5,
+    "thing": "hop_com"
+   },
+   {
+    "id": "pho",
+    "name": "Phở bò",
+    "price": 45,
+    "hours": 0.6,
+    "thing": "to_pho"
+   },
+   {
+    "id": "tra_sua",
+    "name": "Trà sữa trân châu",
+    "price": 30,
+    "hours": 0.4,
+    "thing": "tra_sua"
+   }
+  ],
+  "usual": [
+   {
+    "id": "quen",
+    "name": "Cơm tấm sườn",
+    "price": 35,
+    "hours": 0.5,
+    "thing": "hop_com"
+   },
+   {
+    "after": "anh_tho",
+    "id": "quen",
+    "name": "Cơm tấm sườn, trà đào ít đá",
+    "price": 53,
+    "hours": 0.5,
+    "thing": "hop_com",
+    "arrived": "Chuông cửa. Shipper: “Cơm tấm, với trà đào ít đá như mọi khi nha anh.”"
+   }
+  ]
+ },
+ "bills": {
+  "name": "tiền nhà",
+  "every": 7,
+  "rent": 300,
+  "grace": 2
+ },
+ "upgrades": [
+  {
+   "id": "mic",
+   "name": "Mic thu âm tốt",
+   "note": "Người xem đông hơn",
+   "price": 200,
+   "viewers": 1.15
+  },
+  {
+   "id": "led",
+   "name": "Dàn đèn LED",
+   "note": "Góc máy sáng đẹp, thêm chút người xem",
+   "price": 150,
+   "viewers": 1.08,
+   "signal": "led"
+  },
+  {
+   "id": "nem",
+   "name": "Nệm mới",
+   "note": "Ngủ lại sức nhanh",
+   "price": 250,
+   "perHour": {
+    "suc": 1
+   }
+  }
+ ]
+}
