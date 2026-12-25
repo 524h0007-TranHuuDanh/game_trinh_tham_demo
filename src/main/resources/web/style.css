@@ -871,3 +871,7 @@ body.ending :is(#room-hud, #chapter, #breathe, #menu-open) { opacity: 0 !importa
 @keyframes snap { from { opacity: .75; } to { opacity: 0; } }
 @keyframes develop { 0% { opacity: 0; transform: translateY(14px) rotate(1.6deg); } 8%, 82% { opacity: 1; transform: rotate(1.6deg); } 100% { opacity: 0; } }
 @media (max-width: 600px) and (orientation: portrait) { #dialog.asking { bottom: 3%; } #lens button { bottom: 190px; right: 18px; } #lens span { bottom: 166px; right: 6px; } #lens p { bottom: 262px; } }
+
+/* Sương trắng (phòng trọ của Linh): chữ và nút vẽ bằng mực sẫm, viền sáng */
+.bright :is(#chapter, #chapter *, #room-tag, #room-prompt, #room-toast, #room-time, #room-time *, #room-needs, #room-news, #room-slots, #room-slots *, #aside, #way-goal, .way-exit) { color: #2b241d; text-shadow: 0 0 4px #fffdf6, 0 0 10px #fffdf6; }
+.bright #room-slots .ink-icon { filter: drop-shadow(0 0 2px #fffdf6); }

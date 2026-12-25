@@ -215,7 +215,7 @@ for (let y = 2; y < 240; y += 11) if (y < 96 || y > 144) { if (y % 2) at('den_du
 for (const y of [2.8, 20.4, 53, 78, 159.2, 176.5, 207, 219, 238]) at('cot_dien', 3.9, y);
 for (let y = 8; y < 240; y += 23) if (y < 96 || y > 144) { at('den_duong', 15.2, y + 6); at('cay_xanh', 22.6, y + 2); }
 for (const [x, y] of [[3.9, 4], [3.9, 24], [3.8, 58], [-4.3, 69], [15.3, 40], [3.9, 160], [3.9, 177], [-4.3, 206], [15.4, 172], [3.9, 232]]) at('xe_may', x, y);
-for (const [m, x, y] of [['sap_cho', -5, 44], ['sap_cho', -5, 47.5], ['sap_cho', -5, 51], ['xe_ca_phe', 3.8, 183], ['nguoi_di2', -4.2, 46], ['nguoi_di1', 4.1, 196], ['nguoi_di2', 15.6, 215]]) at(m, x, y);
+for (const [m, x, y] of [['sap_cho', -5, 44], ['sap_cho', -5, 47.5], ['sap_cho', -5, 51], ['xe_ca_phe', 3.8, 183], ['nguoi_di1', 4.1, 196], ['nguoi_di2', 15.6, 215]]) at(m, x, y);
 const near = (x, y) => P.some(q => Math.abs(q[1] - x) < 0.9 && Math.abs(q[2] - y) < 1.3);
 for (let y = 1; y < 240; y += 4.3) if (y < 95 || y > 146) { const x = 4.45, v = y + rnd(-1, 1), m = pick(['chau_cay', 'thung_rac', 'ban_nuoc', 'chau_cay']); if (!near(x, v) && !near(x - 0.7, v)) clutter.push([m, x, v]); }
 // tường thấp: mép phố, hai bờ kênh, hai đầu phường
@@ -260,7 +260,7 @@ talk('me', 'Mẹ', 3.6, find('nha_me')[2] + 1.7, 'me', { after: 'xong_tro', unti
 at('choi', 2.45, find('nha_hanh')[2] - 2.35, 20); at('thau_do', 3.75, find('nha_me')[2] + 1.15);
 talk('cong_xanh', 'Cổng xanh', 2.5, find('nha_hanh')[2] - 1.9, 'hanh', { verb: 'Gõ cổng', after: 'xong_dung', until: 'het', real: 'ns_hanh' });
 objects.cong_xanh.name = 'Cô Hạnh đang quét sân';
-talk('cho', 'Chị bán hàng ở chợ', -4.2, 46, null, { verb: 'Hỏi thăm' });
+talk('cho', 'Chị bán hàng ở chợ', -4.2, 46, 'di2', { verb: 'Hỏi thăm', real: 'ns_cho' });
 
 at('xe_bun', -4.8, 36); at('xe_vit', -4.8, 13); at('sap_cho', -5, 55); at('cong_truong', -5.8, 76); at('goc_bang', -5.6, 79.6);
 talk('bun', 'Cô bán bún đầu chợ', -4.3, 37.3, 'bun', { verb: 'Ăn tô bún', real: 'ns_bun' });

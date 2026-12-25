@@ -29,6 +29,7 @@ import { Track } from './track.js';
 import { Leaves } from './leaves.js';
 import { applyLook } from './look.js';
 import { Loading } from './loading.js';
+import { isBright } from './fog.js';
 
 const HINTS = {
   PLAY: 'WASD hoặc phím mũi tên để đi, Shift để chạy, Space để nhảy, lăn chuột để phóng',
@@ -189,6 +190,7 @@ class App {
     this.crowd.receive(frame.crowd, frame.tick, frame.style);
     this.talk.show(frame.cutscene?.choices ?? []);
     this.loading.watch(frame);
+    document.body.classList.toggle('bright', isBright(frame.fog?.color)); // sương trắng thì chữ phải đổi sang màu mực
     this.caption(frame);
     this.stagePanel.update(frame.human);
     this.obey(frame.view);

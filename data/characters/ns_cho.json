@@ -1,0 +1,79 @@
+{
+  "base": "co_tre",
+  "id": "ns_cho",
+  "name": "Chị bán hàng",
+  "shape": {
+    "build": 0.95,
+    "belly": 0.92,
+    "waist": 0.98,
+    "height": 0.93
+  },
+  "wear": {
+    "trouserEase": 1.5,
+    "trouserFlare": 1.1
+  },
+  "colors": {
+    "cloth": "#3f6e8a",
+    "clothShade": "#2c4f65",
+    "shirt": "#3f6e8a",
+    "trousers": "#4a4650",
+    "trousersShade": "#33303a",
+    "trim": "#2c4f65"
+  },
+  "headMesh": {
+    "hair": {
+      "wig": {
+        "colour": "#2a1f1a",
+        "shade": "#1b1411",
+        "shine": "#54433a",
+        "art": false,
+        "grain": 0.55,
+        "edge": 0.75
+      }
+    },
+    "gear": [
+      {
+        "rings": [
+          [
+            14,
+            7.8,
+            8.2,
+            -1.2
+          ],
+          [
+            9.5,
+            8.9,
+            9,
+            -1.4
+          ],
+          [
+            4.1,
+            8.7,
+            8.4,
+            -1.8
+          ],
+          [
+            -1.299999999999999,
+            8.1,
+            7,
+            -2.4
+          ],
+          [
+            -4,
+            6.6,
+            5.4,
+            -3
+          ]
+        ],
+        "span": 196,
+        "turn": 180,
+        "colour": "#2a1f1a",
+        "shade": "#1b1411",
+        "ink": "#17100f",
+        "over": 0
+      }
+    ]
+  },
+  "act": "CHONG_HONG",
+  "lines": []
+}

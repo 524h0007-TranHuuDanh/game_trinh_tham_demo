@@ -80,3 +80,6 @@ export class FogVeil {
     return this.data[j * cols + i] / 255;
   }
 }
+
+/** Màu sương sáng tới mức chữ trắng đọc không ra. */
+export const isBright = color => !!color && [1, 3, 5].reduce((sum, i) => sum + parseInt(color.slice(i, i + 2), 16), 0) > 480;

@@ -1178,10 +1178,14 @@
    "until": "het"
   },
   "cho": {
+   "model": "nguoi_di2_2",
+   "stays": true,
    "name": "Chị bán hàng ở chợ",
    "verb": "Hỏi thăm",
    "action": "talk",
    "talk": "cho",
+   "cast": "ns_cho",
+   "face": 0,
    "at": [
     -4.2,
     46,

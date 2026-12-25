@@ -16812,8 +16812,7 @@ map.place sap_cho at=-5,44,0 id=sap_cho_1
 map.place sap_cho at=-5,47.5,0 id=sap_cho_2
 map.place sap_cho at=-5,51,0 id=sap_cho_3
 map.place xe_ca_phe at=3.8,183,0 id=xe_ca_phe_1
-map.place nguoi_di2 at=-4.2,46,0 id=nguoi_di2_1
-map.place nguoi_di2 at=15.6,215,0 id=nguoi_di2_2
+map.place nguoi_di2 at=15.6,215,0 id=nguoi_di2_1
 map.place chan at=-6.8,-3,0 id=chan_1
 map.place chan at=31,-3,0 id=chan_2
 map.place chan at=-6.8,3,0 id=chan_3
@@ -16945,6 +16944,7 @@ map.place nguoi_me at=3.6,45.85,0 id=nguoi_me_1
 map.place choi at=2.45,58.85,0 yaw=20 id=choi_1
 map.place thau_do at=3.75,45.3,0 id=thau_do_1
 map.place nguoi_hanh at=2.5,59.3,0 id=nguoi_hanh_1
+map.place nguoi_di2 at=-4.2,46,0 id=nguoi_di2_2
 map.place xe_bun at=-4.8,36,0 id=xe_bun_1
 map.place xe_vit at=-4.8,13,0 id=xe_vit_1
 map.place sap_cho at=-5,55,0 id=sap_cho_4
