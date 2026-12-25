@@ -46,8 +46,8 @@
     "t": 0,
     "v": [
      0,
-     15,
-     4.3
+     14,
+     3.4
     ],
     "ease": "hold"
    }
@@ -58,7 +58,7 @@
     "v": [
      0.85,
      0,
-     0.72
+     0.76
     ],
     "ease": "hold"
    }
@@ -93,14 +93,14 @@
   {
    "t": 0,
    "face": "CUOI_HIP",
-   "amount": 0.85
+   "amount": 1
   }
  ],
  "partner": {
   "character": "an",
   "at": [
-   -0.4,
-   -0.8
+   -0.35,
+   -0.66
   ],
   "tracks": {
    "turn": [
@@ -154,15 +154,15 @@
    {
     "t": 0.5,
     "face": "CUOI_HIP",
-    "amount": 0.85
+    "amount": 1
    }
   ]
  },
  "third": {
   "character": "duc",
   "at": [
-   -0.4,
-   0.8
+   -0.35,
+   0.66
   ],
   "tracks": {
    "turn": [
@@ -208,7 +208,7 @@
    {
     "t": 0.5,
     "face": "CUOI_TUOI",
-    "amount": 0.85
+    "amount": 1
    }
   ]
  }

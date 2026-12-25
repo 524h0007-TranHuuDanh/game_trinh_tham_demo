@@ -22,6 +22,11 @@ for (let v = 0.12; v < 3.3; v += 0.16) { line([[-4.3, v], [4.3, v]], 0.006, '#4c
 fade(-4.3, 0, 8.6, 0.7, INK, 0.35); fade(-4.3, 1.7, 8.6, 1.7, INK, 0.55, 8, false);
 sheet('front', 2.77, 0, 3.4, 14, 6, '#141a2c', { ppu: 8 });
 for (let i = 0; i < 70; i++) ball(2.74, rnd(-4.2, 4.2), rnd(3.5, 5.2), rnd(0.006, 0.014), '#c9d2e8', { ppu: 16 });
+// hai vách hẻm hai bên: máy quay chéo không lộ ra ngoài map
+for (const s of [-1, 1]) {
+  box(-3.2, 2.76, s * 3.5 - 0.05, s * 3.5 + 0.05, 0, 5.2, '#5c4f4c', { all: true });
+  for (let v = 0.16; v < 3.4; v += 0.32) tube([[-3.2, s * 3.44, v], [2.75, s * 3.44, v]], 0.004, '#463a39');
+}
 // cửa cuốn tiệm kéo lưng chừng, trong tiệm còn một bóng đèn
 sheet('front', 2.73, -1.25, 0, 2.1, 2.3, '#1c1a20', { ppu: 80 }); fade(-1.05, 0, 2.1, 1.2, '#5a4434', 0.55); for (let i = 0; i < 5; i++) { const u = -0.8 + i * 0.4; rect(u, 0.55, 0.28, 0.035, '#4a3a30'); for (let k = 0; k < 3; k++) oval(u + k * 0.08, 0.59, 0.06, rnd(0.06, 0.14), pick(['#7a6a52', '#54606a', '#6a4438'])); } for (let k = 0; k < 7; k++) line([[-0.9 + k * 0.28, 1.45], [-0.9 + k * 0.28, 1.15 - rnd(0, 0.2)]], 0.018, '#8f9298', 0.7);
 sheet('front', 2.7, -1.25, 1.55, 2.14, 0.75, '#6f747c', { grain: 0.4 }); for (let v = 0.04; v < 0.75; v += 0.075) { line([[-1.07, v], [1.07, v]], 0.016, '#4a4e56', 0.9); line([[-1.07, v + 0.02], [1.07, v + 0.02]], 0.006, '#a8adb6', 0.6); } age(-1.05, 1.05, 0, 0.7, 20);
@@ -67,7 +72,7 @@ round(1.0, -0.42, 0, 0.11, 0.22, '#5a7a94', { taper: 1.25, inner: '#cfe0e8' }); 
 box(1.3, 1.55, 0.3, 0.68, 0, 0.19, '#3f6a5c', { top: '#4f7a6c', left: () => { rect(-0.1, 0.05, 0.2, 0.09, '#d9cfae'); } });
 for (const [x, y, a] of [[0.3, -0.45, 40], [0.75, 0.3, 120], [1.4, -0.7, 10], [0.2, 0.38, 80]]) can(x, y, 0, '#9aa6ae', a);
 const stool = (x, y) => { const c = '#a83a30'; box(x - 0.15, x + 0.15, y - 0.15, y + 0.15, 0.36, 0.4, c, { top: '#c04a3c', all: true }); for (const dx of [-0.13, 0.13]) for (const dy of [-0.13, 0.13]) tube([[x + dx * 1.18, y + dy * 1.18, 0], [x + dx, y + dy, 0.36]], 0.022, shade(c, 0.9)); ring(x, y, 0.401, 0.035, 0.004, shade(c, 0.6)); };
-stool(1.3, 0); stool(0.9, -0.82); stool(0.9, 0.82);
+stool(1.3, 0); stool(0.95, -0.66); stool(0.95, 0.66);
 slipper(0.3, -0.78, 0.008, 40, '#3f5a7a'); slipper(0.35, -0.68, 0.008, -15, '#3f5a7a');
 
 // bánh kem giấu dưới gầm: đoạn diễn đưa lên mặt bàn (đường prop:banh_kem)

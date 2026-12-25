@@ -875,7 +875,79 @@ sheet.add s70 shape=rect size=1x1 face=front at=0,0,0 color=#c9d2e8 jitter=0 rim
 sheet.add s71 shape=rect size=1x1 face=front at=0,0,0 color=#c9d2e8 jitter=0 rim=#0b0a0d grain=0.3 ppu=16 radius=0.009 path="2.74,1.245,4.857 2.74,1.245,4.874" side=0,-1,0
 sheet.add s72 shape=rect size=1x1 face=front at=0,0,0 color=#c9d2e8 jitter=0 rim=#0b0a0d grain=0.3 ppu=16 radius=0.013 path="2.74,-2.405,4.938 2.74,-2.405,4.963" side=0,-1,0
 sheet.add s73 shape=rect size=1x1 face=front at=0,0,0 color=#c9d2e8 jitter=0 rim=#0b0a0d grain=0.3 ppu=16 radius=0.012 path="2.74,-2.31,4.263 2.74,-2.31,4.287" side=0,-1,0
-sheet.add s74 shape=rect size=2.1x2.3 face=front at=2.73,-1.25,0 color=#1c1a20 jitter=0 rim=#0b0a0d grain=0.3 ppu=80
+sheet.add s74 shape=rect size=0.1x5.2 face=front at=-3.2,-3.5,0 color=#4f4441 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+paint.rect -0.05,0 0.1x0.65 color=#0b0a0d opacity=0.22
+paint.rect -0.05,0.65 0.1x0.65 color=#0b0a0d opacity=0.165
+paint.rect -0.05,1.3 0.1x0.65 color=#0b0a0d opacity=0.11
+paint.rect -0.05,1.95 0.1x0.65 color=#0b0a0d opacity=0.055
+paint.rect -0.05,5.19 0.1x0.01 color=#8a7772 opacity=0.45
+sheet.add s75 shape=rect size=5.96x5.2 face=left at=-0.22,-3.55,0 color=#5c4f4c jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+paint.rect -2.98,0 5.96x0.65 color=#0b0a0d opacity=0.22
+paint.rect -2.98,0.65 5.96x0.65 color=#0b0a0d opacity=0.165
+paint.rect -2.98,1.3 5.96x0.65 color=#0b0a0d opacity=0.11
+paint.rect -2.98,1.95 5.96x0.65 color=#0b0a0d opacity=0.055
+paint.rect -2.98,5.19 5.96x0.01 color=#8a7772 opacity=0.45
+sheet.add s76 shape=rect size=0.1x5.2 face=back at=2.76,-3.5,0 color=#4f4441 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+paint.rect -0.05,0 0.1x0.65 color=#0b0a0d opacity=0.22
+paint.rect -0.05,0.65 0.1x0.65 color=#0b0a0d opacity=0.165
+paint.rect -0.05,1.3 0.1x0.65 color=#0b0a0d opacity=0.11
+paint.rect -0.05,1.95 0.1x0.65 color=#0b0a0d opacity=0.055
+paint.rect -0.05,5.19 0.1x0.01 color=#8a7772 opacity=0.45
+sheet.add s77 shape=rect size=5.96x5.2 face=right at=-0.22,-3.45,0 color=#534744 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+paint.rect -2.98,0 5.96x0.65 color=#0b0a0d opacity=0.22
+paint.rect -2.98,0.65 5.96x0.65 color=#0b0a0d opacity=0.165
+paint.rect -2.98,1.3 5.96x0.65 color=#0b0a0d opacity=0.11
+paint.rect -2.98,1.95 5.96x0.65 color=#0b0a0d opacity=0.055
+paint.rect -2.98,5.19 5.96x0.01 color=#8a7772 opacity=0.45
+sheet.add s78 shape=rect size=0.1x5.96 face=top at=-3.2,-3.5,5.2 color=#6a5b57 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s79 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,-3.44,0.16 2.75,-3.44,0.16"
+sheet.add s80 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,-3.44,0.48 2.75,-3.44,0.48"
+sheet.add s81 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,-3.44,0.8 2.75,-3.44,0.8"
+sheet.add s82 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,-3.44,1.12 2.75,-3.44,1.12"
+sheet.add s83 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,-3.44,1.44 2.75,-3.44,1.44"
+sheet.add s84 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,-3.44,1.76 2.75,-3.44,1.76"
+sheet.add s85 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,-3.44,2.08 2.75,-3.44,2.08"
+sheet.add s86 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,-3.44,2.4 2.75,-3.44,2.4"
+sheet.add s87 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,-3.44,2.72 2.75,-3.44,2.72"
+sheet.add s88 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,-3.44,3.04 2.75,-3.44,3.04"
+sheet.add s89 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,-3.44,3.36 2.75,-3.44,3.36"
+sheet.add s90 shape=rect size=0.1x5.2 face=front at=-3.2,3.5,0 color=#4f4441 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+paint.rect -0.05,0 0.1x0.65 color=#0b0a0d opacity=0.22
+paint.rect -0.05,0.65 0.1x0.65 color=#0b0a0d opacity=0.165
+paint.rect -0.05,1.3 0.1x0.65 color=#0b0a0d opacity=0.11
+paint.rect -0.05,1.95 0.1x0.65 color=#0b0a0d opacity=0.055
+paint.rect -0.05,5.19 0.1x0.01 color=#8a7772 opacity=0.45
+sheet.add s91 shape=rect size=5.96x5.2 face=left at=-0.22,3.45,0 color=#5c4f4c jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+paint.rect -2.98,0 5.96x0.65 color=#0b0a0d opacity=0.22
+paint.rect -2.98,0.65 5.96x0.65 color=#0b0a0d opacity=0.165
+paint.rect -2.98,1.3 5.96x0.65 color=#0b0a0d opacity=0.11
+paint.rect -2.98,1.95 5.96x0.65 color=#0b0a0d opacity=0.055
+paint.rect -2.98,5.19 5.96x0.01 color=#8a7772 opacity=0.45
+sheet.add s92 shape=rect size=0.1x5.2 face=back at=2.76,3.5,0 color=#4f4441 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+paint.rect -0.05,0 0.1x0.65 color=#0b0a0d opacity=0.22
+paint.rect -0.05,0.65 0.1x0.65 color=#0b0a0d opacity=0.165
+paint.rect -0.05,1.3 0.1x0.65 color=#0b0a0d opacity=0.11
+paint.rect -0.05,1.95 0.1x0.65 color=#0b0a0d opacity=0.055
+paint.rect -0.05,5.19 0.1x0.01 color=#8a7772 opacity=0.45
+sheet.add s93 shape=rect size=5.96x5.2 face=right at=-0.22,3.55,0 color=#534744 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+paint.rect -2.98,0 5.96x0.65 color=#0b0a0d opacity=0.22
+paint.rect -2.98,0.65 5.96x0.65 color=#0b0a0d opacity=0.165
+paint.rect -2.98,1.3 5.96x0.65 color=#0b0a0d opacity=0.11
+paint.rect -2.98,1.95 5.96x0.65 color=#0b0a0d opacity=0.055
+paint.rect -2.98,5.19 5.96x0.01 color=#8a7772 opacity=0.45
+sheet.add s94 shape=rect size=0.1x5.96 face=top at=-3.2,3.5,5.2 color=#6a5b57 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s95 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,3.44,0.16 2.75,3.44,0.16"
+sheet.add s96 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,3.44,0.48 2.75,3.44,0.48"
+sheet.add s97 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,3.44,0.8 2.75,3.44,0.8"
+sheet.add s98 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,3.44,1.12 2.75,3.44,1.12"
+sheet.add s99 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,3.44,1.44 2.75,3.44,1.44"
+sheet.add s100 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,3.44,1.76 2.75,3.44,1.76"
+sheet.add s101 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,3.44,2.08 2.75,3.44,2.08"
+sheet.add s102 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,3.44,2.4 2.75,3.44,2.4"
+sheet.add s103 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,3.44,2.72 2.75,3.44,2.72"
+sheet.add s104 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,3.44,3.04 2.75,3.44,3.04"
+sheet.add s105 shape=rect size=1x1 face=front at=0,0,0 color=#463a39 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="-3.2,3.44,3.36 2.75,3.44,3.36"
+sheet.add s106 shape=rect size=2.1x2.3 face=front at=2.73,-1.25,0 color=#1c1a20 jitter=0 rim=#0b0a0d grain=0.3 ppu=80
 paint.rect -1.05,0 2.1x0.2 color=#5a4434 opacity=0.55
 paint.rect -1.05,0.2 2.1x0.2 color=#5a4434 opacity=0.458
 paint.rect -1.05,0.4 2.1x0.2 color=#5a4434 opacity=0.367
@@ -909,7 +981,7 @@ paint.brush -0.06,1.45 -0.06,1.054 size=0.018 color=#8f9298 opacity=0.7
 paint.brush 0.22,1.45 0.22,0.96 size=0.018 color=#8f9298 opacity=0.7
 paint.brush 0.5,1.45 0.5,1.138 size=0.018 color=#8f9298 opacity=0.7
 paint.brush 0.78,1.45 0.78,1.138 size=0.018 color=#8f9298 opacity=0.7
-sheet.add s75 shape=rect size=2.14x0.75 face=front at=2.7,-1.25,1.55 color=#6f747c jitter=0 rim=#0b0a0d grain=0.4 ppu=96
+sheet.add s107 shape=rect size=2.14x0.75 face=front at=2.7,-1.25,1.55 color=#6f747c jitter=0 rim=#0b0a0d grain=0.4 ppu=96
 paint.brush -1.07,0.04 1.07,0.04 size=0.016 color=#4a4e56 opacity=0.9
 paint.brush -1.07,0.06 1.07,0.06 size=0.006 color=#a8adb6 opacity=0.6
 paint.brush -1.07,0.115 1.07,0.115 size=0.016 color=#4a4e56 opacity=0.9
@@ -963,57 +1035,57 @@ paint.brush 0.587,0.57 0.589,0.402 size=0.007160344677586269 color=#3a363b opaci
 paint.brush 1.037,0.61 1.032,0.278 size=0.017504421150081058 color=#3a363b opacity=0.22
 paint.brush -0.929,0.685 -0.929,0.317 size=0.012288606135309025 color=#3a363b opacity=0.22
 paint.brush -0.06,0.556 -0.066,0.34 size=0.010659843556890192 color=#3a363b opacity=0.22
-sheet.add s76 shape=rect size=0.08x2.32 face=front at=2.66,-2.32,0 color=#322e37 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s108 shape=rect size=0.08x2.32 face=front at=2.66,-2.32,0 color=#322e37 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.04,0 0.08x0.29 color=#0b0a0d opacity=0.22
 paint.rect -0.04,0.29 0.08x0.29 color=#0b0a0d opacity=0.165
 paint.rect -0.04,0.58 0.08x0.29 color=#0b0a0d opacity=0.11
 paint.rect -0.04,0.87 0.08x0.29 color=#0b0a0d opacity=0.055
 paint.rect -0.04,2.31 0.08x0.01 color=#575160 opacity=0.45
-sheet.add s77 shape=rect size=0.09x2.32 face=left at=2.705,-2.36,0 color=#3a3640 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s109 shape=rect size=0.09x2.32 face=left at=2.705,-2.36,0 color=#3a3640 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.045,0 0.09x0.29 color=#0b0a0d opacity=0.22
 paint.rect -0.045,0.29 0.09x0.29 color=#0b0a0d opacity=0.165
 paint.rect -0.045,0.58 0.09x0.29 color=#0b0a0d opacity=0.11
 paint.rect -0.045,0.87 0.09x0.29 color=#0b0a0d opacity=0.055
 paint.rect -0.045,2.31 0.09x0.01 color=#575160 opacity=0.45
-sheet.add s78 shape=rect size=0.08x2.32 face=back at=2.75,-2.32,0 color=#322e37 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s110 shape=rect size=0.08x2.32 face=back at=2.75,-2.32,0 color=#322e37 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.04,0 0.08x0.29 color=#0b0a0d opacity=0.22
 paint.rect -0.04,0.29 0.08x0.29 color=#0b0a0d opacity=0.165
 paint.rect -0.04,0.58 0.08x0.29 color=#0b0a0d opacity=0.11
 paint.rect -0.04,0.87 0.08x0.29 color=#0b0a0d opacity=0.055
 paint.rect -0.04,2.31 0.08x0.01 color=#575160 opacity=0.45
-sheet.add s79 shape=rect size=0.09x2.32 face=right at=2.705,-2.28,0 color=#34313a jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s111 shape=rect size=0.09x2.32 face=right at=2.705,-2.28,0 color=#34313a jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.045,0 0.09x0.29 color=#0b0a0d opacity=0.22
 paint.rect -0.045,0.29 0.09x0.29 color=#0b0a0d opacity=0.165
 paint.rect -0.045,0.58 0.09x0.29 color=#0b0a0d opacity=0.11
 paint.rect -0.045,0.87 0.09x0.29 color=#0b0a0d opacity=0.055
 paint.rect -0.045,2.31 0.09x0.01 color=#575160 opacity=0.45
-sheet.add s80 shape=rect size=0.08x0.09 face=top at=2.66,-2.32,2.32 color=#433e4a jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s81 shape=rect size=0.08x2.32 face=front at=2.66,-0.18,0 color=#322e37 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s112 shape=rect size=0.08x0.09 face=top at=2.66,-2.32,2.32 color=#433e4a jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s113 shape=rect size=0.08x2.32 face=front at=2.66,-0.18,0 color=#322e37 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.04,0 0.08x0.29 color=#0b0a0d opacity=0.22
 paint.rect -0.04,0.29 0.08x0.29 color=#0b0a0d opacity=0.165
 paint.rect -0.04,0.58 0.08x0.29 color=#0b0a0d opacity=0.11
 paint.rect -0.04,0.87 0.08x0.29 color=#0b0a0d opacity=0.055
 paint.rect -0.04,2.31 0.08x0.01 color=#575160 opacity=0.45
-sheet.add s82 shape=rect size=0.09x2.32 face=left at=2.705,-0.22,0 color=#3a3640 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s114 shape=rect size=0.09x2.32 face=left at=2.705,-0.22,0 color=#3a3640 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.045,0 0.09x0.29 color=#0b0a0d opacity=0.22
 paint.rect -0.045,0.29 0.09x0.29 color=#0b0a0d opacity=0.165
 paint.rect -0.045,0.58 0.09x0.29 color=#0b0a0d opacity=0.11
 paint.rect -0.045,0.87 0.09x0.29 color=#0b0a0d opacity=0.055
 paint.rect -0.045,2.31 0.09x0.01 color=#575160 opacity=0.45
-sheet.add s83 shape=rect size=0.08x2.32 face=back at=2.75,-0.18,0 color=#322e37 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s115 shape=rect size=0.08x2.32 face=back at=2.75,-0.18,0 color=#322e37 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.04,0 0.08x0.29 color=#0b0a0d opacity=0.22
 paint.rect -0.04,0.29 0.08x0.29 color=#0b0a0d opacity=0.165
 paint.rect -0.04,0.58 0.08x0.29 color=#0b0a0d opacity=0.11
 paint.rect -0.04,0.87 0.08x0.29 color=#0b0a0d opacity=0.055
 paint.rect -0.04,2.31 0.08x0.01 color=#575160 opacity=0.45
-sheet.add s84 shape=rect size=0.09x2.32 face=right at=2.705,-0.14,0 color=#34313a jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s116 shape=rect size=0.09x2.32 face=right at=2.705,-0.14,0 color=#34313a jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.045,0 0.09x0.29 color=#0b0a0d opacity=0.22
 paint.rect -0.045,0.29 0.09x0.29 color=#0b0a0d opacity=0.165
 paint.rect -0.045,0.58 0.09x0.29 color=#0b0a0d opacity=0.11
 paint.rect -0.045,0.87 0.09x0.29 color=#0b0a0d opacity=0.055
 paint.rect -0.045,2.31 0.09x0.01 color=#575160 opacity=0.45
-sheet.add s85 shape=rect size=0.08x0.09 face=top at=2.66,-0.18,2.32 color=#433e4a jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s86 shape=rect size=2.1x0.46 face=front at=2.66,-1.25,2.36 color=#b8973f jitter=0 rim=#0b0a0d grain=0.3 ppu=96 roll=-0.6
+sheet.add s117 shape=rect size=0.08x0.09 face=top at=2.66,-0.18,2.32 color=#433e4a jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s118 shape=rect size=2.1x0.46 face=front at=2.66,-1.25,2.36 color=#b8973f jitter=0 rim=#0b0a0d grain=0.3 ppu=96 roll=-0.6
 paint.rect -1,0.04 2x0.38 color=#2f4a6a opacity=1
 paint.brush -0.728,0.34 -0.86,0.34 -0.86,0.23 -0.728,0.23 -0.728,0.12 -0.86,0.12 size=0.0286 color=#e8dcb8 opacity=1
 paint.brush -0.68,0.34 -0.68,0.12 -0.548,0.12 -0.548,0.34 size=0.0286 color=#e8dcb8 opacity=1
@@ -1023,7 +1095,7 @@ paint.brush 0.174,0.34 0.042,0.34 0.042,0.23 0.134,0.23 0.042,0.23 0.042,0.12 0.
 paint.brush 0.403,0.12 0.469,0.34 0.535,0.12 0.508,0.212 0.429,0.212 size=0.0286 color=#e8dcb8 opacity=1
 paint.brush 0.583,0.12 0.583,0.34 0.715,0.12 0.715,0.34 size=0.0286 color=#e8dcb8 opacity=1
 paint.brush -0.625,0.36 -0.598,0.41 size=0.022 color=#e8dcb8 opacity=1
-sheet.add s87 shape=rect size=0.62x0.7 face=front at=2.72,1.55,1.5 color=#3a2e30 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s119 shape=rect size=0.62x0.7 face=front at=2.72,1.55,1.5 color=#3a2e30 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.27,0.04 0.54x0.62 color=#c99a5a opacity=1
 layer.add sang1
 layer.set sang1 glow=1
@@ -1031,7 +1103,7 @@ paint.rect -0.27,0.04 0.54x0.62 color=#d8a862 opacity=0.6
 paint.rect -0.02,0.04 0.04x0.62 color=#3a2e30 opacity=1
 paint.rect -0.27,0.33 0.54x0.03 color=#3a2e30 opacity=1
 paint.poly -0.27,0.66 -0.02,0.66 -0.2,0.3 -0.27,0.34 color=#8a4a4a opacity=0.8
-sheet.add s88 shape=rect size=0.62x0.7 face=front at=2.72,3,1.9 color=#3a2e30 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s120 shape=rect size=0.62x0.7 face=front at=2.72,3,1.9 color=#3a2e30 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.27,0.04 0.54x0.62 color=#c99a5a opacity=1
 layer.add sang2
 layer.set sang2 glow=1
@@ -1039,110 +1111,110 @@ paint.rect -0.27,0.04 0.54x0.62 color=#d8a862 opacity=0.6
 paint.rect -0.02,0.04 0.04x0.62 color=#3a2e30 opacity=1
 paint.rect -0.27,0.33 0.54x0.03 color=#3a2e30 opacity=1
 paint.poly -0.27,0.66 -0.02,0.66 -0.2,0.3 -0.27,0.34 color=#8a4a4a opacity=0.8
-sheet.add s89 shape=rect size=1x1 face=front at=0,0,0 color=#17141a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="2.6,-4,3.05 2.6,-1,2.92 2.6,2,3 2.6,4,2.85"
-sheet.add s90 shape=rect size=1x1 face=front at=0,0,0 color=#17141a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="2.6,-4,2.92 2.6,0,2.99 2.6,4,3.1"
+sheet.add s121 shape=rect size=1x1 face=front at=0,0,0 color=#17141a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="2.6,-4,3.05 2.6,-1,2.92 2.6,2,3 2.6,4,2.85"
+sheet.add s122 shape=rect size=1x1 face=front at=0,0,0 color=#17141a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="2.6,-4,2.92 2.6,0,2.99 2.6,4,3.1"
 
 model.new nhau_den
-sheet.add s91 shape=rect size=1x1 face=front at=0,0,0 color=#201c22 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="1.75,-2.2,2.12 1.75,-1.925,2.055 1.75,-1.65,2 1.75,-1.375,1.963 1.75,-1.1,1.95 1.75,-0.825,1.963 1.75,-0.55,2 1.75,-0.275,2.055 1.75,0,2.12 1.75,0.275,2.055 1.75,0.55,2 1.75,0.825,1.963 1.75,1.1,1.95 1.75,1.375,1.963 1.75,1.65,2 1.75,1.925,2.055 1.75,2.2,2.12"
-sheet.add s92 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,-1.925,2.055 1.75,-1.925,2.005"
-sheet.add s93 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,-1.925,1.937 1.75,-1.925,2.012" side=0,-1,0
+sheet.add s123 shape=rect size=1x1 face=front at=0,0,0 color=#201c22 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="1.75,-2.2,2.12 1.75,-1.925,2.055 1.75,-1.65,2 1.75,-1.375,1.963 1.75,-1.1,1.95 1.75,-0.825,1.963 1.75,-0.55,2 1.75,-0.275,2.055 1.75,0,2.12 1.75,0.275,2.055 1.75,0.55,2 1.75,0.825,1.963 1.75,1.1,1.95 1.75,1.375,1.963 1.75,1.65,2 1.75,1.925,2.055 1.75,2.2,2.12"
+sheet.add s124 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,-1.925,2.055 1.75,-1.925,2.005"
+sheet.add s125 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,-1.925,1.937 1.75,-1.925,2.012" side=0,-1,0
 layer.add sang3
 layer.set sang3 glow=1
 paint.rect -0.1,0 0.2x0.07 color=#ffdf9e opacity=1
-sheet.add s94 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,-1.375,1.963 1.75,-1.375,1.913"
-sheet.add s95 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,-1.375,1.845 1.75,-1.375,1.92" side=0,-1,0
+sheet.add s126 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,-1.375,1.963 1.75,-1.375,1.913"
+sheet.add s127 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,-1.375,1.845 1.75,-1.375,1.92" side=0,-1,0
 layer.add sang4
 layer.set sang4 glow=1
 paint.rect -0.1,0 0.2x0.07 color=#ffdf9e opacity=1
-sheet.add s96 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,-0.825,1.963 1.75,-0.825,1.913"
-sheet.add s97 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,-0.825,1.845 1.75,-0.825,1.92" side=0,-1,0
+sheet.add s128 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,-0.825,1.963 1.75,-0.825,1.913"
+sheet.add s129 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,-0.825,1.845 1.75,-0.825,1.92" side=0,-1,0
 layer.add sang5
 layer.set sang5 glow=1
 paint.rect -0.1,0 0.2x0.07 color=#ffdf9e opacity=1
-sheet.add s98 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,-0.275,2.055 1.75,-0.275,2.005"
-sheet.add s99 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,-0.275,1.937 1.75,-0.275,2.012" side=0,-1,0
+sheet.add s130 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,-0.275,2.055 1.75,-0.275,2.005"
+sheet.add s131 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,-0.275,1.937 1.75,-0.275,2.012" side=0,-1,0
 layer.add sang6
 layer.set sang6 glow=1
 paint.rect -0.1,0 0.2x0.07 color=#ffdf9e opacity=1
-sheet.add s100 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,0.275,2.055 1.75,0.275,2.005"
-sheet.add s101 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,0.275,1.937 1.75,0.275,2.012" side=0,-1,0
+sheet.add s132 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,0.275,2.055 1.75,0.275,2.005"
+sheet.add s133 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,0.275,1.937 1.75,0.275,2.012" side=0,-1,0
 layer.add sang7
 layer.set sang7 glow=1
 paint.rect -0.1,0 0.2x0.07 color=#ffdf9e opacity=1
-sheet.add s102 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,0.825,1.963 1.75,0.825,1.913"
-sheet.add s103 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,0.825,1.845 1.75,0.825,1.92" side=0,-1,0
+sheet.add s134 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,0.825,1.963 1.75,0.825,1.913"
+sheet.add s135 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,0.825,1.845 1.75,0.825,1.92" side=0,-1,0
 layer.add sang8
 layer.set sang8 glow=1
 paint.rect -0.1,0 0.2x0.07 color=#ffdf9e opacity=1
-sheet.add s104 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,1.375,1.963 1.75,1.375,1.913"
-sheet.add s105 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,1.375,1.845 1.75,1.375,1.92" side=0,-1,0
+sheet.add s136 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,1.375,1.963 1.75,1.375,1.913"
+sheet.add s137 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,1.375,1.845 1.75,1.375,1.92" side=0,-1,0
 layer.add sang9
 layer.set sang9 glow=1
 paint.rect -0.1,0 0.2x0.07 color=#ffdf9e opacity=1
-sheet.add s106 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,1.925,2.055 1.75,1.925,2.005"
-sheet.add s107 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,1.925,1.937 1.75,1.925,2.012" side=0,-1,0
+sheet.add s138 shape=rect size=1x1 face=front at=0,0,0 color=#35303a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="1.75,1.925,2.055 1.75,1.925,2.005"
+sheet.add s139 shape=rect size=1x1 face=front at=0,0,0 color=#ffd58a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="1.75,1.925,1.937 1.75,1.925,2.012" side=0,-1,0
 layer.add sang10
 layer.set sang10 glow=1
 paint.rect -0.1,0 0.2x0.07 color=#ffdf9e opacity=1
 
 model.new nhau_xe
-sheet.add s108 shape=rect size=1x1 face=front at=0,0,0 color=#1d1b20 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.045 path="2.1,1.38,0.27 2.1,1.371,0.335 2.1,1.347,0.395 2.1,1.307,0.447 2.1,1.255,0.487 2.1,1.195,0.511 2.1,1.13,0.52 2.1,1.065,0.511 2.1,1.005,0.487 2.1,0.953,0.447 2.1,0.913,0.395 2.1,0.889,0.335 2.1,0.88,0.27 2.1,0.889,0.205 2.1,0.913,0.145 2.1,0.953,0.093 2.1,1.005,0.053 2.1,1.065,0.029 2.1,1.13,0.02 2.1,1.195,0.029 2.1,1.255,0.053 2.1,1.307,0.093 2.1,1.347,0.145 2.1,1.371,0.205 2.1,1.38,0.27"
-sheet.add s109 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.02 path="2.101,1.13,0.27 2.101,1.13,0.27 2.101,1.131,0.27 2.1,1.131,0.27 2.099,1.131,0.27 2.099,1.13,0.27 2.099,1.13,0.27 2.099,1.129,0.27 2.099,1.129,0.27 2.1,1.129,0.27 2.101,1.129,0.27 2.101,1.129,0.27 2.101,1.13,0.27"
-sheet.add s110 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,1.33,0.27"
-sheet.add s111 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,1.271,0.411"
-sheet.add s112 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,1.13,0.47"
-sheet.add s113 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,0.989,0.411"
-sheet.add s114 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,0.93,0.27"
-sheet.add s115 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,0.989,0.129"
-sheet.add s116 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,1.13,0.07"
-sheet.add s117 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,1.271,0.129"
-sheet.add s118 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.035 path="2.1,1.13,0.235 2.1,1.13,0.305" side=0,-1,0
-sheet.add s119 shape=rect size=1x1 face=front at=0,0,0 color=#1d1b20 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.045 path="2.1,2.42,0.27 2.1,2.411,0.335 2.1,2.387,0.395 2.1,2.347,0.447 2.1,2.295,0.487 2.1,2.235,0.511 2.1,2.17,0.52 2.1,2.105,0.511 2.1,2.045,0.487 2.1,1.993,0.447 2.1,1.953,0.395 2.1,1.929,0.335 2.1,1.92,0.27 2.1,1.929,0.205 2.1,1.953,0.145 2.1,1.993,0.093 2.1,2.045,0.053 2.1,2.105,0.029 2.1,2.17,0.02 2.1,2.235,0.029 2.1,2.295,0.053 2.1,2.347,0.093 2.1,2.387,0.145 2.1,2.411,0.205 2.1,2.42,0.27"
-sheet.add s120 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.02 path="2.101,2.17,0.27 2.101,2.171,0.27 2.101,2.171,0.27 2.1,2.171,0.27 2.099,2.171,0.27 2.099,2.171,0.27 2.099,2.17,0.27 2.099,2.169,0.27 2.099,2.169,0.27 2.1,2.169,0.27 2.101,2.169,0.27 2.101,2.169,0.27 2.101,2.17,0.27"
-sheet.add s121 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.37,0.27"
-sheet.add s122 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.311,0.411"
-sheet.add s123 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.17,0.47"
-sheet.add s124 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.029,0.411"
-sheet.add s125 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,1.97,0.27"
-sheet.add s126 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.029,0.129"
-sheet.add s127 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.17,0.07"
-sheet.add s128 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.311,0.129"
-sheet.add s129 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.035 path="2.1,2.17,0.235 2.1,2.17,0.305" side=0,-1,0
-sheet.add s130 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="2.1,1.13,0.27 2.1,1.35,0.72 2.1,1.45,0.9"
-sheet.add s131 shape=rect size=1x1 face=front at=0,0,0 color=#2b2830 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.025 path="2.1,1.45,0.9 2.1,1.51,1.02"
-sheet.add s132 shape=rect size=1x1 face=front at=0,0,0 color=#2b2830 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.016 path="1.94,1.51,1.02 2.2,1.51,1.03"
-sheet.add s133 shape=rect size=0.28x0.24 face=top at=1.98,1.45,0.56 color=#8a3a34 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 puff=0.24 soft=0.08
-sheet.add s134 shape=rect size=0.61x0.22 face=top at=1.99,1.895,0.6 color=#24212a jitter=0 rim=#0b0a0d grain=0.3 ppu=96 puff=0.1 soft=0.05
-sheet.add s135 shape=rect size=1x1 face=front at=0,0,0 color=#8a3a34 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.09 path="2.1,1.55,0.46 2.1,2.1,0.55"
-sheet.add s136 shape=rect size=1x1 face=front at=0,0,0 color=#6d7078 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.13 path="2.08,1.7,0.276 2.08,1.7,0.484" side=0,-1,0
-sheet.add s137 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.035 path="2.15,1.75,0.25 2.15,2.4,0.3"
-sheet.add s138 shape=rect size=1x1 face=front at=0,0,0 color=#c9c6b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.055 path="2.1,1.32,0.795 2.1,1.32,0.905" side=0,-1,0
-sheet.add s139 shape=rect size=1x1 face=front at=0,0,0 color=#b0453a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.035 path="2.1,2.25,0.625 2.1,2.25,0.695" side=0,-1,0
-sheet.add s140 shape=rect size=1x1 face=front at=0,0,0 color=#28252c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.062 path="2.59,-2.1,0.07 2.582,-2.038,0.07 2.558,-1.98,0.07 2.52,-1.93,0.07 2.47,-1.892,0.07 2.412,-1.868,0.07 2.35,-1.86,0.07 2.288,-1.868,0.07 2.23,-1.892,0.07 2.18,-1.93,0.07 2.142,-1.98,0.07 2.118,-2.038,0.07 2.11,-2.1,0.07 2.118,-2.162,0.07 2.142,-2.22,0.07 2.18,-2.27,0.07 2.23,-2.308,0.07 2.288,-2.332,0.07 2.35,-2.34,0.07 2.412,-2.332,0.07 2.47,-2.308,0.07 2.52,-2.27,0.07 2.558,-2.22,0.07 2.582,-2.162,0.07 2.59,-2.1,0.07"
-sheet.add s141 shape=rect size=1x1 face=front at=0,0,0 color=#201e24 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.062 path="2.59,-2.1,0.2 2.582,-2.038,0.2 2.558,-1.98,0.2 2.52,-1.93,0.2 2.47,-1.892,0.2 2.412,-1.868,0.2 2.35,-1.86,0.2 2.288,-1.868,0.2 2.23,-1.892,0.2 2.18,-1.93,0.2 2.142,-1.98,0.2 2.118,-2.038,0.2 2.11,-2.1,0.2 2.118,-2.162,0.2 2.142,-2.22,0.2 2.18,-2.27,0.2 2.23,-2.308,0.2 2.288,-2.332,0.2 2.35,-2.34,0.2 2.412,-2.332,0.2 2.47,-2.308,0.2 2.52,-2.27,0.2 2.558,-2.22,0.2 2.582,-2.162,0.2 2.59,-2.1,0.2"
-sheet.add s142 shape=rect size=1x1 face=front at=0,0,0 color=#28252c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.062 path="2.59,-2.1,0.33 2.582,-2.038,0.33 2.558,-1.98,0.33 2.52,-1.93,0.33 2.47,-1.892,0.33 2.412,-1.868,0.33 2.35,-1.86,0.33 2.288,-1.868,0.33 2.23,-1.892,0.33 2.18,-1.93,0.33 2.142,-1.98,0.33 2.118,-2.038,0.33 2.11,-2.1,0.33 2.118,-2.162,0.33 2.142,-2.22,0.33 2.18,-2.27,0.33 2.23,-2.308,0.33 2.288,-2.332,0.33 2.35,-2.34,0.33 2.412,-2.332,0.33 2.47,-2.308,0.33 2.52,-2.27,0.33 2.558,-2.22,0.33 2.582,-2.162,0.33 2.59,-2.1,0.33"
-sheet.add s143 shape=rect size=1x1 face=front at=0,0,0 color=#201e24 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.062 path="2.59,-2.1,0.46 2.582,-2.038,0.46 2.558,-1.98,0.46 2.52,-1.93,0.46 2.47,-1.892,0.46 2.412,-1.868,0.46 2.35,-1.86,0.46 2.288,-1.868,0.46 2.23,-1.892,0.46 2.18,-1.93,0.46 2.142,-1.98,0.46 2.118,-2.038,0.46 2.11,-2.1,0.46 2.118,-2.162,0.46 2.142,-2.22,0.46 2.18,-2.27,0.46 2.23,-2.308,0.46 2.288,-2.332,0.46 2.35,-2.34,0.46 2.412,-2.332,0.46 2.47,-2.308,0.46 2.52,-2.27,0.46 2.558,-2.22,0.46 2.582,-2.162,0.46 2.59,-2.1,0.46"
-sheet.add s144 shape=rect size=0.52x0.3 face=front at=2.25,0.24,0 color=#77322d jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s140 shape=rect size=1x1 face=front at=0,0,0 color=#1d1b20 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.045 path="2.1,1.38,0.27 2.1,1.371,0.335 2.1,1.347,0.395 2.1,1.307,0.447 2.1,1.255,0.487 2.1,1.195,0.511 2.1,1.13,0.52 2.1,1.065,0.511 2.1,1.005,0.487 2.1,0.953,0.447 2.1,0.913,0.395 2.1,0.889,0.335 2.1,0.88,0.27 2.1,0.889,0.205 2.1,0.913,0.145 2.1,0.953,0.093 2.1,1.005,0.053 2.1,1.065,0.029 2.1,1.13,0.02 2.1,1.195,0.029 2.1,1.255,0.053 2.1,1.307,0.093 2.1,1.347,0.145 2.1,1.371,0.205 2.1,1.38,0.27"
+sheet.add s141 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.02 path="2.101,1.13,0.27 2.101,1.13,0.27 2.101,1.131,0.27 2.1,1.131,0.27 2.099,1.131,0.27 2.099,1.13,0.27 2.099,1.13,0.27 2.099,1.129,0.27 2.099,1.129,0.27 2.1,1.129,0.27 2.101,1.129,0.27 2.101,1.129,0.27 2.101,1.13,0.27"
+sheet.add s142 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,1.33,0.27"
+sheet.add s143 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,1.271,0.411"
+sheet.add s144 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,1.13,0.47"
+sheet.add s145 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,0.989,0.411"
+sheet.add s146 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,0.93,0.27"
+sheet.add s147 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,0.989,0.129"
+sheet.add s148 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,1.13,0.07"
+sheet.add s149 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,1.13,0.27 2.1,1.271,0.129"
+sheet.add s150 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.035 path="2.1,1.13,0.235 2.1,1.13,0.305" side=0,-1,0
+sheet.add s151 shape=rect size=1x1 face=front at=0,0,0 color=#1d1b20 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.045 path="2.1,2.42,0.27 2.1,2.411,0.335 2.1,2.387,0.395 2.1,2.347,0.447 2.1,2.295,0.487 2.1,2.235,0.511 2.1,2.17,0.52 2.1,2.105,0.511 2.1,2.045,0.487 2.1,1.993,0.447 2.1,1.953,0.395 2.1,1.929,0.335 2.1,1.92,0.27 2.1,1.929,0.205 2.1,1.953,0.145 2.1,1.993,0.093 2.1,2.045,0.053 2.1,2.105,0.029 2.1,2.17,0.02 2.1,2.235,0.029 2.1,2.295,0.053 2.1,2.347,0.093 2.1,2.387,0.145 2.1,2.411,0.205 2.1,2.42,0.27"
+sheet.add s152 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.02 path="2.101,2.17,0.27 2.101,2.171,0.27 2.101,2.171,0.27 2.1,2.171,0.27 2.099,2.171,0.27 2.099,2.171,0.27 2.099,2.17,0.27 2.099,2.169,0.27 2.099,2.169,0.27 2.1,2.169,0.27 2.101,2.169,0.27 2.101,2.169,0.27 2.101,2.17,0.27"
+sheet.add s153 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.37,0.27"
+sheet.add s154 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.311,0.411"
+sheet.add s155 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.17,0.47"
+sheet.add s156 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.029,0.411"
+sheet.add s157 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,1.97,0.27"
+sheet.add s158 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.029,0.129"
+sheet.add s159 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.17,0.07"
+sheet.add s160 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="2.1,2.17,0.27 2.1,2.311,0.129"
+sheet.add s161 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.035 path="2.1,2.17,0.235 2.1,2.17,0.305" side=0,-1,0
+sheet.add s162 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.03 path="2.1,1.13,0.27 2.1,1.35,0.72 2.1,1.45,0.9"
+sheet.add s163 shape=rect size=1x1 face=front at=0,0,0 color=#2b2830 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.025 path="2.1,1.45,0.9 2.1,1.51,1.02"
+sheet.add s164 shape=rect size=1x1 face=front at=0,0,0 color=#2b2830 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.016 path="1.94,1.51,1.02 2.2,1.51,1.03"
+sheet.add s165 shape=rect size=0.28x0.24 face=top at=1.98,1.45,0.56 color=#8a3a34 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 puff=0.24 soft=0.08
+sheet.add s166 shape=rect size=0.61x0.22 face=top at=1.99,1.895,0.6 color=#24212a jitter=0 rim=#0b0a0d grain=0.3 ppu=96 puff=0.1 soft=0.05
+sheet.add s167 shape=rect size=1x1 face=front at=0,0,0 color=#8a3a34 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.09 path="2.1,1.55,0.46 2.1,2.1,0.55"
+sheet.add s168 shape=rect size=1x1 face=front at=0,0,0 color=#6d7078 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.13 path="2.08,1.7,0.276 2.08,1.7,0.484" side=0,-1,0
+sheet.add s169 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.035 path="2.15,1.75,0.25 2.15,2.4,0.3"
+sheet.add s170 shape=rect size=1x1 face=front at=0,0,0 color=#c9c6b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.055 path="2.1,1.32,0.795 2.1,1.32,0.905" side=0,-1,0
+sheet.add s171 shape=rect size=1x1 face=front at=0,0,0 color=#b0453a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.035 path="2.1,2.25,0.625 2.1,2.25,0.695" side=0,-1,0
+sheet.add s172 shape=rect size=1x1 face=front at=0,0,0 color=#28252c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.062 path="2.59,-2.1,0.07 2.582,-2.038,0.07 2.558,-1.98,0.07 2.52,-1.93,0.07 2.47,-1.892,0.07 2.412,-1.868,0.07 2.35,-1.86,0.07 2.288,-1.868,0.07 2.23,-1.892,0.07 2.18,-1.93,0.07 2.142,-1.98,0.07 2.118,-2.038,0.07 2.11,-2.1,0.07 2.118,-2.162,0.07 2.142,-2.22,0.07 2.18,-2.27,0.07 2.23,-2.308,0.07 2.288,-2.332,0.07 2.35,-2.34,0.07 2.412,-2.332,0.07 2.47,-2.308,0.07 2.52,-2.27,0.07 2.558,-2.22,0.07 2.582,-2.162,0.07 2.59,-2.1,0.07"
+sheet.add s173 shape=rect size=1x1 face=front at=0,0,0 color=#201e24 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.062 path="2.59,-2.1,0.2 2.582,-2.038,0.2 2.558,-1.98,0.2 2.52,-1.93,0.2 2.47,-1.892,0.2 2.412,-1.868,0.2 2.35,-1.86,0.2 2.288,-1.868,0.2 2.23,-1.892,0.2 2.18,-1.93,0.2 2.142,-1.98,0.2 2.118,-2.038,0.2 2.11,-2.1,0.2 2.118,-2.162,0.2 2.142,-2.22,0.2 2.18,-2.27,0.2 2.23,-2.308,0.2 2.288,-2.332,0.2 2.35,-2.34,0.2 2.412,-2.332,0.2 2.47,-2.308,0.2 2.52,-2.27,0.2 2.558,-2.22,0.2 2.582,-2.162,0.2 2.59,-2.1,0.2"
+sheet.add s174 shape=rect size=1x1 face=front at=0,0,0 color=#28252c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.062 path="2.59,-2.1,0.33 2.582,-2.038,0.33 2.558,-1.98,0.33 2.52,-1.93,0.33 2.47,-1.892,0.33 2.412,-1.868,0.33 2.35,-1.86,0.33 2.288,-1.868,0.33 2.23,-1.892,0.33 2.18,-1.93,0.33 2.142,-1.98,0.33 2.118,-2.038,0.33 2.11,-2.1,0.33 2.118,-2.162,0.33 2.142,-2.22,0.33 2.18,-2.27,0.33 2.23,-2.308,0.33 2.288,-2.332,0.33 2.35,-2.34,0.33 2.412,-2.332,0.33 2.47,-2.308,0.33 2.52,-2.27,0.33 2.558,-2.22,0.33 2.582,-2.162,0.33 2.59,-2.1,0.33"
+sheet.add s175 shape=rect size=1x1 face=front at=0,0,0 color=#201e24 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.062 path="2.59,-2.1,0.46 2.582,-2.038,0.46 2.558,-1.98,0.46 2.52,-1.93,0.46 2.47,-1.892,0.46 2.412,-1.868,0.46 2.35,-1.86,0.46 2.288,-1.868,0.46 2.23,-1.892,0.46 2.18,-1.93,0.46 2.142,-1.98,0.46 2.118,-2.038,0.46 2.11,-2.1,0.46 2.118,-2.162,0.46 2.142,-2.22,0.46 2.18,-2.27,0.46 2.23,-2.308,0.46 2.288,-2.332,0.46 2.35,-2.34,0.46 2.412,-2.332,0.46 2.47,-2.308,0.46 2.52,-2.27,0.46 2.558,-2.22,0.46 2.582,-2.162,0.46 2.59,-2.1,0.46"
+sheet.add s176 shape=rect size=0.52x0.3 face=front at=2.25,0.24,0 color=#77322d jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.26,0 0.52x0.037 color=#0b0a0d opacity=0.22
 paint.rect -0.26,0.037 0.52x0.037 color=#0b0a0d opacity=0.165
 paint.rect -0.26,0.075 0.52x0.037 color=#0b0a0d opacity=0.11
 paint.rect -0.26,0.112 0.52x0.037 color=#0b0a0d opacity=0.055
 paint.rect -0.26,0.29 0.52x0.01 color=#cf574e opacity=0.45
-sheet.add s145 shape=rect size=0.3x0.3 face=left at=2.4,-0.02,0 color=#8a3a34 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s177 shape=rect size=0.3x0.3 face=left at=2.4,-0.02,0 color=#8a3a34 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0 0.3x0.037 color=#0b0a0d opacity=0.22
 paint.rect -0.15,0.037 0.3x0.037 color=#0b0a0d opacity=0.165
 paint.rect -0.15,0.075 0.3x0.037 color=#0b0a0d opacity=0.11
 paint.rect -0.15,0.112 0.3x0.037 color=#0b0a0d opacity=0.055
 paint.rect -0.15,0.29 0.3x0.01 color=#cf574e opacity=0.45
-sheet.add s146 shape=rect size=0.52x0.3 face=top at=2.25,0.24,0.3 color=#a04a40 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s147 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.4,0.05,0.3 2.4,0.05,0.38"
-sheet.add s148 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.4,0.43,0.3 2.4,0.43,0.38"
-sheet.add s149 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.4,0.05,0.38 2.4,0.43,0.38"
-sheet.add s150 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.3,0.62,0.012 2.389,0.907,0.012"
-sheet.add s151 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="2.322,0.62,0.012 2.319,0.631,0.012 2.311,0.639,0.012 2.3,0.642,0.012 2.289,0.639,0.012 2.281,0.631,0.012 2.278,0.62,0.012 2.281,0.609,0.012 2.289,0.601,0.012 2.3,0.598,0.012 2.311,0.601,0.012 2.319,0.609,0.012 2.322,0.62,0.012"
-sheet.add s152 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.3,0.72,0.012 2.24,1.014,0.012"
-sheet.add s153 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="2.322,0.72,0.012 2.319,0.731,0.012 2.311,0.739,0.012 2.3,0.742,0.012 2.289,0.739,0.012 2.281,0.731,0.012 2.278,0.72,0.012 2.281,0.709,0.012 2.289,0.701,0.012 2.3,0.698,0.012 2.311,0.701,0.012 2.319,0.709,0.012 2.322,0.72,0.012"
-sheet.add s154 shape=rect size=0.905x0.34 face=front at=2.306,3,0 color=#6b4a3e jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.28
+sheet.add s178 shape=rect size=0.52x0.3 face=top at=2.25,0.24,0.3 color=#a04a40 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s179 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.4,0.05,0.3 2.4,0.05,0.38"
+sheet.add s180 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.4,0.43,0.3 2.4,0.43,0.38"
+sheet.add s181 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.4,0.05,0.38 2.4,0.43,0.38"
+sheet.add s182 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.3,0.62,0.012 2.389,0.907,0.012"
+sheet.add s183 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="2.322,0.62,0.012 2.319,0.631,0.012 2.311,0.639,0.012 2.3,0.642,0.012 2.289,0.639,0.012 2.281,0.631,0.012 2.278,0.62,0.012 2.281,0.609,0.012 2.289,0.601,0.012 2.3,0.598,0.012 2.311,0.601,0.012 2.319,0.609,0.012 2.322,0.62,0.012"
+sheet.add s184 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.3,0.72,0.012 2.24,1.014,0.012"
+sheet.add s185 shape=rect size=1x1 face=front at=0,0,0 color=#a9b0b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.008 path="2.322,0.72,0.012 2.319,0.731,0.012 2.311,0.739,0.012 2.3,0.742,0.012 2.289,0.739,0.012 2.281,0.731,0.012 2.278,0.72,0.012 2.281,0.709,0.012 2.289,0.701,0.012 2.3,0.698,0.012 2.311,0.701,0.012 2.319,0.709,0.012 2.322,0.72,0.012"
+sheet.add s186 shape=rect size=0.905x0.34 face=front at=2.306,3,0 color=#6b4a3e jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.28
 paint.rect -0.452,0 0.905x0.043 color=#0b0a0d opacity=0.25
 paint.rect -0.452,0.043 0.905x0.043 color=#0b0a0d opacity=0.188
 paint.rect -0.452,0.085 0.905x0.043 color=#0b0a0d opacity=0.125
@@ -1153,69 +1225,69 @@ paint.ellipse 0.288,0.124 0.053x0.067 color=#3f4a3c opacity=0.3
 paint.ellipse -0.204,0.138 0.042x0.07 color=#3f4a3c opacity=0.3
 paint.ellipse -0.087,0.087 0.095x0.065 color=#3f4a3c opacity=0.3
 paint.ellipse -0.149,0.039 0.046x0.031 color=#3f4a3c opacity=0.3
-sheet.add s155 shape=circle size=0.358x0.358 face=top at=2.271,3,0.31 color=#211d1f jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s156 shape=rect size=1x1 face=front at=0,0,0 color=#906454 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.634,3,0.34 2.61,3.092,0.34 2.542,3.16,0.34 2.45,3.184,0.34 2.358,3.16,0.34 2.29,3.092,0.34 2.266,3,0.34 2.29,2.908,0.34 2.358,2.84,0.34 2.45,2.816,0.34 2.542,2.84,0.34 2.61,2.908,0.34 2.634,3,0.34"
-sheet.add s157 points="-0.007,0 0.007,0 0.051,0.121 0.075,0.202 0.054,0.316 0,0.445 -0.054,0.316 -0.075,0.202 -0.051,0.121" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.502,3.014,0.34 2.639,3.052,0.439 2.783,3.092,0.434 2.892,3.123,0.365" side=-0.267,0.964,0
+sheet.add s187 shape=circle size=0.358x0.358 face=top at=2.271,3,0.31 color=#211d1f jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s188 shape=rect size=1x1 face=front at=0,0,0 color=#906454 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.634,3,0.34 2.61,3.092,0.34 2.542,3.16,0.34 2.45,3.184,0.34 2.358,3.16,0.34 2.29,3.092,0.34 2.266,3,0.34 2.29,2.908,0.34 2.358,2.84,0.34 2.45,2.816,0.34 2.542,2.84,0.34 2.61,2.908,0.34 2.634,3,0.34"
+sheet.add s189 points="-0.007,0 0.007,0 0.051,0.121 0.075,0.202 0.054,0.316 0,0.445 -0.054,0.316 -0.075,0.202 -0.051,0.121" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.502,3.014,0.34 2.639,3.052,0.439 2.783,3.092,0.434 2.892,3.123,0.365" side=-0.267,0.964,0
 paint.brush 0,0.01 0,0.405 size=0.005 color=#596c54 opacity=0.7
-sheet.add s158 points="-0.007,0 0.007,0 0.049,0.128 0.072,0.213 0.052,0.332 0,0.468 -0.052,0.332 -0.072,0.213 -0.049,0.128" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.412,3.038,0.348 2.308,3.145,0.452 2.197,3.257,0.447 2.113,3.342,0.374" side=-0.713,-0.702,0
+sheet.add s190 points="-0.007,0 0.007,0 0.049,0.128 0.072,0.213 0.052,0.332 0,0.468 -0.052,0.332 -0.072,0.213 -0.049,0.128" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.412,3.038,0.348 2.308,3.145,0.452 2.197,3.257,0.447 2.113,3.342,0.374" side=-0.713,-0.702,0
 paint.brush 0,0.01 0,0.426 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s159 points="-0.006,0 0.006,0 0.041,0.096 0.061,0.161 0.044,0.251 0,0.353 -0.044,0.251 -0.061,0.161 -0.041,0.096" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.457,2.946,0.356 2.472,2.835,0.465 2.488,2.717,0.46 2.5,2.628,0.383" side=0.991,0.134,0
+sheet.add s191 points="-0.006,0 0.006,0 0.041,0.096 0.061,0.161 0.044,0.251 0,0.353 -0.044,0.251 -0.061,0.161 -0.041,0.096" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.457,2.946,0.356 2.472,2.835,0.465 2.488,2.717,0.46 2.5,2.628,0.383" side=0.991,0.134,0
 paint.brush 0,0.01 0,0.321 size=0.005 color=#7d906f opacity=0.7
-sheet.add s160 points="-0.006,0 0.006,0 0.044,0.086 0.065,0.144 0.047,0.225 0,0.317 -0.047,0.225 -0.065,0.144 -0.044,0.086" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.474,3.048,0.364 2.519,3.138,0.479 2.567,3.234,0.473 2.603,3.306,0.392" side=-0.894,0.448,0
+sheet.add s192 points="-0.006,0 0.006,0 0.044,0.086 0.065,0.144 0.047,0.225 0,0.317 -0.047,0.225 -0.065,0.144 -0.044,0.086" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.474,3.048,0.364 2.519,3.138,0.479 2.567,3.234,0.473 2.603,3.306,0.392" side=-0.894,0.448,0
 paint.brush 0,0.01 0,0.288 size=0.005 color=#596c54 opacity=0.7
-sheet.add s161 points="-0.006,0 0.006,0 0.044,0.122 0.065,0.203 0.047,0.317 0,0.447 -0.047,0.317 -0.065,0.203 -0.044,0.122" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.396,2.995,0.372 2.255,2.983,0.492 2.105,2.971,0.486 1.992,2.961,0.402" side=0.085,-0.996,0
+sheet.add s193 points="-0.006,0 0.006,0 0.044,0.122 0.065,0.203 0.047,0.317 0,0.447 -0.047,0.317 -0.065,0.203 -0.044,0.122" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.396,2.995,0.372 2.255,2.983,0.492 2.105,2.971,0.486 1.992,2.961,0.402" side=0.085,-0.996,0
 paint.brush 0,0.01 0,0.406 size=0.005 color=#4e6047 opacity=0.7
-sheet.add s162 points="-0.006,0 0.006,0 0.044,0.104 0.064,0.173 0.046,0.269 0,0.38 -0.046,0.269 -0.064,0.173 -0.044,0.104" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.485,2.959,0.38 2.564,2.868,0.505 2.648,2.771,0.499 2.711,2.698,0.411" side=0.756,0.655,0
+sheet.add s194 points="-0.006,0 0.006,0 0.044,0.104 0.064,0.173 0.046,0.269 0,0.38 -0.046,0.269 -0.064,0.173 -0.044,0.104" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.485,2.959,0.38 2.564,2.868,0.505 2.648,2.771,0.499 2.711,2.698,0.411" side=0.756,0.655,0
 paint.brush 0,0.01 0,0.345 size=0.005 color=#596c54 opacity=0.7
-sheet.add s163 points="-0.007,0 0.007,0 0.046,0.115 0.067,0.192 0.049,0.299 0,0.422 -0.049,0.299 -0.067,0.192 -0.046,0.115" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.435,3.052,0.388 2.399,3.181,0.518 2.36,3.318,0.512 2.331,3.422,0.42" side=-0.963,-0.271,0
+sheet.add s195 points="-0.007,0 0.007,0 0.046,0.115 0.067,0.192 0.049,0.299 0,0.422 -0.049,0.299 -0.067,0.192 -0.046,0.115" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.435,3.052,0.388 2.399,3.181,0.518 2.36,3.318,0.512 2.331,3.422,0.42" side=-0.963,-0.271,0
 paint.brush 0,0.01 0,0.384 size=0.005 color=#7d906f opacity=0.7
-sheet.add s164 points="-0.007,0 0.007,0 0.049,0.105 0.072,0.175 0.052,0.273 0,0.384 -0.052,0.273 -0.072,0.175 -0.049,0.105" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.426,2.951,0.395 2.373,2.841,0.531 2.316,2.725,0.525 2.274,2.637,0.429" side=0.899,-0.437,0
+sheet.add s196 points="-0.007,0 0.007,0 0.049,0.105 0.072,0.175 0.052,0.273 0,0.384 -0.052,0.273 -0.072,0.175 -0.049,0.105" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.426,2.951,0.395 2.373,2.841,0.531 2.316,2.725,0.525 2.274,2.637,0.429" side=0.899,-0.437,0
 paint.brush 0,0.01 0,0.349 size=0.005 color=#4e6047 opacity=0.7
-sheet.add s165 points="-0.006,0 0.006,0 0.04,0.089 0.058,0.148 0.042,0.231 0,0.326 -0.042,0.231 -0.058,0.148 -0.04,0.089" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.504,3.006,0.403 2.607,3.019,0.545 2.715,3.032,0.538 2.798,3.042,0.439" side=-0.12,0.993,0
+sheet.add s197 points="-0.006,0 0.006,0 0.04,0.089 0.058,0.148 0.042,0.231 0,0.326 -0.042,0.231 -0.058,0.148 -0.04,0.089" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.504,3.006,0.403 2.607,3.019,0.545 2.715,3.032,0.538 2.798,3.042,0.439" side=-0.12,0.993,0
 paint.brush 0,0.01 0,0.296 size=0.005 color=#4e6047 opacity=0.7
-sheet.add s166 points="-0.006,0 0.006,0 0.039,0.099 0.057,0.165 0.041,0.257 0,0.363 -0.041,0.257 -0.057,0.165 -0.039,0.099" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.4,3.022,0.411 2.295,3.068,0.558 2.183,3.116,0.55 2.098,3.153,0.448" side=-0.399,-0.917,0
+sheet.add s198 points="-0.006,0 0.006,0 0.039,0.099 0.057,0.165 0.041,0.257 0,0.363 -0.041,0.257 -0.057,0.165 -0.039,0.099" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.4,3.022,0.411 2.295,3.068,0.558 2.183,3.116,0.55 2.098,3.153,0.448" side=-0.399,-0.917,0
 paint.brush 0,0.01 0,0.33 size=0.005 color=#4e6047 opacity=0.7
-sheet.add s167 points="-0.006,0 0.006,0 0.04,0.113 0.058,0.188 0.042,0.293 0,0.413 -0.042,0.293 -0.058,0.188 -0.04,0.113" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.464,2.948,0.419 2.499,2.821,0.571 2.536,2.687,0.563 2.564,2.586,0.457" side=0.964,0.266,0
+sheet.add s199 points="-0.006,0 0.006,0 0.04,0.113 0.058,0.188 0.042,0.293 0,0.413 -0.042,0.293 -0.058,0.188 -0.04,0.113" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.464,2.948,0.419 2.499,2.821,0.571 2.536,2.687,0.563 2.564,2.586,0.457" side=0.964,0.266,0
 paint.brush 0,0.01 0,0.376 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s168 points="-0.007,0 0.007,0 0.051,0.081 0.075,0.136 0.054,0.212 0,0.298 -0.054,0.212 -0.075,0.136 -0.051,0.081" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.452,3.054,0.427 2.456,3.149,0.584 2.46,3.249,0.576 2.464,3.325,0.466" side=-0.999,0.042,0
+sheet.add s200 points="-0.007,0 0.007,0 0.051,0.081 0.075,0.136 0.054,0.212 0,0.298 -0.054,0.212 -0.075,0.136 -0.051,0.081" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.452,3.054,0.427 2.456,3.149,0.584 2.46,3.249,0.576 2.464,3.325,0.466" side=-0.999,0.042,0
 paint.brush 0,0.01 0,0.271 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s169 points="-0.006,0 0.006,0 0.044,0.11 0.064,0.184 0.046,0.287 0,0.405 -0.046,0.287 -0.064,0.184 -0.044,0.11" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.402,2.976,0.435 2.286,2.92,0.597 2.164,2.86,0.589 2.071,2.814,0.476" side=0.44,-0.898,0
+sheet.add s201 points="-0.006,0 0.006,0 0.044,0.11 0.064,0.184 0.046,0.287 0,0.405 -0.046,0.287 -0.064,0.184 -0.044,0.11" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.402,2.976,0.435 2.286,2.92,0.597 2.164,2.86,0.589 2.071,2.814,0.476" side=0.44,-0.898,0
 paint.brush 0,0.01 0,0.368 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s170 points="-0.006,0 0.006,0 0.039,0.092 0.058,0.154 0.042,0.24 0,0.339 -0.042,0.24 -0.058,0.154 -0.039,0.092" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.504,2.994,0.443 2.611,2.983,0.611 2.724,2.971,0.602 2.81,2.962,0.485" side=0.105,0.995,0
+sheet.add s202 points="-0.006,0 0.006,0 0.039,0.092 0.058,0.154 0.042,0.24 0,0.339 -0.042,0.24 -0.058,0.154 -0.039,0.092" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.504,2.994,0.443 2.611,2.983,0.611 2.724,2.971,0.602 2.81,2.962,0.485" side=0.105,0.995,0
 paint.brush 0,0.01 0,0.308 size=0.005 color=#7d906f opacity=0.7
-sheet.add s171 points="-0.006,0 0.006,0 0.041,0.099 0.06,0.165 0.043,0.258 0,0.364 -0.043,0.258 -0.06,0.165 -0.041,0.099" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.41,3.036,0.451 2.323,3.113,0.624 2.231,3.194,0.615 2.162,3.255,0.494" side=-0.664,-0.748,0
+sheet.add s203 points="-0.006,0 0.006,0 0.041,0.099 0.06,0.165 0.043,0.258 0,0.364 -0.043,0.258 -0.06,0.165 -0.041,0.099" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.41,3.036,0.451 2.323,3.113,0.624 2.231,3.194,0.615 2.162,3.255,0.494" side=-0.664,-0.748,0
 paint.brush 0,0.01 0,0.331 size=0.005 color=#4e6047 opacity=0.7
-sheet.add s172 points="-0.006,0 0.006,0 0.043,0.083 0.063,0.138 0.045,0.215 0,0.303 -0.045,0.215 -0.063,0.138 -0.043,0.083" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.436,2.948,0.459 2.411,2.855,0.637 2.385,2.756,0.628 2.365,2.681,0.503" side=0.966,-0.258,0
+sheet.add s204 points="-0.006,0 0.006,0 0.043,0.083 0.063,0.138 0.045,0.215 0,0.303 -0.045,0.215 -0.063,0.138 -0.043,0.083" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.436,2.948,0.459 2.411,2.855,0.637 2.385,2.756,0.628 2.365,2.681,0.503" side=0.966,-0.258,0
 paint.brush 0,0.01 0,0.276 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s173 points="-0.007,0 0.007,0 0.047,0.082 0.069,0.136 0.05,0.213 0,0.3 -0.05,0.213 -0.069,0.136 -0.047,0.082" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.481,3.044,0.467 2.537,3.122,0.65 2.595,3.204,0.641 2.64,3.266,0.513" side=-0.814,0.581,0
+sheet.add s205 points="-0.007,0 0.007,0 0.047,0.082 0.069,0.136 0.05,0.213 0,0.3 -0.05,0.213 -0.069,0.136 -0.047,0.082" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.481,3.044,0.467 2.537,3.122,0.65 2.595,3.204,0.641 2.64,3.266,0.513" side=-0.814,0.581,0
 paint.brush 0,0.01 0,0.273 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s174 points="-0.006,0 0.006,0 0.041,0.091 0.061,0.151 0.044,0.235 0,0.332 -0.044,0.235 -0.061,0.151 -0.041,0.091" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.397,2.993,0.475 2.292,2.978,0.663 2.181,2.962,0.654 2.098,2.951,0.522" side=0.138,-0.99,0
+sheet.add s206 points="-0.006,0 0.006,0 0.041,0.091 0.061,0.151 0.044,0.235 0,0.332 -0.044,0.235 -0.061,0.151 -0.041,0.091" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.397,2.993,0.475 2.292,2.978,0.663 2.181,2.962,0.654 2.098,2.951,0.522" side=0.138,-0.99,0
 paint.brush 0,0.01 0,0.302 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s175 points="-0.007,0 0.007,0 0.045,0.101 0.066,0.168 0.047,0.263 0,0.37 -0.047,0.263 -0.066,0.168 -0.045,0.101" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.497,2.974,0.483 2.6,2.916,0.677 2.709,2.855,0.667 2.791,2.809,0.531" side=0.489,0.872,0
+sheet.add s207 points="-0.007,0 0.007,0 0.045,0.101 0.066,0.168 0.047,0.263 0,0.37 -0.047,0.263 -0.066,0.168 -0.045,0.101" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.497,2.974,0.483 2.6,2.916,0.677 2.709,2.855,0.667 2.791,2.809,0.531" side=0.489,0.872,0
 paint.brush 0,0.01 0,0.337 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s176 points="-0.006,0 0.006,0 0.043,0.094 0.063,0.157 0.045,0.245 0,0.346 -0.045,0.245 -0.063,0.157 -0.043,0.094" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.438,3.053,0.49 2.415,3.16,0.69 2.39,3.274,0.68 2.371,3.36,0.54" side=-0.977,-0.215,0
+sheet.add s208 points="-0.006,0 0.006,0 0.043,0.094 0.063,0.157 0.045,0.245 0,0.346 -0.045,0.245 -0.063,0.157 -0.043,0.094" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.438,3.053,0.49 2.415,3.16,0.69 2.39,3.274,0.68 2.371,3.36,0.54" side=-0.977,-0.215,0
 paint.brush 0,0.01 0,0.315 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s177 points="-0.007,0 0.007,0 0.046,0.093 0.068,0.155 0.049,0.242 0,0.341 -0.049,0.242 -0.068,0.155 -0.046,0.093" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.429,2.95,0.498 2.385,2.851,0.703 2.34,2.745,0.693 2.305,2.666,0.55" side=0.918,-0.397,0
+sheet.add s209 points="-0.007,0 0.007,0 0.046,0.093 0.068,0.155 0.049,0.242 0,0.341 -0.049,0.242 -0.068,0.155 -0.046,0.093" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.429,2.95,0.498 2.385,2.851,0.703 2.34,2.745,0.693 2.305,2.666,0.55" side=0.918,-0.397,0
 paint.brush 0,0.01 0,0.31 size=0.005 color=#596c54 opacity=0.7
-sheet.add s178 points="-0.006,0 0.006,0 0.042,0.071 0.061,0.118 0.044,0.183 0,0.259 -0.044,0.183 -0.061,0.118 -0.042,0.071" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.503,3.009,0.506 2.584,3.023,0.716 2.67,3.037,0.706 2.735,3.048,0.559" side=-0.166,0.986,0
+sheet.add s210 points="-0.006,0 0.006,0 0.042,0.071 0.061,0.118 0.044,0.183 0,0.259 -0.044,0.183 -0.061,0.118 -0.042,0.071" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.503,3.009,0.506 2.584,3.023,0.716 2.67,3.037,0.706 2.735,3.048,0.559" side=-0.166,0.986,0
 paint.brush 0,0.01 0,0.235 size=0.005 color=#7d906f opacity=0.7
-sheet.add s179 points="-0.008,0 0.008,0 0.051,0.081 0.075,0.136 0.054,0.211 0,0.298 -0.054,0.211 -0.075,0.136 -0.051,0.081" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.402,3.024,0.514 2.317,3.067,0.729 2.228,3.113,0.719 2.16,3.147,0.568" side=-0.452,-0.892,0
+sheet.add s211 points="-0.008,0 0.008,0 0.051,0.081 0.075,0.136 0.054,0.211 0,0.298 -0.054,0.211 -0.075,0.136 -0.051,0.081" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.402,3.024,0.514 2.317,3.067,0.729 2.228,3.113,0.719 2.16,3.147,0.568" side=-0.452,-0.892,0
 paint.brush 0,0.01 0,0.271 size=0.005 color=#596c54 opacity=0.7
-sheet.add s180 points="-0.006,0 0.006,0 0.043,0.072 0.063,0.12 0.045,0.187 0,0.264 -0.045,0.187 -0.063,0.12 -0.043,0.072" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.472,2.951,0.522 2.506,2.874,0.743 2.542,2.793,0.732 2.569,2.731,0.577" side=0.914,0.405,0
+sheet.add s212 points="-0.006,0 0.006,0 0.043,0.072 0.063,0.12 0.045,0.187 0,0.264 -0.045,0.187 -0.063,0.12 -0.043,0.072" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.472,2.951,0.522 2.506,2.874,0.743 2.542,2.793,0.732 2.569,2.731,0.577" side=0.914,0.405,0
 paint.brush 0,0.01 0,0.24 size=0.005 color=#4e6047 opacity=0.7
-sheet.add s181 points="-0.007,0 0.007,0 0.045,0.081 0.066,0.134 0.047,0.21 0,0.296 -0.047,0.21 -0.066,0.134 -0.045,0.081" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.487,3.039,0.53 2.553,3.107,0.756 2.622,3.178,0.745 2.674,3.233,0.587" side=-0.721,0.693,0
+sheet.add s213 points="-0.007,0 0.007,0 0.045,0.081 0.066,0.134 0.047,0.21 0,0.296 -0.047,0.21 -0.066,0.134 -0.045,0.081" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.487,3.039,0.53 2.553,3.107,0.756 2.622,3.178,0.745 2.674,3.233,0.587" side=-0.721,0.693,0
 paint.brush 0,0.01 0,0.269 size=0.005 color=#596c54 opacity=0.7
-sheet.add s182 points="-0.007,0 0.007,0 0.047,0.078 0.069,0.129 0.05,0.202 0,0.285 -0.05,0.202 -0.069,0.129 -0.047,0.078" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.404,2.972,0.538 2.327,2.925,0.769 2.245,2.875,0.757 2.183,2.837,0.596" side=0.522,-0.853,0
+sheet.add s214 points="-0.007,0 0.007,0 0.047,0.078 0.069,0.129 0.05,0.202 0,0.285 -0.05,0.202 -0.069,0.129 -0.047,0.078" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.404,2.972,0.538 2.327,2.925,0.769 2.245,2.875,0.757 2.183,2.837,0.596" side=0.522,-0.853,0
 paint.brush 0,0.01 0,0.259 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s183 points="-0.006,0 0.006,0 0.041,0.076 0.06,0.126 0.043,0.197 0,0.277 -0.043,0.197 -0.06,0.126 -0.041,0.076" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.499,2.977,0.546 2.578,2.939,0.782 2.662,2.898,0.77 2.726,2.868,0.605" side=0.432,0.902,0
+sheet.add s215 points="-0.006,0 0.006,0 0.041,0.076 0.06,0.126 0.043,0.197 0,0.277 -0.043,0.197 -0.06,0.126 -0.041,0.076" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.499,2.977,0.546 2.578,2.939,0.782 2.662,2.898,0.77 2.726,2.868,0.605" side=0.432,0.902,0
 paint.brush 0,0.01 0,0.252 size=0.005 color=#596c54 opacity=0.7
-sheet.add s184 points="-0.006,0 0.006,0 0.043,0.073 0.063,0.121 0.046,0.189 0,0.266 -0.046,0.189 -0.063,0.121 -0.043,0.073" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.423,3.047,0.554 2.381,3.12,0.795 2.336,3.198,0.783 2.303,3.256,0.614" side=-0.867,-0.499,0
+sheet.add s216 points="-0.006,0 0.006,0 0.043,0.073 0.063,0.121 0.046,0.189 0,0.266 -0.046,0.189 -0.063,0.121 -0.043,0.073" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.423,3.047,0.554 2.381,3.12,0.795 2.336,3.198,0.783 2.303,3.256,0.614" side=-0.867,-0.499,0
 paint.brush 0,0.01 0,0.242 size=0.005 color=#4e6047 opacity=0.7
-sheet.add s185 points="-0.006,0 0.006,0 0.039,0.075 0.057,0.125 0.041,0.195 0,0.275 -0.041,0.195 -0.057,0.125 -0.039,0.075" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.419,2.956,0.562 2.369,2.884,0.809 2.317,2.808,0.796 2.277,2.75,0.623" side=0.822,-0.57,0
+sheet.add s217 points="-0.006,0 0.006,0 0.039,0.075 0.057,0.125 0.041,0.195 0,0.275 -0.041,0.195 -0.057,0.125 -0.039,0.075" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.419,2.956,0.562 2.369,2.884,0.809 2.317,2.808,0.796 2.277,2.75,0.623" side=0.822,-0.57,0
 paint.brush 0,0.01 0,0.25 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s186 points="-0.006,0 0.006,0 0.042,0.071 0.061,0.118 0.044,0.184 0,0.26 -0.044,0.184 -0.061,0.118 -0.042,0.071" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.502,3.015,0.57 2.581,3.038,0.822 2.665,3.062,0.809 2.729,3.081,0.633" side=-0.278,0.961,0
+sheet.add s218 points="-0.006,0 0.006,0 0.042,0.071 0.061,0.118 0.044,0.184 0,0.26 -0.044,0.184 -0.061,0.118 -0.042,0.071" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.502,3.015,0.57 2.581,3.038,0.822 2.665,3.062,0.809 2.729,3.081,0.633" side=-0.278,0.961,0
 paint.brush 0,0.01 0,0.236 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s187 shape=rect size=0.804x0.3 face=front at=2.372,-3,0 color=#6b4a3e jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.28
+sheet.add s219 shape=rect size=0.804x0.3 face=front at=2.372,-3,0 color=#6b4a3e jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.28
 paint.rect -0.402,0 0.804x0.037 color=#0b0a0d opacity=0.25
 paint.rect -0.402,0.037 0.804x0.037 color=#0b0a0d opacity=0.188
 paint.rect -0.402,0.075 0.804x0.037 color=#0b0a0d opacity=0.125
@@ -1226,236 +1298,236 @@ paint.ellipse 0.077,0.065 0.067x0.034 color=#3f4a3c opacity=0.3
 paint.ellipse 0.295,0.036 0.1x0.039 color=#3f4a3c opacity=0.3
 paint.ellipse -0.166,0.049 0.064x0.047 color=#3f4a3c opacity=0.3
 paint.ellipse -0.123,0.063 0.102x0.045 color=#3f4a3c opacity=0.3
-sheet.add s188 shape=circle size=0.318x0.318 face=top at=2.341,-3,0.27 color=#211d1f jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s189 shape=rect size=1x1 face=front at=0,0,0 color=#906454 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.664,-3,0.3 2.642,-2.918,0.3 2.582,-2.858,0.3 2.5,-2.836,0.3 2.418,-2.858,0.3 2.358,-2.918,0.3 2.336,-3,0.3 2.358,-3.082,0.3 2.418,-3.142,0.3 2.5,-3.164,0.3 2.582,-3.142,0.3 2.642,-3.082,0.3 2.664,-3,0.3"
-sheet.add s190 points="-0.006,0 0.006,0 0.044,0.085 0.064,0.142 0.046,0.222 0,0.313 -0.046,0.222 -0.064,0.142 -0.044,0.085" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.548,-2.996,0.3 2.647,-2.986,0.385 2.752,-2.976,0.381 2.832,-2.969,0.321" side=-0.094,0.996,0
+sheet.add s220 shape=circle size=0.318x0.318 face=top at=2.341,-3,0.27 color=#211d1f jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s221 shape=rect size=1x1 face=front at=0,0,0 color=#906454 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.012 path="2.664,-3,0.3 2.642,-2.918,0.3 2.582,-2.858,0.3 2.5,-2.836,0.3 2.418,-2.858,0.3 2.358,-2.918,0.3 2.336,-3,0.3 2.358,-3.082,0.3 2.418,-3.142,0.3 2.5,-3.164,0.3 2.582,-3.142,0.3 2.642,-3.082,0.3 2.664,-3,0.3"
+sheet.add s222 points="-0.006,0 0.006,0 0.044,0.085 0.064,0.142 0.046,0.222 0,0.313 -0.046,0.222 -0.064,0.142 -0.044,0.085" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.548,-2.996,0.3 2.647,-2.986,0.385 2.752,-2.976,0.381 2.832,-2.969,0.321" side=-0.094,0.996,0
 paint.brush 0,0.01 0,0.285 size=0.005 color=#7d906f opacity=0.7
-sheet.add s191 points="-0.007,0 0.007,0 0.045,0.101 0.066,0.168 0.047,0.262 0,0.37 -0.047,0.262 -0.066,0.168 -0.045,0.101" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.462,-2.97,0.308 2.371,-2.897,0.398 2.273,-2.819,0.394 2.2,-2.76,0.33" side=-0.624,-0.782,0
+sheet.add s223 points="-0.007,0 0.007,0 0.045,0.101 0.066,0.168 0.047,0.262 0,0.37 -0.047,0.262 -0.066,0.168 -0.045,0.101" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.462,-2.97,0.308 2.371,-2.897,0.398 2.273,-2.819,0.394 2.2,-2.76,0.33" side=-0.624,-0.782,0
 paint.brush 0,0.01 0,0.336 size=0.005 color=#596c54 opacity=0.7
-sheet.add s192 points="-0.006,0 0.006,0 0.041,0.105 0.06,0.175 0.043,0.272 0,0.384 -0.043,0.272 -0.06,0.175 -0.041,0.105" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.51,-3.047,0.316 2.535,-3.167,0.411 2.562,-3.293,0.406 2.582,-3.389,0.34" side=0.978,0.206,0
+sheet.add s224 points="-0.006,0 0.006,0 0.041,0.105 0.06,0.175 0.043,0.272 0,0.384 -0.043,0.272 -0.06,0.175 -0.041,0.105" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.51,-3.047,0.316 2.535,-3.167,0.411 2.562,-3.293,0.406 2.582,-3.389,0.34" side=0.978,0.206,0
 paint.brush 0,0.01 0,0.349 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s193 points="-0.006,0 0.006,0 0.041,0.111 0.061,0.185 0.044,0.289 0,0.407 -0.044,0.289 -0.061,0.185 -0.041,0.111" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.529,-2.962,0.324 2.606,-2.858,0.424 2.688,-2.748,0.419 2.75,-2.665,0.349" side=-0.801,0.598,0
+sheet.add s225 points="-0.006,0 0.006,0 0.041,0.111 0.061,0.185 0.044,0.289 0,0.407 -0.044,0.289 -0.061,0.185 -0.041,0.111" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.529,-2.962,0.324 2.606,-2.858,0.424 2.688,-2.748,0.419 2.75,-2.665,0.349" side=-0.801,0.598,0
 paint.brush 0,0.01 0,0.37 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s194 points="-0.007,0 0.007,0 0.046,0.084 0.067,0.139 0.049,0.218 0,0.307 -0.049,0.218 -0.067,0.139 -0.046,0.084" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.452,-3.003,0.331 2.355,-3.008,0.437 2.252,-3.013,0.432 2.174,-3.018,0.358" side=0.054,-0.999,0
+sheet.add s226 points="-0.007,0 0.007,0 0.046,0.084 0.067,0.139 0.049,0.218 0,0.307 -0.049,0.218 -0.067,0.139 -0.046,0.084" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.452,-3.003,0.331 2.355,-3.008,0.437 2.252,-3.013,0.432 2.174,-3.018,0.358" side=0.054,-0.999,0
 paint.brush 0,0.01 0,0.279 size=0.005 color=#596c54 opacity=0.7
-sheet.add s195 points="-0.006,0 0.006,0 0.038,0.079 0.056,0.132 0.04,0.206 0,0.291 -0.04,0.206 -0.056,0.132 -0.038,0.079" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.542,-3.024,0.339 2.622,-3.069,0.45 2.708,-3.117,0.445 2.772,-3.154,0.367" side=0.492,0.871,0
+sheet.add s227 points="-0.006,0 0.006,0 0.038,0.079 0.056,0.132 0.04,0.206 0,0.291 -0.04,0.206 -0.056,0.132 -0.038,0.079" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.542,-3.024,0.339 2.622,-3.069,0.45 2.708,-3.117,0.445 2.772,-3.154,0.367" side=0.492,0.871,0
 paint.brush 0,0.01 0,0.265 size=0.005 color=#596c54 opacity=0.7
-sheet.add s196 points="-0.006,0 0.006,0 0.038,0.085 0.056,0.142 0.04,0.221 0,0.312 -0.04,0.221 -0.056,0.142 -0.038,0.085" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.478,-2.957,0.347 2.432,-2.869,0.463 2.384,-2.776,0.458 2.347,-2.706,0.376" side=-0.887,-0.461,0
+sheet.add s228 points="-0.006,0 0.006,0 0.038,0.085 0.056,0.142 0.04,0.221 0,0.312 -0.04,0.221 -0.056,0.142 -0.038,0.085" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.478,-2.957,0.347 2.432,-2.869,0.463 2.384,-2.776,0.458 2.347,-2.706,0.376" side=-0.887,-0.461,0
 paint.brush 0,0.01 0,0.283 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s197 points="-0.007,0 0.007,0 0.046,0.106 0.068,0.176 0.049,0.275 0,0.388 -0.049,0.275 -0.068,0.176 -0.046,0.106" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.471,-3.038,0.355 2.397,-3.137,0.477 2.319,-3.241,0.47 2.26,-3.32,0.385" side=0.8,-0.6,0
+sheet.add s229 points="-0.007,0 0.007,0 0.046,0.106 0.068,0.176 0.049,0.275 0,0.388 -0.049,0.275 -0.068,0.176 -0.046,0.106" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.471,-3.038,0.355 2.397,-3.137,0.477 2.319,-3.241,0.47 2.26,-3.32,0.385" side=0.8,-0.6,0
 paint.brush 0,0.01 0,0.353 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s198 points="-0.005,0 0.005,0 0.036,0.077 0.052,0.129 0.038,0.201 0,0.284 -0.038,0.201 -0.052,0.129 -0.036,0.077" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.539,-2.972,0.363 2.612,-2.919,0.49 2.689,-2.863,0.483 2.748,-2.821,0.394" side=-0.586,0.81,0
+sheet.add s230 points="-0.005,0 0.005,0 0.036,0.077 0.052,0.129 0.038,0.201 0,0.284 -0.038,0.201 -0.052,0.129 -0.036,0.077" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.539,-2.972,0.363 2.612,-2.919,0.49 2.689,-2.863,0.483 2.748,-2.821,0.394" side=-0.586,0.81,0
 paint.brush 0,0.01 0,0.258 size=0.005 color=#596c54 opacity=0.7
-sheet.add s199 points="-0.007,0 0.007,0 0.047,0.076 0.068,0.126 0.049,0.196 0,0.277 -0.049,0.196 -0.068,0.126 -0.047,0.076" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.462,-2.971,0.371 2.391,-2.918,0.503 2.317,-2.862,0.496 2.261,-2.819,0.404" side=-0.603,-0.798,0
+sheet.add s231 points="-0.007,0 0.007,0 0.047,0.076 0.068,0.126 0.049,0.196 0,0.277 -0.049,0.196 -0.068,0.126 -0.047,0.076" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.462,-2.971,0.371 2.391,-2.918,0.503 2.317,-2.862,0.496 2.261,-2.819,0.404" side=-0.603,-0.798,0
 paint.brush 0,0.01 0,0.252 size=0.005 color=#7d906f opacity=0.7
-sheet.add s200 points="-0.006,0 0.006,0 0.042,0.084 0.062,0.14 0.045,0.219 0,0.308 -0.045,0.219 -0.062,0.14 -0.042,0.084" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.522,-3.043,0.378 2.567,-3.13,0.516 2.614,-3.222,0.509 2.65,-3.292,0.413" side=0.89,0.456,0
+sheet.add s232 points="-0.006,0 0.006,0 0.042,0.084 0.062,0.14 0.045,0.219 0,0.308 -0.045,0.219 -0.062,0.14 -0.042,0.084" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.522,-3.043,0.378 2.567,-3.13,0.516 2.614,-3.222,0.509 2.65,-3.292,0.413" side=0.89,0.456,0
 paint.brush 0,0.01 0,0.28 size=0.005 color=#7d906f opacity=0.7
-sheet.add s201 points="-0.006,0 0.006,0 0.041,0.097 0.06,0.161 0.043,0.252 0,0.355 -0.043,0.252 -0.06,0.161 -0.041,0.097" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.5,-2.952,0.386 2.501,-2.839,0.529 2.502,-2.72,0.522 2.502,-2.63,0.422" side=-1,0.007,0
+sheet.add s233 points="-0.006,0 0.006,0 0.041,0.097 0.06,0.161 0.043,0.252 0,0.355 -0.043,0.252 -0.06,0.161 -0.041,0.097" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.5,-2.952,0.386 2.501,-2.839,0.529 2.502,-2.72,0.522 2.502,-2.63,0.422" side=-1,0.007,0
 paint.brush 0,0.01 0,0.322 size=0.005 color=#596c54 opacity=0.7
-sheet.add s202 points="-0.007,0 0.007,0 0.046,0.094 0.067,0.157 0.048,0.244 0,0.344 -0.048,0.244 -0.067,0.157 -0.046,0.094" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.456,-3.019,0.394 2.355,-3.062,0.542 2.248,-3.107,0.535 2.168,-3.141,0.431" side=0.391,-0.92,0
+sheet.add s234 points="-0.007,0 0.007,0 0.046,0.094 0.067,0.157 0.048,0.244 0,0.344 -0.048,0.244 -0.067,0.157 -0.046,0.094" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.456,-3.019,0.394 2.355,-3.062,0.542 2.248,-3.107,0.535 2.168,-3.141,0.431" side=0.391,-0.92,0
 paint.brush 0,0.01 0,0.313 size=0.005 color=#596c54 opacity=0.7
-sheet.add s203 points="-0.006,0 0.006,0 0.038,0.086 0.056,0.144 0.04,0.225 0,0.317 -0.04,0.225 -0.056,0.144 -0.038,0.086" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.545,-3.018,0.402 2.638,-3.055,0.555 2.738,-3.094,0.547 2.813,-3.124,0.44" side=0.368,0.93,0
+sheet.add s235 points="-0.006,0 0.006,0 0.038,0.086 0.056,0.144 0.04,0.225 0,0.317 -0.04,0.225 -0.056,0.144 -0.038,0.086" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.545,-3.018,0.402 2.638,-3.055,0.555 2.738,-3.094,0.547 2.813,-3.124,0.44" side=0.368,0.93,0
 paint.brush 0,0.01 0,0.288 size=0.005 color=#596c54 opacity=0.7
-sheet.add s204 points="-0.006,0 0.006,0 0.039,0.09 0.058,0.15 0.042,0.234 0,0.33 -0.042,0.234 -0.058,0.15 -0.039,0.09" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.465,-2.968,0.41 2.387,-2.897,0.568 2.305,-2.822,0.56 2.243,-2.765,0.449" side=-0.676,-0.737,0
+sheet.add s236 points="-0.006,0 0.006,0 0.039,0.09 0.058,0.15 0.042,0.234 0,0.33 -0.042,0.234 -0.058,0.15 -0.039,0.09" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.465,-2.968,0.41 2.387,-2.897,0.568 2.305,-2.822,0.56 2.243,-2.765,0.449" side=-0.676,-0.737,0
 paint.brush 0,0.01 0,0.3 size=0.005 color=#7d906f opacity=0.7
-sheet.add s205 points="-0.007,0 0.007,0 0.046,0.088 0.068,0.147 0.049,0.229 0,0.323 -0.049,0.229 -0.068,0.147 -0.046,0.088" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.489,-3.047,0.418 2.464,-3.147,0.581 2.439,-3.252,0.573 2.419,-3.332,0.459" side=0.972,-0.236,0
+sheet.add s237 points="-0.007,0 0.007,0 0.046,0.088 0.068,0.147 0.049,0.229 0,0.323 -0.049,0.229 -0.068,0.147 -0.046,0.088" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.489,-3.047,0.418 2.464,-3.147,0.581 2.439,-3.252,0.573 2.419,-3.332,0.459" side=0.972,-0.236,0
 paint.brush 0,0.01 0,0.294 size=0.005 color=#7d906f opacity=0.7
-sheet.add s206 points="-0.007,0 0.007,0 0.045,0.095 0.067,0.158 0.048,0.246 0,0.347 -0.048,0.246 -0.067,0.158 -0.045,0.095" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.54,-2.974,0.426 2.633,-2.914,0.594 2.731,-2.851,0.586 2.806,-2.803,0.468" side=-0.542,0.84,0
+sheet.add s238 points="-0.007,0 0.007,0 0.045,0.095 0.067,0.158 0.048,0.246 0,0.347 -0.048,0.246 -0.067,0.158 -0.045,0.095" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.54,-2.974,0.426 2.633,-2.914,0.594 2.731,-2.851,0.586 2.806,-2.803,0.468" side=-0.542,0.84,0
 paint.brush 0,0.01 0,0.316 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s207 points="-0.005,0 0.005,0 0.036,0.088 0.053,0.146 0.038,0.228 0,0.322 -0.038,0.228 -0.053,0.146 -0.036,0.088" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.453,-2.988,0.433 2.354,-2.963,0.607 2.249,-2.937,0.599 2.17,-2.917,0.477" side=-0.243,-0.97,0
+sheet.add s239 points="-0.005,0 0.005,0 0.036,0.088 0.053,0.146 0.038,0.228 0,0.322 -0.038,0.228 -0.053,0.146 -0.036,0.088" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.453,-2.988,0.433 2.354,-2.963,0.607 2.249,-2.937,0.599 2.17,-2.917,0.477" side=-0.243,-0.97,0
 paint.brush 0,0.01 0,0.293 size=0.005 color=#4e6047 opacity=0.7
-sheet.add s208 points="-0.006,0 0.006,0 0.042,0.077 0.062,0.128 0.045,0.2 0,0.282 -0.045,0.2 -0.062,0.128 -0.042,0.077" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.531,-3.037,0.441 2.588,-3.106,0.62 2.649,-3.179,0.611 2.695,-3.234,0.486" side=0.769,0.639,0
+sheet.add s240 points="-0.006,0 0.006,0 0.042,0.077 0.062,0.128 0.045,0.2 0,0.282 -0.045,0.2 -0.062,0.128 -0.042,0.077" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.531,-3.037,0.441 2.588,-3.106,0.62 2.649,-3.179,0.611 2.695,-3.234,0.486" side=0.769,0.639,0
 paint.brush 0,0.01 0,0.256 size=0.005 color=#4e6047 opacity=0.7
-sheet.add s209 points="-0.007,0 0.007,0 0.045,0.079 0.066,0.132 0.047,0.206 0,0.291 -0.047,0.206 -0.066,0.132 -0.045,0.079" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.488,-2.954,0.449 2.464,-2.864,0.633 2.439,-2.77,0.624 2.421,-2.698,0.495" side=-0.967,-0.254,0
+sheet.add s241 points="-0.007,0 0.007,0 0.045,0.079 0.066,0.132 0.047,0.206 0,0.291 -0.047,0.206 -0.066,0.132 -0.045,0.079" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.488,-2.954,0.449 2.464,-2.864,0.633 2.439,-2.77,0.624 2.421,-2.698,0.495" side=-0.967,-0.254,0
 paint.brush 0,0.01 0,0.264 size=0.005 color=#7d906f opacity=0.7
-sheet.add s210 points="-0.006,0 0.006,0 0.039,0.08 0.058,0.134 0.042,0.209 0,0.295 -0.042,0.209 -0.058,0.134 -0.039,0.08" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.464,-3.031,0.457 2.393,-3.092,0.647 2.317,-3.157,0.637 2.261,-3.206,0.504" side=0.652,-0.758,0
+sheet.add s242 points="-0.006,0 0.006,0 0.039,0.08 0.058,0.134 0.042,0.209 0,0.295 -0.042,0.209 -0.058,0.134 -0.039,0.08" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.464,-3.031,0.457 2.393,-3.092,0.647 2.317,-3.157,0.637 2.261,-3.206,0.504" side=0.652,-0.758,0
 paint.brush 0,0.01 0,0.268 size=0.005 color=#4e6047 opacity=0.7
-sheet.add s211 points="-0.007,0 0.007,0 0.046,0.084 0.068,0.14 0.049,0.218 0,0.307 -0.049,0.218 -0.068,0.14 -0.046,0.084" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.548,-3.006,0.465 2.645,-3.017,0.66 2.747,-3.03,0.65 2.825,-3.039,0.513" side=0.119,0.993,0
+sheet.add s243 points="-0.007,0 0.007,0 0.046,0.084 0.068,0.14 0.049,0.218 0,0.307 -0.049,0.218 -0.068,0.14 -0.046,0.084" face=front at=0,0,0 color=#34402f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.548,-3.006,0.465 2.645,-3.017,0.66 2.747,-3.03,0.65 2.825,-3.039,0.513" side=0.119,0.993,0
 paint.brush 0,0.01 0,0.279 size=0.005 color=#4e6047 opacity=0.7
-sheet.add s212 points="-0.006,0 0.006,0 0.041,0.067 0.06,0.111 0.043,0.174 0,0.245 -0.043,0.174 -0.06,0.111 -0.041,0.067" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.466,-2.966,0.473 2.411,-2.911,0.673 2.352,-2.853,0.663 2.308,-2.809,0.523" side=-0.706,-0.708,0
+sheet.add s244 points="-0.006,0 0.006,0 0.041,0.067 0.06,0.111 0.043,0.174 0,0.245 -0.043,0.174 -0.06,0.111 -0.041,0.067" face=front at=0,0,0 color=#53604a jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.466,-2.966,0.473 2.411,-2.911,0.673 2.352,-2.853,0.663 2.308,-2.809,0.523" side=-0.706,-0.708,0
 paint.brush 0,0.01 0,0.223 size=0.005 color=#7d906f opacity=0.7
-sheet.add s213 points="-0.006,0 0.006,0 0.041,0.077 0.061,0.128 0.044,0.199 0,0.281 -0.044,0.199 -0.061,0.128 -0.041,0.077" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.499,-3.048,0.48 2.498,-3.137,0.686 2.496,-3.232,0.676 2.495,-3.304,0.532" side=1,-0.017,0
+sheet.add s245 points="-0.006,0 0.006,0 0.041,0.077 0.061,0.128 0.044,0.199 0,0.281 -0.044,0.199 -0.061,0.128 -0.041,0.077" face=front at=0,0,0 color=#47543f jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.499,-3.048,0.48 2.498,-3.137,0.686 2.496,-3.232,0.676 2.495,-3.304,0.532" side=1,-0.017,0
 paint.brush 0,0.01 0,0.256 size=0.005 color=#6b7e5f opacity=0.7
-sheet.add s214 points="-0.005,0 0.005,0 0.036,0.068 0.053,0.114 0.038,0.177 0,0.25 -0.038,0.177 -0.053,0.114 -0.036,0.068" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.514,-2.954,0.488 2.538,-2.878,0.699 2.563,-2.798,0.688 2.582,-2.737,0.541" side=-0.955,0.298,0
+sheet.add s246 points="-0.005,0 0.005,0 0.036,0.068 0.053,0.114 0.038,0.177 0,0.25 -0.038,0.177 -0.053,0.114 -0.036,0.068" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.514,-2.954,0.488 2.538,-2.878,0.699 2.563,-2.798,0.688 2.582,-2.737,0.541" side=-0.955,0.298,0
 paint.brush 0,0.01 0,0.228 size=0.005 color=#596c54 opacity=0.7
-sheet.add s215 points="-0.006,0 0.006,0 0.044,0.066 0.064,0.11 0.046,0.172 0,0.242 -0.046,0.172 -0.064,0.11 -0.044,0.066" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.457,-3.021,0.496 2.388,-3.056,0.712 2.315,-3.092,0.701 2.26,-3.12,0.55" side=0.447,-0.894,0
+sheet.add s247 points="-0.006,0 0.006,0 0.044,0.066 0.064,0.11 0.046,0.172 0,0.242 -0.046,0.172 -0.064,0.11 -0.044,0.066" face=front at=0,0,0 color=#3b4838 jitter=0 rim=#1a1c1a grain=0.3 ppu=96 path="2.457,-3.021,0.496 2.388,-3.056,0.712 2.315,-3.092,0.701 2.26,-3.12,0.55" side=0.447,-0.894,0
 paint.brush 0,0.01 0,0.22 size=0.005 color=#596c54 opacity=0.7
 
 model.new nhau_ban
-sheet.add s216 shape=rect size=0.72x0.03 face=front at=0.31,0,0.37 color=#848a90 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s248 shape=rect size=0.72x0.03 face=front at=0.31,0,0.37 color=#848a90 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.36,0.02 0.72x0.01 color=#e7f0fc opacity=0.45
-sheet.add s217 shape=rect size=0.48x0.03 face=left at=0.55,-0.36,0.37 color=#9aa0a8 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s249 shape=rect size=0.48x0.03 face=left at=0.55,-0.36,0.37 color=#9aa0a8 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.24,0.02 0.48x0.01 color=#e7f0fc opacity=0.45
-sheet.add s218 shape=rect size=0.72x0.03 face=back at=0.79,0,0.37 color=#848a90 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s250 shape=rect size=0.72x0.03 face=back at=0.79,0,0.37 color=#848a90 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.36,0.02 0.72x0.01 color=#e7f0fc opacity=0.45
-sheet.add s219 shape=rect size=0.48x0.03 face=right at=0.55,0.36,0.37 color=#8b9097 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s251 shape=rect size=0.48x0.03 face=right at=0.55,0.36,0.37 color=#8b9097 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.24,0.02 0.48x0.01 color=#e7f0fc opacity=0.45
-sheet.add s220 shape=rect size=0.72x0.48 face=top at=0.31,0,0.4 color=#b9bfc6 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s252 shape=rect size=0.72x0.48 face=top at=0.31,0,0.4 color=#b9bfc6 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.poly -0.34,0.05 -0.12,0.05 0.14,0.43 -0.1,0.43 color=#e4e8ec opacity=0.25
-sheet.add s221 shape=rect size=1x1 face=front at=0,0,0 color=#8a9098 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.002 path="0.6,0,0.402 0.593,0.025,0.402 0.575,0.043,0.402 0.55,0.05,0.402 0.525,0.043,0.402 0.507,0.025,0.402 0.5,0,0.402 0.507,-0.025,0.402 0.525,-0.043,0.402 0.55,-0.05,0.402 0.575,-0.043,0.402 0.593,-0.025,0.402 0.6,0,0.402"
-sheet.add s222 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.014 path="0.35,-0.31,0 0.35,-0.31,0.37"
-sheet.add s223 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.014 path="0.35,0.31,0 0.35,0.31,0.37"
-sheet.add s224 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.014 path="0.75,-0.31,0 0.75,-0.31,0.37"
-sheet.add s225 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.014 path="0.75,0.31,0 0.75,0.31,0.37"
-sheet.add s226 shape=rect size=0.534x0.016 face=front at=0.415,-0.2,0.4 color=#c9ccc4 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.25
+sheet.add s253 shape=rect size=1x1 face=front at=0,0,0 color=#8a9098 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.002 path="0.6,0,0.402 0.593,0.025,0.402 0.575,0.043,0.402 0.55,0.05,0.402 0.525,0.043,0.402 0.507,0.025,0.402 0.5,0,0.402 0.507,-0.025,0.402 0.525,-0.043,0.402 0.55,-0.05,0.402 0.575,-0.043,0.402 0.593,-0.025,0.402 0.6,0,0.402"
+sheet.add s254 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.014 path="0.35,-0.31,0 0.35,-0.31,0.37"
+sheet.add s255 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.014 path="0.35,0.31,0 0.35,0.31,0.37"
+sheet.add s256 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.014 path="0.75,-0.31,0 0.75,-0.31,0.37"
+sheet.add s257 shape=rect size=1x1 face=front at=0,0,0 color=#8f949c jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.014 path="0.75,0.31,0 0.75,0.31,0.37"
+sheet.add s258 shape=rect size=0.534x0.016 face=front at=0.415,-0.2,0.4 color=#c9ccc4 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.25
 paint.rect -0.267,0 0.534x0.002 color=#0b0a0d opacity=0.25
 paint.rect -0.267,0.002 0.534x0.002 color=#0b0a0d opacity=0.188
 paint.rect -0.267,0.004 0.534x0.002 color=#0b0a0d opacity=0.125
 paint.rect -0.267,0.006 0.534x0.002 color=#0b0a0d opacity=0.063
-sheet.add s227 shape=circle size=0.206x0.206 face=top at=0.397,-0.2,0.412 color=#dcded6 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s228 shape=rect size=1x1 face=front at=0,0,0 color=#ffffff jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="0.606,-0.2,0.416 0.592,-0.147,0.416 0.553,-0.108,0.416 0.5,-0.094,0.416 0.447,-0.108,0.416 0.408,-0.147,0.416 0.394,-0.2,0.416 0.408,-0.253,0.416 0.447,-0.292,0.416 0.5,-0.306,0.416 0.553,-0.292,0.416 0.592,-0.253,0.416 0.606,-0.2,0.416"
-sheet.add s229 shape=rect size=1x1 face=front at=0,0,0 color=#d9a86a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.505,-0.157,0.422 0.52,-0.13,0.428"
-sheet.add s230 shape=rect size=1x1 face=front at=0,0,0 color=#c98a5a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.489,-0.217,0.422 0.459,-0.152,0.428"
-sheet.add s231 shape=rect size=1x1 face=front at=0,0,0 color=#b5743f jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.5,-0.2,0.422 0.498,-0.155,0.428"
-sheet.add s232 shape=rect size=1x1 face=front at=0,0,0 color=#b5743f jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.464,-0.228,0.422 0.468,-0.163,0.428"
-sheet.add s233 shape=rect size=1x1 face=front at=0,0,0 color=#d9a86a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.498,-0.161,0.422 0.507,-0.136,0.428"
-sheet.add s234 shape=rect size=1x1 face=front at=0,0,0 color=#b5743f jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.471,-0.218,0.422 0.478,-0.175,0.428"
-sheet.add s235 shape=rect size=1x1 face=front at=0,0,0 color=#d9a86a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.499,-0.169,0.422 0.498,-0.129,0.428"
-sheet.add s236 shape=rect size=1x1 face=front at=0,0,0 color=#b5743f jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.47,-0.229,0.422 0.5,-0.187,0.428"
-sheet.add s237 shape=rect size=1x1 face=front at=0,0,0 color=#c98a5a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.494,-0.241,0.422 0.482,-0.19,0.428"
-sheet.add s238 shape=rect size=0.503x0.016 face=front at=0.55,0.17,0.4 color=#c9ccc4 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.25
+sheet.add s259 shape=circle size=0.206x0.206 face=top at=0.397,-0.2,0.412 color=#dcded6 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s260 shape=rect size=1x1 face=front at=0,0,0 color=#ffffff jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="0.606,-0.2,0.416 0.592,-0.147,0.416 0.553,-0.108,0.416 0.5,-0.094,0.416 0.447,-0.108,0.416 0.408,-0.147,0.416 0.394,-0.2,0.416 0.408,-0.253,0.416 0.447,-0.292,0.416 0.5,-0.306,0.416 0.553,-0.292,0.416 0.592,-0.253,0.416 0.606,-0.2,0.416"
+sheet.add s261 shape=rect size=1x1 face=front at=0,0,0 color=#d9a86a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.505,-0.157,0.422 0.52,-0.13,0.428"
+sheet.add s262 shape=rect size=1x1 face=front at=0,0,0 color=#c98a5a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.489,-0.217,0.422 0.459,-0.152,0.428"
+sheet.add s263 shape=rect size=1x1 face=front at=0,0,0 color=#b5743f jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.5,-0.2,0.422 0.498,-0.155,0.428"
+sheet.add s264 shape=rect size=1x1 face=front at=0,0,0 color=#b5743f jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.464,-0.228,0.422 0.468,-0.163,0.428"
+sheet.add s265 shape=rect size=1x1 face=front at=0,0,0 color=#d9a86a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.498,-0.161,0.422 0.507,-0.136,0.428"
+sheet.add s266 shape=rect size=1x1 face=front at=0,0,0 color=#b5743f jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.471,-0.218,0.422 0.478,-0.175,0.428"
+sheet.add s267 shape=rect size=1x1 face=front at=0,0,0 color=#d9a86a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.499,-0.169,0.422 0.498,-0.129,0.428"
+sheet.add s268 shape=rect size=1x1 face=front at=0,0,0 color=#b5743f jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.47,-0.229,0.422 0.5,-0.187,0.428"
+sheet.add s269 shape=rect size=1x1 face=front at=0,0,0 color=#c98a5a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.007 path="0.494,-0.241,0.422 0.482,-0.19,0.428"
+sheet.add s270 shape=rect size=0.503x0.016 face=front at=0.55,0.17,0.4 color=#c9ccc4 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.25
 paint.rect -0.251,0 0.503x0.002 color=#0b0a0d opacity=0.25
 paint.rect -0.251,0.002 0.503x0.002 color=#0b0a0d opacity=0.188
 paint.rect -0.251,0.004 0.503x0.002 color=#0b0a0d opacity=0.125
 paint.rect -0.251,0.006 0.503x0.002 color=#0b0a0d opacity=0.063
-sheet.add s239 shape=circle size=0.194x0.194 face=top at=0.533,0.17,0.412 color=#dcded6 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s240 shape=rect size=1x1 face=front at=0,0,0 color=#ffffff jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="0.73,0.17,0.416 0.717,0.22,0.416 0.68,0.257,0.416 0.63,0.27,0.416 0.58,0.257,0.416 0.543,0.22,0.416 0.53,0.17,0.416 0.543,0.12,0.416 0.58,0.083,0.416 0.63,0.07,0.416 0.68,0.083,0.416 0.717,0.12,0.416 0.73,0.17,0.416"
-sheet.add s241 shape=rect size=1x1 face=front at=0,0,0 color=#cfc7b0 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.027 path="0.6,0.17,0.403 0.6,0.17,0.467" side=0,-1,0
-sheet.add s242 shape=rect size=1x1 face=front at=0,0,0 color=#cfc7b0 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.027 path="0.66,0.19,0.403 0.66,0.19,0.467" side=0,-1,0
-sheet.add s243 shape=rect size=1x1 face=front at=0,0,0 color=#cfc7b0 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.027 path="0.63,0.135,0.403 0.63,0.135,0.467" side=0,-1,0
-sheet.add s244 shape=rect size=0.176x0.02 face=front at=0.402,0.22,0.4 color=#c9c6b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.4
+sheet.add s271 shape=circle size=0.194x0.194 face=top at=0.533,0.17,0.412 color=#dcded6 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s272 shape=rect size=1x1 face=front at=0,0,0 color=#ffffff jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="0.73,0.17,0.416 0.717,0.22,0.416 0.68,0.257,0.416 0.63,0.27,0.416 0.58,0.257,0.416 0.543,0.22,0.416 0.53,0.17,0.416 0.543,0.12,0.416 0.58,0.083,0.416 0.63,0.07,0.416 0.68,0.083,0.416 0.717,0.12,0.416 0.73,0.17,0.416"
+sheet.add s273 shape=rect size=1x1 face=front at=0,0,0 color=#cfc7b0 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.027 path="0.6,0.17,0.403 0.6,0.17,0.467" side=0,-1,0
+sheet.add s274 shape=rect size=1x1 face=front at=0,0,0 color=#cfc7b0 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.027 path="0.66,0.19,0.403 0.66,0.19,0.467" side=0,-1,0
+sheet.add s275 shape=rect size=1x1 face=front at=0,0,0 color=#cfc7b0 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.027 path="0.63,0.135,0.403 0.63,0.135,0.467" side=0,-1,0
+sheet.add s276 shape=rect size=0.176x0.02 face=front at=0.402,0.22,0.4 color=#c9c6b8 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.4
 paint.rect -0.088,0 0.176x0.003 color=#0b0a0d opacity=0.25
 paint.rect -0.088,0.003 0.176x0.003 color=#0b0a0d opacity=0.188
 paint.rect -0.088,0.005 0.176x0.003 color=#0b0a0d opacity=0.125
 paint.rect -0.088,0.007 0.176x0.003 color=#0b0a0d opacity=0.063
-sheet.add s245 shape=circle size=0.076x0.076 face=top at=0.392,0.22,0.415 color=#3a2a20 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s246 shape=rect size=1x1 face=front at=0,0,0 color=#fffff8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="0.469,0.22,0.42 0.464,0.24,0.42 0.45,0.254,0.42 0.43,0.259,0.42 0.41,0.254,0.42 0.396,0.24,0.42 0.391,0.22,0.42 0.396,0.2,0.42 0.41,0.186,0.42 0.43,0.181,0.42 0.45,0.186,0.42 0.464,0.2,0.42 0.469,0.22,0.42"
-sheet.add s247 shape=rect size=0.314x0.016 face=front at=0.4,0.06,0.4 color=#c9ccc4 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.25
+sheet.add s277 shape=circle size=0.076x0.076 face=top at=0.392,0.22,0.415 color=#3a2a20 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s278 shape=rect size=1x1 face=front at=0,0,0 color=#fffff8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="0.469,0.22,0.42 0.464,0.24,0.42 0.45,0.254,0.42 0.43,0.259,0.42 0.41,0.254,0.42 0.396,0.24,0.42 0.391,0.22,0.42 0.396,0.2,0.42 0.41,0.186,0.42 0.43,0.181,0.42 0.45,0.186,0.42 0.464,0.2,0.42 0.469,0.22,0.42"
+sheet.add s279 shape=rect size=0.314x0.016 face=front at=0.4,0.06,0.4 color=#c9ccc4 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.25
 paint.rect -0.157,0 0.314x0.002 color=#0b0a0d opacity=0.25
 paint.rect -0.157,0.002 0.314x0.002 color=#0b0a0d opacity=0.188
 paint.rect -0.157,0.004 0.314x0.002 color=#0b0a0d opacity=0.125
 paint.rect -0.157,0.006 0.314x0.002 color=#0b0a0d opacity=0.063
-sheet.add s248 shape=circle size=0.121x0.121 face=top at=0.389,0.06,0.412 color=#dcded6 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s249 shape=rect size=1x1 face=front at=0,0,0 color=#ffffff jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="0.513,0.06,0.416 0.504,0.091,0.416 0.481,0.114,0.416 0.45,0.122,0.416 0.419,0.114,0.416 0.396,0.091,0.416 0.388,0.06,0.416 0.396,0.029,0.416 0.419,0.006,0.416 0.45,-0.003,0.416 0.481,0.006,0.416 0.504,0.029,0.416 0.513,0.06,0.416"
-sheet.add s250 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.457,0.05,0.413 0.457,0.05,0.431" side=0,-1,0
-sheet.add s251 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.422,0.069,0.413 0.422,0.069,0.431" side=0,-1,0
-sheet.add s252 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.465,0.061,0.413 0.465,0.061,0.431" side=0,-1,0
-sheet.add s253 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.439,0.057,0.413 0.439,0.057,0.431" side=0,-1,0
-sheet.add s254 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.438,0.054,0.413 0.438,0.054,0.431" side=0,-1,0
-sheet.add s255 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.467,0.031,0.413 0.467,0.031,0.431" side=0,-1,0
-sheet.add s256 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.426,0.06,0.413 0.426,0.06,0.431" side=0,-1,0
-sheet.add s257 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.463,0.033,0.413 0.463,0.033,0.431" side=0,-1,0
-sheet.add s258 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.457,0.084,0.413 0.457,0.084,0.431" side=0,-1,0
-sheet.add s259 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.464,0.046,0.413 0.464,0.046,0.431" side=0,-1,0
-sheet.add s260 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.469,0.077,0.413 0.469,0.077,0.431" side=0,-1,0
-sheet.add s261 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.428,0.085,0.413 0.428,0.085,0.431" side=0,-1,0
-sheet.add s262 shape=rect size=0.195x0.115 face=front at=0.649,-0.04,0.4 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=0.96
+sheet.add s280 shape=circle size=0.121x0.121 face=top at=0.389,0.06,0.412 color=#dcded6 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s281 shape=rect size=1x1 face=front at=0,0,0 color=#ffffff jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="0.513,0.06,0.416 0.504,0.091,0.416 0.481,0.114,0.416 0.45,0.122,0.416 0.419,0.114,0.416 0.396,0.091,0.416 0.388,0.06,0.416 0.396,0.029,0.416 0.419,0.006,0.416 0.45,-0.003,0.416 0.481,0.006,0.416 0.504,0.029,0.416 0.513,0.06,0.416"
+sheet.add s282 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.457,0.05,0.413 0.457,0.05,0.431" side=0,-1,0
+sheet.add s283 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.422,0.069,0.413 0.422,0.069,0.431" side=0,-1,0
+sheet.add s284 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.465,0.061,0.413 0.465,0.061,0.431" side=0,-1,0
+sheet.add s285 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.439,0.057,0.413 0.439,0.057,0.431" side=0,-1,0
+sheet.add s286 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.438,0.054,0.413 0.438,0.054,0.431" side=0,-1,0
+sheet.add s287 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.467,0.031,0.413 0.467,0.031,0.431" side=0,-1,0
+sheet.add s288 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.426,0.06,0.413 0.426,0.06,0.431" side=0,-1,0
+sheet.add s289 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.463,0.033,0.413 0.463,0.033,0.431" side=0,-1,0
+sheet.add s290 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.457,0.084,0.413 0.457,0.084,0.431" side=0,-1,0
+sheet.add s291 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.464,0.046,0.413 0.464,0.046,0.431" side=0,-1,0
+sheet.add s292 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.469,0.077,0.413 0.469,0.077,0.431" side=0,-1,0
+sheet.add s293 shape=rect size=1x1 face=front at=0,0,0 color=#a8805a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.009 path="0.428,0.085,0.413 0.428,0.085,0.431" side=0,-1,0
+sheet.add s294 shape=rect size=0.195x0.115 face=front at=0.649,-0.04,0.4 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=0.96
 paint.rect -0.097,0 0.195x0.014 color=#0b0a0d opacity=0.25
 paint.rect -0.097,0.014 0.195x0.014 color=#0b0a0d opacity=0.188
 paint.rect -0.097,0.029 0.195x0.014 color=#0b0a0d opacity=0.125
 paint.rect -0.097,0.043 0.195x0.014 color=#0b0a0d opacity=0.063
 paint.rect -0.1,0.035 0.2x0.045 color=#9a958f opacity=0.8
-sheet.add s263 shape=circle size=0.058x0.058 face=top at=0.651,-0.04,0.515 color=#b9c7d1 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s264 shape=rect size=0.195x0.115 face=front at=0.629,-0.11,0.4 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=0.96
+sheet.add s295 shape=circle size=0.058x0.058 face=top at=0.651,-0.04,0.515 color=#b9c7d1 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s296 shape=rect size=0.195x0.115 face=front at=0.629,-0.11,0.4 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=0.96
 paint.rect -0.097,0 0.195x0.014 color=#0b0a0d opacity=0.25
 paint.rect -0.097,0.014 0.195x0.014 color=#0b0a0d opacity=0.188
 paint.rect -0.097,0.029 0.195x0.014 color=#0b0a0d opacity=0.125
 paint.rect -0.097,0.043 0.195x0.014 color=#0b0a0d opacity=0.063
 paint.rect -0.1,0.035 0.2x0.045 color=#9a958f opacity=0.8
-sheet.add s265 shape=circle size=0.058x0.058 face=top at=0.631,-0.11,0.515 color=#b9c7d1 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s266 shape=rect size=0.195x0.115 face=front at=0.499,0.29,0.4 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=0.96
+sheet.add s297 shape=circle size=0.058x0.058 face=top at=0.631,-0.11,0.515 color=#b9c7d1 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s298 shape=rect size=0.195x0.115 face=front at=0.499,0.29,0.4 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=0.96
 paint.rect -0.097,0 0.195x0.014 color=#0b0a0d opacity=0.25
 paint.rect -0.097,0.014 0.195x0.014 color=#0b0a0d opacity=0.188
 paint.rect -0.097,0.029 0.195x0.014 color=#0b0a0d opacity=0.125
 paint.rect -0.097,0.043 0.195x0.014 color=#0b0a0d opacity=0.063
 paint.rect -0.1,0.035 0.2x0.045 color=#9a958f opacity=0.8
-sheet.add s267 shape=circle size=0.058x0.058 face=top at=0.501,0.29,0.515 color=#b9c7d1 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s268 shape=rect size=1x1 face=front at=0,0,0 color=#7a5a3a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="0.35,-0.05,0.406 0.35,0.14,0.406"
-sheet.add s269 shape=rect size=1x1 face=front at=0,0,0 color=#7a5a3a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="0.37,-0.05,0.406 0.38,0.14,0.406"
-sheet.add s270 shape=rect size=0.691x0.22 face=front at=0.89,-0.42,0 color=#5a7a94 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.25
+sheet.add s299 shape=circle size=0.058x0.058 face=top at=0.501,0.29,0.515 color=#b9c7d1 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s300 shape=rect size=1x1 face=front at=0,0,0 color=#7a5a3a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="0.35,-0.05,0.406 0.35,0.14,0.406"
+sheet.add s301 shape=rect size=1x1 face=front at=0,0,0 color=#7a5a3a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="0.37,-0.05,0.406 0.38,0.14,0.406"
+sheet.add s302 shape=rect size=0.691x0.22 face=front at=0.89,-0.42,0 color=#5a7a94 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1.25
 paint.rect -0.346,0 0.691x0.028 color=#0b0a0d opacity=0.25
 paint.rect -0.346,0.028 0.691x0.028 color=#0b0a0d opacity=0.188
 paint.rect -0.346,0.055 0.691x0.028 color=#0b0a0d opacity=0.125
 paint.rect -0.346,0.083 0.691x0.028 color=#0b0a0d opacity=0.063
-sheet.add s271 shape=circle size=0.267x0.267 face=top at=0.867,-0.42,0.19 color=#cfe0e8 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s272 shape=rect size=1x1 face=front at=0,0,0 color=#7aa5c8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="1.137,-0.42,0.22 1.119,-0.351,0.22 1.069,-0.301,0.22 1,-0.282,0.22 0.931,-0.301,0.22 0.881,-0.351,0.22 0.863,-0.42,0.22 0.881,-0.489,0.22 0.931,-0.539,0.22 1,-0.557,0.22 1.069,-0.539,0.22 1.119,-0.489,0.22 1.137,-0.42,0.22"
-sheet.add s273 shape=rect size=1x1 face=front at=0,0,0 color=#dceaf0 jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.03 path="0.99,-0.393,0.17 0.99,-0.393,0.23" side=0,-1,0
-sheet.add s274 shape=rect size=1x1 face=front at=0,0,0 color=#dceaf0 jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.03 path="0.999,-0.441,0.17 0.999,-0.441,0.23" side=0,-1,0
-sheet.add s275 shape=rect size=1x1 face=front at=0,0,0 color=#dceaf0 jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.03 path="1.033,-0.376,0.17 1.033,-0.376,0.23" side=0,-1,0
-sheet.add s276 shape=rect size=1x1 face=front at=0,0,0 color=#dceaf0 jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.03 path="1.031,-0.472,0.17 1.031,-0.472,0.23" side=0,-1,0
-sheet.add s277 shape=rect size=1x1 face=front at=0,0,0 color=#dceaf0 jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.03 path="0.999,-0.36,0.17 0.999,-0.36,0.23" side=0,-1,0
-sheet.add s278 shape=rect size=1x1 face=front at=0,0,0 color=#dceaf0 jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.03 path="0.953,-0.47,0.17 0.953,-0.47,0.23" side=0,-1,0
-sheet.add s279 shape=rect size=0.38x0.19 face=front at=1.3,0.49,0 color=#365b4f jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s303 shape=circle size=0.267x0.267 face=top at=0.867,-0.42,0.19 color=#cfe0e8 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s304 shape=rect size=1x1 face=front at=0,0,0 color=#7aa5c8 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.006 path="1.137,-0.42,0.22 1.119,-0.351,0.22 1.069,-0.301,0.22 1,-0.282,0.22 0.931,-0.301,0.22 0.881,-0.351,0.22 0.863,-0.42,0.22 0.881,-0.489,0.22 0.931,-0.539,0.22 1,-0.557,0.22 1.069,-0.539,0.22 1.119,-0.489,0.22 1.137,-0.42,0.22"
+sheet.add s305 shape=rect size=1x1 face=front at=0,0,0 color=#dceaf0 jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.03 path="0.99,-0.393,0.17 0.99,-0.393,0.23" side=0,-1,0
+sheet.add s306 shape=rect size=1x1 face=front at=0,0,0 color=#dceaf0 jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.03 path="0.999,-0.441,0.17 0.999,-0.441,0.23" side=0,-1,0
+sheet.add s307 shape=rect size=1x1 face=front at=0,0,0 color=#dceaf0 jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.03 path="1.033,-0.376,0.17 1.033,-0.376,0.23" side=0,-1,0
+sheet.add s308 shape=rect size=1x1 face=front at=0,0,0 color=#dceaf0 jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.03 path="1.031,-0.472,0.17 1.031,-0.472,0.23" side=0,-1,0
+sheet.add s309 shape=rect size=1x1 face=front at=0,0,0 color=#dceaf0 jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.03 path="0.999,-0.36,0.17 0.999,-0.36,0.23" side=0,-1,0
+sheet.add s310 shape=rect size=1x1 face=front at=0,0,0 color=#dceaf0 jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.03 path="0.953,-0.47,0.17 0.953,-0.47,0.23" side=0,-1,0
+sheet.add s311 shape=rect size=0.38x0.19 face=front at=1.3,0.49,0 color=#365b4f jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.19,0 0.38x0.024 color=#0b0a0d opacity=0.22
 paint.rect -0.19,0.024 0.38x0.024 color=#0b0a0d opacity=0.165
 paint.rect -0.19,0.048 0.38x0.024 color=#0b0a0d opacity=0.11
 paint.rect -0.19,0.071 0.38x0.024 color=#0b0a0d opacity=0.055
 paint.rect -0.19,0.18 0.38x0.01 color=#5f9f8a opacity=0.45
-sheet.add s280 shape=rect size=0.25x0.19 face=left at=1.425,0.3,0 color=#3f6a5c jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s312 shape=rect size=0.25x0.19 face=left at=1.425,0.3,0 color=#3f6a5c jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.125,0 0.25x0.024 color=#0b0a0d opacity=0.22
 paint.rect -0.125,0.024 0.25x0.024 color=#0b0a0d opacity=0.165
 paint.rect -0.125,0.048 0.25x0.024 color=#0b0a0d opacity=0.11
 paint.rect -0.125,0.071 0.25x0.024 color=#0b0a0d opacity=0.055
 paint.rect -0.125,0.18 0.25x0.01 color=#5f9f8a opacity=0.45
 paint.rect -0.1,0.05 0.2x0.09 color=#d9cfae opacity=1
-sheet.add s281 shape=rect size=0.38x0.25 face=top at=1.3,0.49,0.19 color=#4f7a6c jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s282 shape=rect size=1x1 face=front at=0,0,0 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.031 path="0.256,-0.487,0.032 0.344,-0.413,0.032"
+sheet.add s313 shape=rect size=0.38x0.25 face=top at=1.3,0.49,0.19 color=#4f7a6c jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s314 shape=rect size=1x1 face=front at=0,0,0 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.031 path="0.256,-0.487,0.032 0.344,-0.413,0.032"
 paint.rect -0.1,0.035 0.2x0.045 color=#9a958f opacity=0.8
-sheet.add s283 shape=rect size=1x1 face=front at=0,0,0 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.031 path="0.779,0.25,0.032 0.721,0.35,0.032"
+sheet.add s315 shape=rect size=1x1 face=front at=0,0,0 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.031 path="0.779,0.25,0.032 0.721,0.35,0.032"
 paint.rect -0.1,0.035 0.2x0.045 color=#9a958f opacity=0.8
-sheet.add s284 shape=rect size=1x1 face=front at=0,0,0 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.031 path="1.343,-0.71,0.032 1.457,-0.69,0.032"
+sheet.add s316 shape=rect size=1x1 face=front at=0,0,0 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.031 path="1.343,-0.71,0.032 1.457,-0.69,0.032"
 paint.rect -0.1,0.035 0.2x0.045 color=#9a958f opacity=0.8
-sheet.add s285 shape=rect size=1x1 face=front at=0,0,0 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.031 path="0.19,0.323,0.032 0.21,0.437,0.032"
+sheet.add s317 shape=rect size=1x1 face=front at=0,0,0 color=#9aa6ae jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.031 path="0.19,0.323,0.032 0.21,0.437,0.032"
 paint.rect -0.1,0.035 0.2x0.045 color=#9a958f opacity=0.8
-sheet.add s286 shape=rect size=0.3x0.04 face=front at=1.15,0,0.36 color=#903229 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s318 shape=rect size=0.3x0.04 face=front at=1.15,0,0.36 color=#903229 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0.03 0.3x0.01 color=#fc5748 opacity=0.45
-sheet.add s287 shape=rect size=0.3x0.04 face=left at=1.3,-0.15,0.36 color=#a83a30 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s319 shape=rect size=0.3x0.04 face=left at=1.3,-0.15,0.36 color=#a83a30 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0.03 0.3x0.01 color=#fc5748 opacity=0.45
-sheet.add s288 shape=rect size=0.3x0.04 face=back at=1.45,0,0.36 color=#903229 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s320 shape=rect size=0.3x0.04 face=back at=1.45,0,0.36 color=#903229 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0.03 0.3x0.01 color=#fc5748 opacity=0.45
-sheet.add s289 shape=rect size=0.3x0.04 face=right at=1.3,0.15,0.36 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s321 shape=rect size=0.3x0.04 face=right at=1.3,0.15,0.36 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0.03 0.3x0.01 color=#fc5748 opacity=0.45
-sheet.add s290 shape=rect size=0.3x0.3 face=top at=1.15,0,0.4 color=#c04a3c jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s291 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.147,-0.153,0 1.17,-0.13,0.36"
-sheet.add s292 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.147,0.153,0 1.17,0.13,0.36"
-sheet.add s293 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.453,-0.153,0 1.43,-0.13,0.36"
-sheet.add s294 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.453,0.153,0 1.43,0.13,0.36"
-sheet.add s295 shape=rect size=1x1 face=front at=0,0,0 color=#65231d jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="1.335,0,0.401 1.33,0.017,0.401 1.318,0.03,0.401 1.3,0.035,0.401 1.282,0.03,0.401 1.27,0.017,0.401 1.265,0,0.401 1.27,-0.017,0.401 1.282,-0.03,0.401 1.3,-0.035,0.401 1.318,-0.03,0.401 1.33,-0.018,0.401 1.335,0,0.401"
-sheet.add s296 shape=rect size=0.3x0.04 face=front at=0.75,-0.82,0.36 color=#903229 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s322 shape=rect size=0.3x0.3 face=top at=1.15,0,0.4 color=#c04a3c jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s323 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.147,-0.153,0 1.17,-0.13,0.36"
+sheet.add s324 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.147,0.153,0 1.17,0.13,0.36"
+sheet.add s325 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.453,-0.153,0 1.43,-0.13,0.36"
+sheet.add s326 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.453,0.153,0 1.43,0.13,0.36"
+sheet.add s327 shape=rect size=1x1 face=front at=0,0,0 color=#65231d jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="1.335,0,0.401 1.33,0.017,0.401 1.318,0.03,0.401 1.3,0.035,0.401 1.282,0.03,0.401 1.27,0.017,0.401 1.265,0,0.401 1.27,-0.017,0.401 1.282,-0.03,0.401 1.3,-0.035,0.401 1.318,-0.03,0.401 1.33,-0.018,0.401 1.335,0,0.401"
+sheet.add s328 shape=rect size=0.3x0.04 face=front at=0.8,-0.66,0.36 color=#903229 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0.03 0.3x0.01 color=#fc5748 opacity=0.45
-sheet.add s297 shape=rect size=0.3x0.04 face=left at=0.9,-0.97,0.36 color=#a83a30 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s329 shape=rect size=0.3x0.04 face=left at=0.95,-0.81,0.36 color=#a83a30 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0.03 0.3x0.01 color=#fc5748 opacity=0.45
-sheet.add s298 shape=rect size=0.3x0.04 face=back at=1.05,-0.82,0.36 color=#903229 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s330 shape=rect size=0.3x0.04 face=back at=1.1,-0.66,0.36 color=#903229 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0.03 0.3x0.01 color=#fc5748 opacity=0.45
-sheet.add s299 shape=rect size=0.3x0.04 face=right at=0.9,-0.67,0.36 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s331 shape=rect size=0.3x0.04 face=right at=0.95,-0.51,0.36 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0.03 0.3x0.01 color=#fc5748 opacity=0.45
-sheet.add s300 shape=rect size=0.3x0.3 face=top at=0.75,-0.82,0.4 color=#c04a3c jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s301 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="0.747,-0.973,0 0.77,-0.95,0.36"
-sheet.add s302 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="0.747,-0.667,0 0.77,-0.69,0.36"
-sheet.add s303 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.053,-0.973,0 1.03,-0.95,0.36"
-sheet.add s304 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.053,-0.667,0 1.03,-0.69,0.36"
-sheet.add s305 shape=rect size=1x1 face=front at=0,0,0 color=#65231d jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="0.935,-0.82,0.401 0.93,-0.802,0.401 0.917,-0.79,0.401 0.9,-0.785,0.401 0.883,-0.79,0.401 0.87,-0.802,0.401 0.865,-0.82,0.401 0.87,-0.837,0.401 0.883,-0.85,0.401 0.9,-0.855,0.401 0.917,-0.85,0.401 0.93,-0.837,0.401 0.935,-0.82,0.401"
-sheet.add s306 shape=rect size=0.3x0.04 face=front at=0.75,0.82,0.36 color=#903229 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s332 shape=rect size=0.3x0.3 face=top at=0.8,-0.66,0.4 color=#c04a3c jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s333 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="0.797,-0.813,0 0.82,-0.79,0.36"
+sheet.add s334 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="0.797,-0.507,0 0.82,-0.53,0.36"
+sheet.add s335 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.103,-0.813,0 1.08,-0.79,0.36"
+sheet.add s336 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.103,-0.507,0 1.08,-0.53,0.36"
+sheet.add s337 shape=rect size=1x1 face=front at=0,0,0 color=#65231d jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="0.985,-0.66,0.401 0.98,-0.643,0.401 0.967,-0.63,0.401 0.95,-0.625,0.401 0.932,-0.63,0.401 0.92,-0.643,0.401 0.915,-0.66,0.401 0.92,-0.677,0.401 0.932,-0.69,0.401 0.95,-0.695,0.401 0.967,-0.69,0.401 0.98,-0.677,0.401 0.985,-0.66,0.401"
+sheet.add s338 shape=rect size=0.3x0.04 face=front at=0.8,0.66,0.36 color=#903229 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0.03 0.3x0.01 color=#fc5748 opacity=0.45
-sheet.add s307 shape=rect size=0.3x0.04 face=left at=0.9,0.67,0.36 color=#a83a30 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s339 shape=rect size=0.3x0.04 face=left at=0.95,0.51,0.36 color=#a83a30 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0.03 0.3x0.01 color=#fc5748 opacity=0.45
-sheet.add s308 shape=rect size=0.3x0.04 face=back at=1.05,0.82,0.36 color=#903229 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s340 shape=rect size=0.3x0.04 face=back at=1.1,0.66,0.36 color=#903229 jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0.03 0.3x0.01 color=#fc5748 opacity=0.45
-sheet.add s309 shape=rect size=0.3x0.04 face=right at=0.9,0.97,0.36 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s341 shape=rect size=0.3x0.04 face=right at=0.95,0.81,0.36 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=96
 paint.rect -0.15,0.03 0.3x0.01 color=#fc5748 opacity=0.45
-sheet.add s310 shape=rect size=0.3x0.3 face=top at=0.75,0.82,0.4 color=#c04a3c jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s311 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="0.747,0.667,0 0.77,0.69,0.36"
-sheet.add s312 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="0.747,0.973,0 0.77,0.95,0.36"
-sheet.add s313 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.053,0.667,0 1.03,0.69,0.36"
-sheet.add s314 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.053,0.973,0 1.03,0.95,0.36"
-sheet.add s315 shape=rect size=1x1 face=front at=0,0,0 color=#65231d jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="0.935,0.82,0.401 0.93,0.837,0.401 0.917,0.85,0.401 0.9,0.855,0.401 0.883,0.85,0.401 0.87,0.837,0.401 0.865,0.82,0.401 0.87,0.802,0.401 0.883,0.79,0.401 0.9,0.785,0.401 0.917,0.79,0.401 0.93,0.802,0.401 0.935,0.82,0.401"
-sheet.add s316 points="-0.036,0 0.036,0 0.042,0.09 0.05,0.19 0.03,0.26 -0.03,0.26 -0.05,0.19 -0.042,0.09" face=top at=0.17,-0.78,0.008 color=#3f5a7a jitter=0 rim=#0b0a0d grain=0.3 ppu=96 puff=0.022 soft=0.015 yaw=40
+sheet.add s342 shape=rect size=0.3x0.3 face=top at=0.8,0.66,0.4 color=#c04a3c jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s343 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="0.797,0.507,0 0.82,0.53,0.36"
+sheet.add s344 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="0.797,0.813,0 0.82,0.79,0.36"
+sheet.add s345 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.103,0.507,0 1.08,0.53,0.36"
+sheet.add s346 shape=rect size=1x1 face=front at=0,0,0 color=#97342b jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.022 path="1.103,0.813,0 1.08,0.79,0.36"
+sheet.add s347 shape=rect size=1x1 face=front at=0,0,0 color=#65231d jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.004 path="0.985,0.66,0.401 0.98,0.677,0.401 0.967,0.69,0.401 0.95,0.695,0.401 0.932,0.69,0.401 0.92,0.677,0.401 0.915,0.66,0.401 0.92,0.643,0.401 0.932,0.63,0.401 0.95,0.625,0.401 0.967,0.63,0.401 0.98,0.643,0.401 0.985,0.66,0.401"
+sheet.add s348 points="-0.036,0 0.036,0 0.042,0.09 0.05,0.19 0.03,0.26 -0.03,0.26 -0.05,0.19 -0.042,0.09" face=top at=0.17,-0.78,0.008 color=#3f5a7a jitter=0 rim=#0b0a0d grain=0.3 ppu=96 puff=0.022 soft=0.015 yaw=40
 paint.brush -0.036,0.13 0,0.21 0.036,0.13 size=0.014 color=#5f87b7 opacity=1
-sheet.add s317 points="-0.036,0 0.036,0 0.042,0.09 0.05,0.19 0.03,0.26 -0.03,0.26 -0.05,0.19 -0.042,0.09" face=top at=0.22,-0.68,0.008 color=#3f5a7a jitter=0 rim=#0b0a0d grain=0.3 ppu=96 puff=0.022 soft=0.015 yaw=-15
+sheet.add s349 points="-0.036,0 0.036,0 0.042,0.09 0.05,0.19 0.03,0.26 -0.03,0.26 -0.05,0.19 -0.042,0.09" face=top at=0.22,-0.68,0.008 color=#3f5a7a jitter=0 rim=#0b0a0d grain=0.3 ppu=96 puff=0.022 soft=0.015 yaw=-15
 paint.brush -0.036,0.13 0,0.21 0.036,0.13 size=0.014 color=#5f87b7 opacity=1
 
 model.new banh_kem
-sheet.add s318 shape=rect size=0.66x0.075 face=front at=0.425,-0.02,0.4 color=#e8dfd0 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1
+sheet.add s350 shape=rect size=0.66x0.075 face=front at=0.425,-0.02,0.4 color=#e8dfd0 jitter=0 rim=#0b0a0d grain=0.3 ppu=96 bend=360 taper=1
 paint.rect -0.33,0 0.66x0.009 color=#0b0a0d opacity=0.25
 paint.rect -0.33,0.009 0.66x0.009 color=#0b0a0d opacity=0.188
 paint.rect -0.33,0.019 0.66x0.009 color=#0b0a0d opacity=0.125
@@ -1475,39 +1547,39 @@ paint.ellipse 0.205,0.068 0.035x0.035 color=#c9747a opacity=0.9
 paint.ellipse 0.252,0.068 0.035x0.035 color=#c9747a opacity=0.9
 paint.ellipse 0.298,0.068 0.035x0.035 color=#c9747a opacity=0.9
 paint.rect -0.33,0.012 0.66x0.012 color=#7a4a3a opacity=1
-sheet.add s319 shape=circle size=0.204x0.204 face=top at=0.428,-0.02,0.475 color=#fffffa jitter=0 rim=#0b0a0d grain=0.3 ppu=96
-sheet.add s320 shape=rect size=1x1 face=front at=0,0,0 color=#f4ecdc jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.011 path="0.615,-0.02,0.476 0.604,0.022,0.476 0.573,0.054,0.476 0.53,0.065,0.476 0.488,0.054,0.476 0.456,0.022,0.476 0.445,-0.02,0.476 0.456,-0.062,0.476 0.487,-0.094,0.476 0.53,-0.105,0.476 0.573,-0.094,0.476 0.604,-0.063,0.476 0.615,-0.02,0.476"
-sheet.add s321 shape=rect size=1x1 face=front at=0,0,0 color=#a8342e jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.011 path="0.53,-0.02,0.474 0.53,-0.02,0.496" side=0,-1,0
-sheet.add s322 shape=rect size=1x1 face=front at=0,0,0 color=#a8342e jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.011 path="0.57,0.01,0.474 0.57,0.01,0.496" side=0,-1,0
-sheet.add s323 shape=rect size=1x1 face=front at=0,0,0 color=#a8342e jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.011 path="0.495,0.015,0.474 0.495,0.015,0.496" side=0,-1,0
-sheet.add s324 shape=rect size=1x1 face=front at=0,0,0 color=#a8342e jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.011 path="0.55,-0.06,0.474 0.55,-0.06,0.496" side=0,-1,0
-sheet.add s325 shape=rect size=1x1 face=front at=0,0,0 color=#e8c46a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.005 path="0.585,-0.02,0.475 0.585,-0.02,0.54"
-sheet.add s326 shape=rect size=1x1 face=front at=0,0,0 color=#ffb45a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.008 path="0.585,-0.02,0.541 0.585,-0.02,0.569" side=0,-1,0
+sheet.add s351 shape=circle size=0.204x0.204 face=top at=0.428,-0.02,0.475 color=#fffffa jitter=0 rim=#0b0a0d grain=0.3 ppu=96
+sheet.add s352 shape=rect size=1x1 face=front at=0,0,0 color=#f4ecdc jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.011 path="0.615,-0.02,0.476 0.604,0.022,0.476 0.573,0.054,0.476 0.53,0.065,0.476 0.488,0.054,0.476 0.456,0.022,0.476 0.445,-0.02,0.476 0.456,-0.062,0.476 0.487,-0.094,0.476 0.53,-0.105,0.476 0.573,-0.094,0.476 0.604,-0.063,0.476 0.615,-0.02,0.476"
+sheet.add s353 shape=rect size=1x1 face=front at=0,0,0 color=#a8342e jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.011 path="0.53,-0.02,0.474 0.53,-0.02,0.496" side=0,-1,0
+sheet.add s354 shape=rect size=1x1 face=front at=0,0,0 color=#a8342e jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.011 path="0.57,0.01,0.474 0.57,0.01,0.496" side=0,-1,0
+sheet.add s355 shape=rect size=1x1 face=front at=0,0,0 color=#a8342e jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.011 path="0.495,0.015,0.474 0.495,0.015,0.496" side=0,-1,0
+sheet.add s356 shape=rect size=1x1 face=front at=0,0,0 color=#a8342e jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.011 path="0.55,-0.06,0.474 0.55,-0.06,0.496" side=0,-1,0
+sheet.add s357 shape=rect size=1x1 face=front at=0,0,0 color=#e8c46a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.005 path="0.585,-0.02,0.475 0.585,-0.02,0.54"
+sheet.add s358 shape=rect size=1x1 face=front at=0,0,0 color=#ffb45a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.008 path="0.585,-0.02,0.541 0.585,-0.02,0.569" side=0,-1,0
 layer.add sang11
 layer.set sang11 glow=1
 paint.rect -0.03,0 0.06x0.035 color=#ffc978 opacity=1
-sheet.add s327 shape=rect size=1x1 face=front at=0,0,0 color=#6a94c4 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.005 path="0.557,0.028,0.475 0.557,0.028,0.54"
-sheet.add s328 shape=rect size=1x1 face=front at=0,0,0 color=#ffb45a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.008 path="0.557,0.028,0.541 0.557,0.028,0.569" side=0,-1,0
+sheet.add s359 shape=rect size=1x1 face=front at=0,0,0 color=#6a94c4 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.005 path="0.557,0.028,0.475 0.557,0.028,0.54"
+sheet.add s360 shape=rect size=1x1 face=front at=0,0,0 color=#ffb45a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.008 path="0.557,0.028,0.541 0.557,0.028,0.569" side=0,-1,0
 layer.add sang12
 layer.set sang12 glow=1
 paint.rect -0.03,0 0.06x0.035 color=#ffc978 opacity=1
-sheet.add s329 shape=rect size=1x1 face=front at=0,0,0 color=#e8c46a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.005 path="0.503,0.028,0.475 0.503,0.028,0.54"
-sheet.add s330 shape=rect size=1x1 face=front at=0,0,0 color=#ffb45a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.008 path="0.503,0.028,0.541 0.503,0.028,0.569" side=0,-1,0
+sheet.add s361 shape=rect size=1x1 face=front at=0,0,0 color=#e8c46a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.005 path="0.503,0.028,0.475 0.503,0.028,0.54"
+sheet.add s362 shape=rect size=1x1 face=front at=0,0,0 color=#ffb45a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.008 path="0.503,0.028,0.541 0.503,0.028,0.569" side=0,-1,0
 layer.add sang13
 layer.set sang13 glow=1
 paint.rect -0.03,0 0.06x0.035 color=#ffc978 opacity=1
-sheet.add s331 shape=rect size=1x1 face=front at=0,0,0 color=#6a94c4 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.005 path="0.475,-0.02,0.475 0.475,-0.02,0.54"
-sheet.add s332 shape=rect size=1x1 face=front at=0,0,0 color=#ffb45a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.008 path="0.475,-0.02,0.541 0.475,-0.02,0.569" side=0,-1,0
+sheet.add s363 shape=rect size=1x1 face=front at=0,0,0 color=#6a94c4 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.005 path="0.475,-0.02,0.475 0.475,-0.02,0.54"
+sheet.add s364 shape=rect size=1x1 face=front at=0,0,0 color=#ffb45a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.008 path="0.475,-0.02,0.541 0.475,-0.02,0.569" side=0,-1,0
 layer.add sang14
 layer.set sang14 glow=1
 paint.rect -0.03,0 0.06x0.035 color=#ffc978 opacity=1
-sheet.add s333 shape=rect size=1x1 face=front at=0,0,0 color=#e8c46a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.005 path="0.502,-0.068,0.475 0.502,-0.068,0.54"
-sheet.add s334 shape=rect size=1x1 face=front at=0,0,0 color=#ffb45a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.008 path="0.502,-0.068,0.541 0.502,-0.068,0.569" side=0,-1,0
+sheet.add s365 shape=rect size=1x1 face=front at=0,0,0 color=#e8c46a jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.005 path="0.502,-0.068,0.475 0.502,-0.068,0.54"
+sheet.add s366 shape=rect size=1x1 face=front at=0,0,0 color=#ffb45a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.008 path="0.502,-0.068,0.541 0.502,-0.068,0.569" side=0,-1,0
 layer.add sang15
 layer.set sang15 glow=1
 paint.rect -0.03,0 0.06x0.035 color=#ffc978 opacity=1
-sheet.add s335 shape=rect size=1x1 face=front at=0,0,0 color=#6a94c4 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.005 path="0.557,-0.068,0.475 0.557,-0.068,0.54"
-sheet.add s336 shape=rect size=1x1 face=front at=0,0,0 color=#ffb45a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.008 path="0.557,-0.068,0.541 0.557,-0.068,0.569" side=0,-1,0
+sheet.add s367 shape=rect size=1x1 face=front at=0,0,0 color=#6a94c4 jitter=0 rim=#0b0a0d grain=0.3 ppu=64 radius=0.005 path="0.557,-0.068,0.475 0.557,-0.068,0.54"
+sheet.add s368 shape=rect size=1x1 face=front at=0,0,0 color=#ffb45a jitter=0 rim=#0b0a0d grain=0.3 ppu=32 radius=0.008 path="0.557,-0.068,0.541 0.557,-0.068,0.569" side=0,-1,0
 layer.add sang16
 layer.set sang16 glow=1
 paint.rect -0.03,0 0.06x0.035 color=#ffc978 opacity=1
